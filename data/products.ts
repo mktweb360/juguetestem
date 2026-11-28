@@ -807,6 +807,24 @@ export const products: Product[] = [
     relatedPosts: ["geomag-magnetico-construccion-guia"],
   },
   {
+    slug: "geomag-magicube-shapes-13-bloques-magneticos-1-ano",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Geomag Magicube Shapes 13 Bloques Magnéticos desde 1 año",
+    asin: "B000HVJ9SG",
+    categorySlug: "construccion-lego",
+    categoryName: "Construcción y LEGO",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Set de 13 bloques magnéticos Geomag Magicube de 4 formas, con ruedas y plástico 100 % reciclado, indicado desde 1 año.",
+    fullDescription: "Geomag Magicube Shapes es un set de construcción magnética para niños desde 1 año. Según la ficha de Amazon, la caja contiene 13 bloques magnéticos Magicube de 4 formas diferentes, junto con ruedas para crear construcciones, y todas las piezas están hechas de plástico 100 % reciclado. La caja sirve también para guardarlos y llevarlos de un sitio a otro. La ficha propone montar figuras, animales y objetos. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "13 bloques de 4 formas con ruedas, según la ficha", "Plástico 100 % reciclado", "Caja para guardarlo y transportarlo, según la ficha"],
+    cons: ["Es un set de pocas piezas: pensado para los más pequeños, según la ficha", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Geomag", "Línea": "Magicube Shapes", "Bloques": "13", "Formas": "4", "Edad indicada": "Desde 1 año", "Material": "Plástico 100 % reciclado", "Vendido por": "Amazon" },
+    relatedPosts: ["juguetes-educativos-1-ano"],
+  },
+  {
     slug: "haba-bichos-memoria-calculo-mental",
     // Comprobada en amazon.es el 19/11/2026: botón de compra activo, vendido y enviado por Amazon. Datos solo de la ficha de Amazon.
     name: "HABA Bichos Juego de Memoria y Cálculo 6+",

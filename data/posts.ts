@@ -814,7 +814,7 @@ export const posts: Post[] = [
     date: "2026-10-18",
     readTime: 9,
     image: "/images/blog/juguetes-educativos-1-ano.jpg",
-    relatedProducts: ["melissa-doug-puzzle-clavijas-amigos-granja", "hape-picafuerte-xilofono-madera", "fisher-price-telefono-chatter-arrastre", "lego-duplo-caja-creativa-todo-color-10479", "small-foot-arcoiris-madera-xl-12-piezas", "sweety-fox-juguete-montessori-apilar-clasificar", "hahaland-juego-pesca-tela-montessori", "cosyland-torre-aprendizaje-antivuelco"],
+    relatedProducts: ["melissa-doug-puzzle-clavijas-amigos-granja", "hape-picafuerte-xilofono-madera", "fisher-price-telefono-chatter-arrastre", "lego-duplo-caja-creativa-todo-color-10479", "small-foot-arcoiris-madera-xl-12-piezas", "sweety-fox-juguete-montessori-apilar-clasificar", "hahaland-juego-pesca-tela-montessori", "cosyland-torre-aprendizaje-antivuelco", "geomag-magicube-shapes-13-bloques-magneticos-1-ano"],
     relatedPosts: ["juguetes-0-2-anos-desarrollo", "regalos-ninos-2-3-anos", "mejores-juguetes-montessori-2025", "torre-aprendizaje-bebe-guia", "juguetes-montessori-casa-ambiente-preparado", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/juguetes-montessori", text: "Ver juguetes Montessori →" },
   },
