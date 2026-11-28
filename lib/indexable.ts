@@ -129,6 +129,7 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "bioviva-superpoderes-animales-juego-cartas-7-anos",
   "science4you-laboratorio-quimica-25-experimentos-8-anos",
   "science4you-super-kit-cientifico-150-experimentos-8-anos",
+  "buki-experto-electronica-50-circuitos-8-anos",
   "geomag-classic-green-line-93-piezas-magneticas-reciclado",
   "geomag-magicube-math-building-16-cubos-45-clips",
   "geomag-magnetic-tiles-gems-44-piezas-paneles-translucidos",

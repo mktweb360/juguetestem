@@ -771,6 +771,24 @@ export const products: Product[] = [
     relatedPosts: ["kits-quimica-ninos-seguros-guia"],
   },
   {
+    slug: "buki-experto-electronica-50-circuitos-8-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Buki Experto en Electrónica: más de 50 circuitos desde 8 años",
+    asin: "B071FSNTMQ",
+    categorySlug: "juguetes-stem",
+    categoryName: "Juguetes STEM",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Kit de electrónica sin soldadura para montar más de 50 circuitos sobre una consola, indicado desde 8 años.",
+    fullDescription: "Buki Experto en Electrónica es un kit para montar componentes sobre una consola y crear más de 50 circuitos electrónicos, entre ellos una alarma, efectos de sonido y una pantalla digital. Según la ficha de Amazon, los componentes se unen sin soldadura e incluyen diodos led, interruptores fotosensibles, magnéticos y táctiles, transistores, resistencias, altavoz y baliza estroboscópica. Trae instrucciones ilustradas en color, funciona con 2 pilas AA que no se incluyen y está indicado desde 8 años. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "Más de 50 circuitos posibles, según la ficha", "Componentes sin soldadura, según la ficha", "Instrucciones ilustradas en color, según la ficha"],
+    cons: ["Las 2 pilas AA no están incluidas, según la ficha", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Buki France", "Referencia": "7160", "Circuitos": "Más de 50", "Conexión": "Sin soldadura", "Alimentación": "2 pilas AA (no incluidas)", "Edad indicada": "Desde 8 años", "Vendido por": "Amazon" },
+    relatedPosts: ["juguetes-stem-ninos-8-anos"],
+  },
+  {
     slug: "geomag-classic-green-line-93-piezas-magneticas-reciclado",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Geomag Classic Green Line 93 Piezas Magnéticas de Plástico Reciclado",
