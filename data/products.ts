@@ -733,6 +733,24 @@ export const products: Product[] = [
     relatedPosts: ["juegos-cartas-educativos-familia"],
   },
   {
+    slug: "learning-resources-brainometry-juego-logica-2d-3d-5-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Learning Resources Brainometry Juego de Lógica 2D y 3D desde 5 años",
+    asin: "B097F49QYH",
+    categorySlug: "juegos-mesa-educativos",
+    categoryName: "Juegos de mesa educativos",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Juego de lógica individual con 24 piezas de colores y 10 tarjetas de retos 2D y 3D de dificultad creciente, desde 5 años.",
+    fullDescription: "Brainometry es un juego de lógica de Learning Resources para niños desde 5 años. Según la ficha de Amazon, se resuelven puzles 2D y 3D con piezas manipulables para trabajar el razonamiento lógico y la resolución de problemas, y también la geometría, el reconocimiento de patrones y la motricidad fina. El set contiene 24 piezas de colores y 10 tarjetas de doble cara con desafíos que aumentan en dificultad. La ficha lo presenta como juego individual sin pantallas, para casa o para el aula. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "10 tarjetas de doble cara con retos de dificultad creciente, según la ficha", "Juego individual sin pantallas, según la ficha", "Retos 2D y 3D con piezas manipulables, según la ficha"],
+    cons: ["No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Learning Resources", "Juego": "Brainometry", "Piezas": "24 piezas de colores", "Tarjetas": "10 de doble cara", "Edad indicada": "Desde 5 años", "Vendido por": "Amazon" },
+    relatedPosts: ["pensamiento-critico-ninos-juegos"],
+  },
+  {
     slug: "science4you-laboratorio-quimica-25-experimentos-8-anos",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Science4you Laboratorio de Química 25 Experimentos 8+ años",
