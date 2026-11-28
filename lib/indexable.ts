@@ -130,6 +130,7 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "science4you-super-kit-cientifico-150-experimentos-8-anos",
   "geomag-classic-green-line-93-piezas-magneticas-reciclado",
   "geomag-magicube-math-building-16-cubos-45-clips",
+  "geomag-magnetic-tiles-gems-44-piezas-paneles-translucidos",
   "minecraft-heroes-of-the-village-ravensburger",
   "maldito-games-pistas-cruzadas-juego-palabras-cooperativo",
   "cefa-toys-tweak-juego-cartas-calculo-mental",

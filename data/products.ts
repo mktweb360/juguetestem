@@ -789,6 +789,24 @@ export const products: Product[] = [
     relatedPosts: ["juegos-aprender-matematicas-ninos-por-edad"],
   },
   {
+    slug: "geomag-magnetic-tiles-gems-44-piezas-paneles-translucidos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Geomag Magnetic Tiles Gems 44 Piezas con Paneles Traslúcidos",
+    asin: "B0DB674VR9",
+    categorySlug: "construccion-lego",
+    categoryName: "Construcción y LEGO",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Set de baldosas magnéticas Geomag de 44 piezas con paneles traslúcidos de estilo gema, compatible con otros sets Geomag.",
+    fullDescription: "Geomag Magnetic Tiles Gems es un set de construcción magnética de 44 piezas con motivos de gemas y paneles traslúcidos. Según la ficha de Amazon, las conexiones son firmes y estables y permiten construir en 3D, está pensado para quienes ya tienen experiencia y quieren ir más allá, y se integra con cualquier otro set Geomag. La ficha lo presenta como herramienta educativa que favorece el desarrollo cognitivo, la lógica y la creatividad. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "44 piezas con paneles traslúcidos de estilo gema, según la ficha", "Conexiones magnéticas firmes que permiten construir en 3D", "Compatible con cualquier otro set Geomag, según la ficha"],
+    cons: ["Está planteado para quienes ya tienen experiencia, según la ficha", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Geomag", "Línea": "Magnetic Tiles Gems", "Piezas": "44", "Compatibilidad": "Otros sets Geomag", "Vendido por": "Amazon" },
+    relatedPosts: ["geomag-magnetico-construccion-guia"],
+  },
+  {
     slug: "haba-bichos-memoria-calculo-mental",
     // Comprobada en amazon.es el 19/11/2026: botón de compra activo, vendido y enviado por Amazon. Datos solo de la ficha de Amazon.
     name: "HABA Bichos Juego de Memoria y Cálculo 6+",
