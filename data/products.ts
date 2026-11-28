@@ -789,6 +789,24 @@ export const products: Product[] = [
     relatedPosts: ["juguetes-stem-ninos-8-anos"],
   },
   {
+    slug: "learning-resources-beaker-creatures-monsterglow-lab-5-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Learning Resources Beaker Creatures Monsterglow Lab desde 5 años",
+    asin: "B088Z4LCQW",
+    categorySlug: "juguetes-stem",
+    categoryName: "Juguetes STEM",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Set de laboratorio STEM con centrifugador y luz negra para hacer babas y telas de araña que brillan en la oscuridad, desde 5 años.",
+    fullDescription: "Beaker Creatures Monsterglow Lab es un set de laboratorio de Learning Resources indicado desde 5 años. Según la ficha de Amazon, permite fabricar babas y telas de araña que brillan en la oscuridad mientras se aprende la ciencia de la bioluminiscencia, y plantea experimentos de química, biología y física. Incluye un laboratorio con centrifugador, un foco de luz negra, componentes de laboratorio, 2 cápsulas con criaturas Monsterglow coleccionables y un cuadernillo de 20 páginas con más de 20 retos científicos. La ficha indica que es compatible con otros sets Beaker Creatures. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "Incluye centrifugador, luz negra y 2 cápsulas de criaturas, según la ficha", "Cuadernillo de 20 páginas con más de 20 retos, según la ficha", "Compatible con otros sets Beaker Creatures, según la ficha"],
+    cons: ["No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Learning Resources", "Línea": "Beaker Creatures Monsterglow Lab", "Edad indicada": "Desde 5 años", "Cuadernillo": "20 páginas, más de 20 retos", "Incluye": "Centrifugador, luz negra, 2 cápsulas de criaturas", "Vendido por": "Amazon" },
+    relatedPosts: ["mejores-juguetes-stem-ninos-5-anos"],
+  },
+  {
     slug: "geomag-classic-green-line-93-piezas-magneticas-reciclado",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Geomag Classic Green Line 93 Piezas Magnéticas de Plástico Reciclado",
