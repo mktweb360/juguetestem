@@ -126,6 +126,7 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "educa-detectives-piratas-puzzle-50-piezas",
   "thinkfun-cat-crimes-logica-8-anos",
   "thinkfun-minecraft-mtp-puzzle-magnetico-viaje-8-anos",
+  "bioviva-superpoderes-animales-juego-cartas-7-anos",
   "science4you-laboratorio-quimica-25-experimentos-8-anos",
   "science4you-super-kit-cientifico-150-experimentos-8-anos",
   "geomag-classic-green-line-93-piezas-magneticas-reciclado",

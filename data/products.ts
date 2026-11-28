@@ -714,6 +714,25 @@ export const products: Product[] = [
     relatedPosts: ["pensamiento-critico-ninos-juegos"],
   },
   {
+    slug: "bioviva-superpoderes-animales-juego-cartas-7-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Bioviva Superpoderes de los Animales Juego de Cartas desde 7 años",
+    asin: "B09LQZKXVH",
+    categorySlug: "juegos-mesa-educativos",
+    categoryName: "Juegos de mesa educativos",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    badge: "Cartas desde 7 años",
+    shortDescription: "Juego de cartas comparativas de 36 cartas sobre animales con poderes sorprendentes, con reglas sencillas, desde 7 años.",
+    fullDescription: "Superpoderes de los Animales es un juego de cartas educativo de Bioviva para descubrir animales con poderes sorprendentes. Según la ficha de Amazon, se juega comparando los puntos fuertes de las cartas para conseguir todas las del rival. La caja contiene 36 cartas (una de ellas especial) y un reglamento, es pequeña y fácil de transportar, y las partidas duran unos 20 minutos. La ficha indica que está diseñado y fabricado en Francia. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "Reglas sencillas y partidas de unos 20 minutos, según la ficha", "Tamaño pequeño, fácil de llevar de viaje, según la ficha", "Diseñado y fabricado en Francia, según la ficha"],
+    cons: ["Indicado desde 7 años, según la ficha", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Bioviva", "Cartas": "36 (1 especial)", "Edad indicada": "Desde 7 años", "Duración de partida": "Unos 20 minutos", "Idioma": "Español", "Vendido por": "Amazon" },
+    relatedPosts: ["juegos-cartas-educativos-familia"],
+  },
+  {
     slug: "science4you-laboratorio-quimica-25-experimentos-8-anos",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Science4you Laboratorio de Química 25 Experimentos 8+ años",
