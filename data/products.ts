@@ -807,6 +807,24 @@ export const products: Product[] = [
     relatedPosts: ["mejores-juguetes-stem-ninos-5-anos"],
   },
   {
+    slug: "learning-resources-stem-explorers-motioneering-8-maquinas-5-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Learning Resources STEM Explorers Motioneering 56 piezas, 8 máquinas",
+    asin: "B096SPWYM5",
+    categorySlug: "juguetes-stem",
+    categoryName: "Juguetes STEM",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Kit de 56 piezas para construir 8 máquinas con movimiento, como un molino de viento, una catapulta y un péndulo, desde 5 años.",
+    fullDescription: "STEM Explorers Motioneering es un kit de construcción de Learning Resources para niños desde 5 años. Según la ficha de Amazon, con sus 56 piezas y una guía ilustrada se montan 8 máquinas con movimiento real, entre ellas un molino de viento, una catapulta y un péndulo, y sirve para introducir conceptos como fuerza, movimiento y gravedad. La ficha indica que no lleva baterías ni un montaje complejo y que se puede usar en casa, en el aula o en terapia. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "56 piezas y guía ilustrada para 8 máquinas, según la ficha", "Sin baterías ni montaje complejo, según la ficha", "Introduce fuerza, movimiento y gravedad, según la ficha"],
+    cons: ["No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Learning Resources", "Serie": "STEM Explorers Motioneering", "Piezas": "56", "Máquinas": "8", "Edad indicada": "Desde 5 años", "Baterías": "No necesita, según la ficha", "Vendido por": "Amazon" },
+    relatedPosts: ["mejores-juguetes-stem-ninos-5-anos"],
+  },
+  {
     slug: "geomag-classic-green-line-93-piezas-magneticas-reciclado",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Geomag Classic Green Line 93 Piezas Magnéticas de Plástico Reciclado",
