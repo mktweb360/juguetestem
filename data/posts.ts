@@ -363,7 +363,7 @@ export const posts: Post[] = [
     category: "Montessori",
     date: "2025-08-04",
     readTime: 7,
-    relatedProducts: ["cosyland-torre-aprendizaje-antivuelco", "geomag-classic-color-91-piezas"],
+    relatedProducts: ["cosyland-torre-aprendizaje-antivuelco", "geomag-classic-color-91-piezas", "matador-set-construccion-madera-318-piezas-5-anos"],
     relatedPosts: ["torre-rosa-montessori-beneficios", "juguetes-montessori-casa-ambiente-preparado", "geomag-magnetico-construccion-guia", "pedagogias-alternativas-juguetes-montessori-waldorf-reggio"],
     categoryCta: { href: "/tienda/juguetes-montessori", text: "Ver juguetes de madera →" },
   },
