@@ -825,6 +825,24 @@ export const products: Product[] = [
     relatedPosts: ["juguetes-educativos-1-ano"],
   },
   {
+    slug: "matador-set-construccion-madera-318-piezas-5-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Matador Set de Construcción en Madera 318 Piezas desde 5 años",
+    asin: "B084XQ6R7W",
+    categorySlug: "construccion-lego",
+    categoryName: "Construcción y LEGO",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Set de construcción en madera de 318 piezas con placas, varillas de conexión, martillo de madera y pinza, indicado desde 5 años.",
+    fullDescription: "Matador es un set de construcción en madera para niños desde 5 años. Según la ficha de Amazon, incluye 318 piezas: placas de madera de distintas formas, varillas de conexión, un martillo de madera y una pinza. Las construcciones empiezan siendo sencillas y se vuelven más complejas poco a poco, con lo que el set trabaja la motricidad fina y la percepción espacial. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "318 piezas de madera con varillas, martillo y pinza, según la ficha", "Construcciones de dificultad progresiva, según la ficha", "Trabaja la motricidad fina y la percepción espacial, según la ficha"],
+    cons: ["Indicado desde 5 años, así que no sirve para los más pequeños, según la ficha", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Matador", "Piezas": "318", "Material": "Madera", "Incluye": "Placas, varillas, martillo de madera y pinza", "Edad indicada": "Desde 5 años", "Vendido por": "Amazon" },
+    relatedPosts: ["juguetes-madera-vs-plastico-diferencias"],
+  },
+  {
     slug: "haba-bichos-memoria-calculo-mental",
     // Comprobada en amazon.es el 19/11/2026: botón de compra activo, vendido y enviado por Amazon. Datos solo de la ficha de Amazon.
     name: "HABA Bichos Juego de Memoria y Cálculo 6+",
