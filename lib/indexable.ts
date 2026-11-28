@@ -131,6 +131,7 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "geomag-classic-green-line-93-piezas-magneticas-reciclado",
   "geomag-magicube-math-building-16-cubos-45-clips",
   "geomag-magnetic-tiles-gems-44-piezas-paneles-translucidos",
+  "geomag-magicube-shapes-13-bloques-magneticos-1-ano",
   "minecraft-heroes-of-the-village-ravensburger",
   "maldito-games-pistas-cruzadas-juego-palabras-cooperativo",
   "cefa-toys-tweak-juego-cartas-calculo-mental",
