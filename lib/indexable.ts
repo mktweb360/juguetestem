@@ -127,6 +127,7 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "thinkfun-cat-crimes-logica-8-anos",
   "thinkfun-minecraft-mtp-puzzle-magnetico-viaje-8-anos",
   "bioviva-superpoderes-animales-juego-cartas-7-anos",
+  "learning-resources-brainometry-juego-logica-2d-3d-5-anos",
   "science4you-laboratorio-quimica-25-experimentos-8-anos",
   "science4you-super-kit-cientifico-150-experimentos-8-anos",
   "buki-experto-electronica-50-circuitos-8-anos",
