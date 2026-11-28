@@ -770,6 +770,25 @@ export const products: Product[] = [
     relatedPosts: ["geomag-magnetico-construccion-guia"],
   },
   {
+    slug: "geomag-magicube-math-building-16-cubos-45-clips",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Geomag Magicube Math Building 16 Cubos Magnéticos y 45 Clips",
+    asin: "B09V49K9CN",
+    categorySlug: "juguetes-stem",
+    categoryName: "Juguetes STEM",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Set magnético de Geomag con 16 cubos Magicube, 45 clips y fichas con números y símbolos para aprender los primeros cálculos desde 3 años.",
+    fullDescription: "Geomag Magicube Math Building es un juego de construcción basado en el magnetismo. Según la ficha de Amazon, la caja contiene 16 cubos magnéticos Magicube y 45 clips, además de fichas con números, puntos y símbolos que se adhieren a los cubos por magnetismo y un folleto con ejemplos ilustrados para niños a partir de 3 años. La gama Math Building está pensada para acercar las matemáticas a los primeros cálculos y reforzar el reconocimiento de números y símbolos. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "Introduce los primeros cálculos con números, puntos y símbolos, según la ficha", "Incluye folleto con ejemplos ilustrados, desde 3 años", "Combina construcción magnética y matemáticas"],
+    cons: ["Es un set pensado para primeros cálculos, no para matemáticas avanzadas", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Geomag", "Línea": "Magicube Math Building", "Cubos magnéticos": "16", "Clips": "45", "Edad indicada": "Desde 3 años", "Vendido por": "Amazon" },
+    badge: "Matemáticas desde 3 años",
+    relatedPosts: ["juegos-aprender-matematicas-ninos-por-edad"],
+  },
+  {
     slug: "haba-bichos-memoria-calculo-mental",
     // Comprobada en amazon.es el 19/11/2026: botón de compra activo, vendido y enviado por Amazon. Datos solo de la ficha de Amazon.
     name: "HABA Bichos Juego de Memoria y Cálculo 6+",
