@@ -861,6 +861,24 @@ export const products: Product[] = [
     relatedPosts: ["juguetes-stem-sin-pantallas-ideas-por-edad"],
   },
   {
+    slug: "learning-resources-stem-explorers-pixel-art-pro-750-cubos-5-anos",
+    // Comprobada en amazon.es el 29/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Learning Resources STEM Explorers Pixel Art Pro 750 cubos desde 5 años",
+    asin: "B0GNCQYTQZ",
+    categorySlug: "juguetes-stem",
+    categoryName: "Juguetes STEM",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Juego de pixel art con 750 cubos en 9 colores, base de 20 x 20 y guía con 28 actividades progresivas, desde 5 años.",
+    fullDescription: "STEM Explorers Pixel Art Pro es un juego creativo de Learning Resources para niños desde 5 años. Según la ficha de Amazon, los niños crean imágenes colocando cubos de colores en una base de 20 x 20, una actividad que favorece la motricidad fina y la coordinación mano-ojo. Incluye 750 cubos pequeños de PP en 9 colores, que se colocan directamente en los huecos de la base y se retiran con facilidad para empezar otro proyecto, y una guía visual con 28 actividades progresivas con la que se desarrolla el razonamiento espacial. La ficha lo presenta como un juego creativo sin elementos digitales y indica que un adulto puede ayudar al principio a organizar los colores y entender la cuadrícula. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "750 cubos en 9 colores y base de 20 x 20, según la ficha", "Guía con 28 actividades de lo simple a lo complejo, según la ficha", "Los cubos se retiran fácilmente para empezar un nuevo diseño, según la ficha"],
+    cons: ["Los cubos no son imantados ni encajan entre sí, según la ficha", "Un adulto puede tener que ayudar al principio con los colores y la cuadrícula, según la ficha", "No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Learning Resources", "Serie": "STEM Explorers Pixel Art Pro", "Cubos": "750 en 9 colores", "Base": "20 x 20", "Guía": "28 actividades progresivas", "Edad indicada": "Desde 5 años", "Vendido por": "Amazon" },
+    relatedPosts: ["mejores-juguetes-stem-ninos-5-anos"],
+  },
+  {
     slug: "geomag-classic-green-line-93-piezas-magneticas-reciclado",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Geomag Classic Green Line 93 Piezas Magnéticas de Plástico Reciclado",

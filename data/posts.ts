@@ -235,7 +235,7 @@ export const posts: Post[] = [
     category: "STEM",
     date: "2025-07-01",
     readTime: 7,
-    relatedProducts: ["thames-kosmos-kids-first-science-kit", "national-geographic-mega-kit-excavacion-gemas", "geomag-classic-color-91-piezas", "learning-resources-stem-explorers-kit-maquinas", "learning-resources-code-go-mouse-mania", "thinkfun-rush-hour-jr-juego-logica-5-anos", "learning-resources-beaker-creatures-monsterglow-lab-5-anos", "learning-resources-stem-explorers-motioneering-8-maquinas-5-anos"],
+    relatedProducts: ["thames-kosmos-kids-first-science-kit", "national-geographic-mega-kit-excavacion-gemas", "geomag-classic-color-91-piezas", "learning-resources-stem-explorers-kit-maquinas", "learning-resources-code-go-mouse-mania", "thinkfun-rush-hour-jr-juego-logica-5-anos", "learning-resources-beaker-creatures-monsterglow-lab-5-anos", "learning-resources-stem-explorers-motioneering-8-maquinas-5-anos", "learning-resources-stem-explorers-pixel-art-pro-750-cubos-5-anos"],
     categoryCta: { href: "/tienda/juguetes-stem", text: "Ver juguetes STEM →" },
   },
   {
