@@ -133,6 +133,7 @@ export const FEATURED_PRODUCT_SLUGS = new Set<string>([
   "buki-experto-electronica-50-circuitos-8-anos",
   "learning-resources-beaker-creatures-monsterglow-lab-5-anos",
   "learning-resources-stem-explorers-motioneering-8-maquinas-5-anos",
+  "learning-resources-stem-explorers-circuitos-domino-59-piezas-5-anos",
   "geomag-classic-green-line-93-piezas-magneticas-reciclado",
   "geomag-magicube-math-building-16-cubos-45-clips",
   "geomag-magnetic-tiles-gems-44-piezas-paneles-translucidos",

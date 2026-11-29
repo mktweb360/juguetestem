@@ -864,7 +864,7 @@ export const posts: Post[] = [
     category: "STEM",
     date: "2026-11-13",
     readTime: 7,
-    relatedProducts: ["learning-resources-raton-robot-colby", "clementoni-super-doc-robot-programable", "magna-tiles-clear-colors-32-piezas", "goula-regletas-10x10-300-piezas-madera", "thames-kosmos-kids-first-science-kit", "ubongo-junior-asmodee-puzzle-rapido", "lego-technic-cohete-nasa-artemis-42221", "ingenieria-increible-35-proyectos-ideaka"],
+    relatedProducts: ["learning-resources-raton-robot-colby", "clementoni-super-doc-robot-programable", "magna-tiles-clear-colors-32-piezas", "goula-regletas-10x10-300-piezas-madera", "thames-kosmos-kids-first-science-kit", "ubongo-junior-asmodee-puzzle-rapido", "lego-technic-cohete-nasa-artemis-42221", "ingenieria-increible-35-proyectos-ideaka", "learning-resources-stem-explorers-circuitos-domino-59-piezas-5-anos"],
     relatedPosts: ["tiempo-pantalla-ninos-alternativas-juguetes", "introduccion-programacion-ninos", "robotica-ninos-primeros-pasos", "mejores-kits-ciencia-ninos", "construccion-magnetica-beneficios-educativos", "juguetes-stem-casa-sin-comprar"],
     categoryCta: { href: "/tienda/juguetes-stem", text: "Ver juguetes STEM y ciencia →" },
   },

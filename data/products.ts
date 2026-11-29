@@ -843,6 +843,24 @@ export const products: Product[] = [
     relatedPosts: ["mejores-juguetes-stem-ninos-5-anos"],
   },
   {
+    slug: "learning-resources-stem-explorers-circuitos-domino-59-piezas-5-anos",
+    // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
+    name: "Learning Resources STEM Explorers Circuitos de Dominó 59 piezas",
+    asin: "B09SVLPNGF",
+    categorySlug: "juguetes-stem",
+    categoryName: "Juguetes STEM",
+    price: "Consultar precio",
+    priceMin: 0,
+    rating: 0,
+    reviewCount: 0,
+    shortDescription: "Set de 59 piezas con 45 fichas de dominó y piezas para crear recorridos con reacción en cadena, desde 5 años.",
+    fullDescription: "STEM Explorers Circuitos de Dominó es un set de Learning Resources para niños desde 5 años. Según la ficha de Amazon, los niños provocan reacciones en cadena con las fichas de dominó, hacen que las bolas bajen por toboganes o pasen por barreras giratorias, y así observan cómo funcionan la energía cinética y el principio de causa y efecto. El set incluye 45 fichas de dominó de 2 tamaños, 10 tarjetas de doble cara con pruebas STEM de dificultad creciente y piezas para crear recorridos, como un tobogán, un vaso y una barrera giratoria. No lo hemos probado: la información procede de la ficha de Amazon.",
+    pros: ["Remitente y vendedor Amazon", "45 fichas de dominó de 2 tamaños y 10 tarjetas de pruebas, según la ficha", "Pruebas que se complican a medida que el niño avanza, según la ficha", "Trabaja causa y efecto y energía cinética, según la ficha"],
+    cons: ["No lo hemos probado: la información procede de la ficha de Amazon"],
+    specs: { "Marca": "Learning Resources", "Serie": "STEM Explorers", "Piezas": "59", "Fichas de dominó": "45 de 2 tamaños", "Tarjetas": "10 de doble cara", "Edad indicada": "Desde 5 años", "Vendido por": "Amazon" },
+    relatedPosts: ["juguetes-stem-sin-pantallas-ideas-por-edad"],
+  },
+  {
     slug: "geomag-classic-green-line-93-piezas-magneticas-reciclado",
     // Comprobada en amazon.es el 28/11/2026: botón de compra activo, remitente y vendedor Amazon. Datos solo de la ficha de Amazon.
     name: "Geomag Classic Green Line 93 Piezas Magnéticas de Plástico Reciclado",
