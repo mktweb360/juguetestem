@@ -2,7 +2,7 @@
 
 Blog de afiliación de Amazon Associates de Mkt Web 360 (uno de los 5 blogs de monetización). Next.js (App Router, SSG) desplegado en Vercel desde la rama `main` de GitHub (mktweb360/juguetestem).
 
-Antes de tocar nada, lee el HISTORIAL vigente del proyecto, que es la fuente de verdad del estado. Está en OneDrive › Mkt Web 360 › Agencia › Blogs monetización y tiene copia en la carpeta Monetización de Google Drive.
+Antes de tocar nada, lee el HISTORIAL vigente del proyecto, que es la fuente de verdad del estado. Está en OneDrive › Mkt Web 360 › 1-Agencia › Blogs monetización y tiene copia en la carpeta Monetización de Google Drive.
 
 ## Flujo obligatorio de cambios
 
