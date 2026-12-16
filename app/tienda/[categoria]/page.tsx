@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { categories, getProductsByCategory } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import CategoryBanner from "@/components/CategoryBanner";
 import { CATEGORIA_GUIA } from "@/lib/categoria-guia";
 import { posts } from "@/data/posts";
 
@@ -177,6 +178,7 @@ export default async function CategoriaPage({ params }: { params: Promise<{ cate
 
           {/* Main content */}
           <main className="flex-1 min-w-0">
+            <CategoryBanner slug={cat.slug} icon={cat.icon} name={cat.name} products={catProducts} />
             {/* Compact header */}
             <div className="flex items-start gap-3 mb-4">
               <span className="text-3xl">{cat.icon}</span>

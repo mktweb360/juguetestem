@@ -59,7 +59,9 @@ export default async function ProductoPage({
     .map((s) => getPostBySlug(s))
     .filter(Boolean);
 
-  const analisis = publicDescription(product.fullDescription);
+  // El texto copiado de la ficha de Amazon no se muestra: la ficha usa la guía propia de la categoría.
+  const descripcionCopiada = /^Según la ficha de Amazon/i.test(product.fullDescription ?? "");
+  const analisis = descripcionCopiada ? "" : publicDescription(product.fullDescription);
   const guia = CATEGORIA_GUIA[categoria];
   const edad = product.specs["Edad"];
   // Preguntas propias de la ficha: la edad, lo que dice la categoría y las alternativas reales del catálogo.
@@ -215,7 +217,8 @@ export default async function ProductoPage({
         )}
 
         {/* Pros / Cons */}
-        <div className="grid md:grid-cols-2 gap-6 my-10">
+        <div className={`grid gap-6 my-10 ${product.pros.length > 0 ? "md:grid-cols-2" : ""}`}>
+          {product.pros.length > 0 && (
           <div className="bg-green-50 border border-green-100 rounded-2xl p-6">
             <h2 className="font-extrabold text-green-800 mb-4 flex items-center gap-2 text-base">
               <span className="text-green-600 text-lg">✓</span> Puntos positivos
@@ -229,6 +232,7 @@ export default async function ProductoPage({
               ))}
             </ul>
           </div>
+          )}
           <div className="bg-red-50 border border-red-100 rounded-2xl p-6">
             <h2 className="font-extrabold text-red-800 mb-4 flex items-center gap-2 text-base">
               <span className="text-red-500 text-lg">✗</span> Puntos a tener en cuenta
