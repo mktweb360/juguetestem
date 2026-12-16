@@ -1746,6 +1746,253 @@ const articleContent: Record<string, ArticleSection[]> = {
     {"heading": "Más guías relacionadas", "links": [{"href": "/blog/juguetes-stem-casa-sin-comprar", "text": "Juguetes STEM en casa sin comprar nada"}, {"href": "/blog/juguetes-stem-ninos-8-anos", "text": "Juguetes STEM para niños de 8 años"}, {"href": "/tienda/juguetes-stem", "text": "Ver juguetes STEM y ciencia"}, {"href": "/tienda/construccion-lego", "text": "Ver construcción y LEGO"}]},
     {"faqs": [{"q": "¿Qué juguetes STEM no necesitan pantalla?", "a": "Los robots de iniciación que se programan con botones o tarjetas, como el ratón Colby de Learning Resources o el robot Clementoni Super Doc, los sets de construcción magnética o de ladrillos, los kits de experimentos con materiales reales y los libros de proyectos."}, {"q": "¿Desde qué edad se puede empezar a programar sin pantalla?", "a": "Según los fabricantes, el ratón Colby empieza a los 4 años y el robot Clementoni Super Doc a los 5. Antes de esa edad, la construcción libre con piezas magnéticas o regletas ya trabaja ideas que se usan después al programar, como el orden y la secuencia."}, {"q": "¿Los kits de ciencia son seguros para niños pequeños?", "a": "Respeta la edad indicada por el fabricante y mantén la supervisión de un adulto en los experimentos de química. El Kids First Science Kit de Thames & Kosmos está pensado para desde 5 años y tiene herramientas de tamaño infantil."}, {"q": "¿Qué regalo STEM sin pantalla es mejor para un niño de 10 años?", "a": "Para quien disfruta construyendo, el cohete LEGO Technic Artemis 42221 o el libro Ingeniería Increíble, de 10 a 12 años. Depende de si prefiere seguir unas instrucciones paso a paso o inventar proyectos con objetos cotidianos."}, {"q": "¿Cuántos juguetes STEM hacen falta?", "a": "Con uno o dos bien elegidos para la edad suele bastar. Es preferible un juguete que admita varios retos a muchos que se agotan en una tarde."}]},
   ],
+  "puzzle-infantil-como-elegir-por-edad-piezas": [
+    {
+      "text": "Un puzzle demasiado difícil se abandona a los cinco minutos y uno demasiado fácil se termina sin interés. La edad que indica el fabricante en la caja sirve de punto de partida, pero lo que decide es qué ha montado ya el niño sin ayuda y con ganas de repetir. Esta guía ordena las opciones por etapas y cita fichas del catálogo; las edades que aparecen son las que figuran en cada ficha de Amazon."
+    },
+    {
+      "heading": "Para los más pequeños: encajables de pocas piezas",
+      "text": "Los primeros puzzles son tableros de madera o cartón rígido con piezas grandes que se agarran con toda la mano o con un pomo. El objetivo es encajar la pieza en su hueco, no completar una imagen. Fíjate en que la madera esté bien lijada y en que el fabricante indique la edad mínima y el marcado CE, porque a esta edad todo se lleva a la boca.",
+      "picks": [
+        {
+          "asin": "B00HWHNNRG",
+          "name": "Melissa & Doug - Puzzle Madera De Animales del Safari",
+          "text": "Puzzle de madera con animales del safari: es del tipo de encajable que presenta la ficha como apoyo a la concentración y a la motricidad fina."
+        },
+        {
+          "asin": "B0FF4FGD9T",
+          "name": "BONNYCO Pack 16 Puzzle Madera de 4 Piezas, Regalos Cumpleaños Niños Colegio",
+          "text": "Pack de 16 puzzles de madera de 4 piezas cada uno, de 14,5 x 14,5 cm, para niños desde los 10 meses según la ficha. Al ser de pocas piezas, permite ir rotando y renovar el interés."
+        }
+      ],
+      "links": [
+        {
+          "href": "/blog/seguridad-juguetes-marcado-ce-edad-piezas-pequenas",
+          "text": "Seguridad de los juguetes: marcado CE, edad y piezas pequeñas"
+        }
+      ]
+    },
+    {
+      "heading": "De los 3 años: puzzles de suelo",
+      "text": "Cuando el niño ya encaja piezas sueltas, un puzzle de suelo con 40 o 50 piezas grandes resulta cómodo: se monta tumbado, ocupa más espacio y las piezas se manejan bien. Mide el hueco disponible, porque una vez montado puede ocupar buena parte de una mesa o de un rincón.",
+      "picks": [
+        {
+          "asin": "B0HFM3YZQJ",
+          "name": "Puzzle de Suelo Infantil Desde 3 años, 48 Piezas Animales Marinos",
+          "text": "Puzzle infantil de 48 piezas que forman una escena submarina con animales y plantas marinas, indicado desde los 3 años en la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "De los 5 o 6 años: 100 piezas y láminas conocidas",
+      "text": "A partir de esta edad un puzzle de 100 piezas es un reto razonable para quien ya sigue reglas y tiene paciencia. Un tema que le guste al niño ayuda a mantener la atención, y los mapas o ilustraciones con zonas bien diferenciadas facilitan empezar por los bordes y ordenar por colores.",
+      "picks": [
+        {
+          "asin": "B0B3DQ2BCM",
+          "name": "Ravensburger - Mapa del Mundo, Puzzle niños 6 años, Puzzle 100 Piezas XXL",
+          "text": "Puzzle de 100 piezas con un mapa del mundo, de la serie para 6 años de la marca; un mapa permite agrupar por continentes y colores."
+        },
+        {
+          "asin": "B0CHFB6W7D",
+          "name": "Trefl - Puzzle 100 Elementos, El alegre mundo de Bluey, 5+",
+          "text": "Puzzle de 100 piezas de Bluey, de 410 x 275 mm una vez montado, recomendado para 5 años o más según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Cómo ayudar sin montar el puzzle por el niño",
+      "list": [
+        "Empieza por las piezas de borde y por las esquinas: dan un marco al que ir añadiendo el resto.",
+        "Agrupa por colores en bandejas o tapas de cajas antes de intentar encajar.",
+        "Deja la lámina de la caja a la vista, pero que sea el niño quien decida qué pieza prueba.",
+        "Si se atasca, señala una zona en lugar de una pieza concreta.",
+        "Guarda cada puzzle en su caja o en una bolsa con cierre para que no se mezclen."
+      ]
+    },
+    {
+      "heading": "Seguridad y edad",
+      "text": "Respeta la edad mínima del fabricante y comprueba que el producto lleve marcado CE. Los puzzles para menores de tres años no deben tener piezas pequeñas que puedan tragarse; si hay hermanos mayores en casa, guarda aparte los de muchas piezas."
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Cuántas piezas debe tener el primer puzzle?",
+          "a": "Los primeros encajables llevan entre dos y seis piezas grandes. Cuando el niño los completa sin ayuda se puede pasar a puzzles de unas 20 o 30 piezas y después a los de suelo."
+        },
+        {
+          "q": "¿Es mejor un puzzle de madera o de cartón?",
+          "a": "La madera aguanta más el uso y se manipula bien a edades tempranas; el cartón permite más piezas y láminas más detalladas. Para empezar, la madera suele ser más cómoda; para montar con láminas, el cartón."
+        },
+        {
+          "q": "¿Ayudan los puzzles al desarrollo?",
+          "a": "Trabajan la observación, la coordinación de la mano y la paciencia. Son una actividad útil dentro del juego, sin que sustituyan a otras formas de jugar."
+        }
+      ]
+    }
+  ],
+  "primer-instrumento-musical-infantil-que-elegir": [
+    {
+      "text": "Los instrumentos de juguete valen para descubrir el ritmo y el sonido, pero no todos sirven igual. Un xilófono mal afinado desanima y un instrumento con volumen fijo cansa a toda la casa. Esta guía ordena los más habituales por edad y cita fichas del catálogo; las edades y las características son las que indica cada ficha de Amazon."
+    },
+    {
+      "heading": "Xilófonos: el primer instrumento más fácil",
+      "text": "Un xilófono o metalófono permite tocar una nota con cada golpe y reconocer que unas suenan más graves y otras más agudas. Mira que las notas estén afinadas, que las baquetas sean de un tamaño manejable y que el instrumento no se desmonte con los golpes.",
+      "picks": [
+        {
+          "asin": "B07JZ6XRRS",
+          "name": "Vilac Xilófono arcoíris de Madera con 2 Baquetas",
+          "text": "Xilófono de madera con teclas de colores y dos baquetas incluidas, de formato clásico."
+        },
+        {
+          "asin": "B0G751JBM9",
+          "name": "Eichhorn Música Xilófono para niños con 8 Tonos, mazo y Libro de Canciones con 5 Canciones",
+          "text": "Xilófono de 8 tonos con varillas de metal de colores, que según la ficha permite tocar melodías sencillas; incluye mazo y libro de canciones."
+        }
+      ]
+    },
+    {
+      "heading": "Tambores: ritmo sin preocuparse por afinar",
+      "text": "El tambor es el instrumento más directo: el niño golpea y escucha. Es el más ruidoso, así que conviene valorar dónde se va a tocar. Una correa para colgarlo facilita tocar de pie, y las baquetas gruesas se agarran mejor a edades tempranas.",
+      "picks": [
+        {
+          "asin": "B09P46X4PJ",
+          "name": "Small Foot Tambor Groovy Beats, instru. Infantil, a Partir de 3 años, de Madera, edu. Musical",
+          "text": "Tambor de madera con dos baquetas, de la marca small foot y indicado a partir de 3 años en la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Pianos y teclados: para empezar a leer notas",
+      "text": "Un piano de juguete sirve cuando el niño ya quiere reproducir una melodía y no solo hacer ruido. Comprueba cuántas teclas tiene, si se pueden tocar a la vez y si permite bajar el volumen. Un modelo con libro de canciones ayuda a empezar.",
+      "picks": [
+        {
+          "asin": "B0FL2J94LG",
+          "name": "Diset - Yo aprendo a Tocar el Piano, Juego Educativo a Partir de 5 años",
+          "text": "Piano infantil de la marca Diset, para aprender a tocar las primeras canciones a partir de 5 años según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Guitarras de juguete",
+      "text": "Una guitarra de juguete tiene un tamaño y un tipo de cuerdas muy distintos de una real. Las de cuerdas de nailon suenan más suaves y son más cómodas para unos dedos pequeños. Valora si el niño quiere solo hacerla sonar o si hay interés en aprender, porque para eso hará falta un instrumento de verdad y un profesor.",
+      "picks": [
+        {
+          "asin": "B0DD38B4QV",
+          "name": "Lexibook, Stitch Mi Primera Guitarra, K200D",
+          "text": "Guitarra infantil de 53 cm con 6 cuerdas de nailon, indicada en la ficha para manos pequeñas."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad mínima del fabricante y el marcado CE.",
+        "Que el volumen sea soportable o que se pueda regular si es electrónico.",
+        "Que las notas estén afinadas y que el instrumento no sea frágil.",
+        "Qué incluye: baquetas, mazos, libro de canciones.",
+        "El espacio disponible para guardarlo y el lugar donde se va a tocar."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Cuál es el mejor primer instrumento para un niño pequeño?",
+          "a": "Uno de percusión sencilla, como un xilófono, unas maracas o un tambor. Permiten descubrir ritmo y sonido sin necesidad de técnica."
+        },
+        {
+          "q": "¿Sirven los instrumentos de juguete para aprender música?",
+          "a": "Son una puerta de entrada: despiertan el oído y el ritmo. Para aprender un instrumento hará falta uno real y un profesor."
+        },
+        {
+          "q": "¿Cómo evitar que el ruido sea un problema?",
+          "a": "Elige instrumentos de sonido suave, como el xilófono, o fija un momento y un lugar para tocar. En los electrónicos, comprueba que se pueda bajar el volumen."
+        }
+      ]
+    }
+  ],
+  "tren-de-madera-o-circuito-de-coches-que-regalar": [
+    {
+      "text": "Un tren de vías de madera, una pista flexible de coches y unos vehículos de obras se regalan por motivos parecidos y se juegan de formas muy distintas. Esta guía compara las tres familias: qué edad piden, cuánto espacio ocupan y si necesitan pilas. Las edades y características son las de cada ficha de Amazon, y las citamos como referencia."
+    },
+    {
+      "heading": "Trenes de madera: construir el recorrido",
+      "text": "El juego consiste en montar las vías y empujar o conducir el tren. Si el set es compatible con vías de otras marcas, se puede ampliar poco a poco. Comprueba si las locomotoras llevan pilas o se empujan a mano y qué incluye el set: puentes, estaciones, figuras.",
+      "picks": [
+        {
+          "asin": "B07J9NXMQC",
+          "name": "Tiny Land Tren Juguete, 39Pcs Trenes de Juguetes & Pistas Madera para Niños",
+          "text": "Set de 39 piezas con tren de madera para empujar, sin pilas, según la ficha."
+        },
+        {
+          "asin": "B0D9LXKVNN",
+          "name": "SYNCFUN 60 Piezas Tren Madera Juguete Montessori para Edades de 3 4 5 6 7 Años, Tren de",
+          "text": "Set de ingeniería de 60 piezas con vías, 3 trenes magnéticos y un carro de carga, para 3 años o más según la ficha."
+        },
+        {
+          "asin": "B0FY61SCVC",
+          "name": "25 Piezas vías Tren Madera compatibles Marcas Principales Rectos curvos",
+          "text": "25 vías rectas y curvas para ampliar un tren de madera; la ficha, redactada por el vendedor, indica que son compatibles con las principales marcas, algo que conviene confirmar antes de mezclar piezas."
+        }
+      ]
+    },
+    {
+      "heading": "Pistas flexibles de coches: montar y lanzar",
+      "text": "Una pista flexible se pliega, se enrolla y se adapta a la habitación, y sirve a niños que disfrutan viendo correr los coches. Mira cuántos coches incluye, si lleva pilas, si hay que fijarla a una pared o al suelo y cuánto espacio ocupa montada.",
+      "picks": [
+        {
+          "asin": "B0FDBKJVSF",
+          "name": "Roll&Race Pista de Coches para Niños, Circuito Flexible y Enrollable 400 cm",
+          "text": "Pista de carreras flexible y enrollable de 4 metros, de la marca Roll&Race, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Vehículos de obras: juego de arena y de suelo",
+      "text": "Excavadoras, volquetes y camiones sirven para jugar en el suelo, en el jardín o con arena. Fíjate en el tamaño y en el material: los de plástico duro o metal aguantan golpes, y los de ruedas libres ruedan sin pilas.",
+      "picks": [
+        {
+          "asin": "B0CMHCQMCT",
+          "name": "Dickie Toys- Vehículos de Obras Volvo Set Construcción, 3 Vehículos Juguete (Excavadora, Pala",
+          "text": "Set de tres vehículos de obras Volvo de la marca Dickie para jugar en el suelo o en la arena."
+        }
+      ]
+    },
+    {
+      "heading": "Cómo elegir",
+      "list": [
+        "Para los más pequeños, vehículos grandes y resistentes que se empujan.",
+        "Para los mayores, vías o pistas montables, que dan más juego.",
+        "Si ya hay vías en casa, comprueba la compatibilidad antes de comprar más.",
+        "Cuenta las pilas y el cargador como parte del precio de compra.",
+        "Mide el espacio donde se jugará: un circuito montado ocupa mucho."
+      ]
+    },
+    {
+      "text": "En todos los casos, respeta la edad mínima indicada por el fabricante y revisa el aviso de piezas pequeñas.",
+      "links": [
+        {
+          "href": "/blog/seguridad-juguetes-marcado-ce-edad-piezas-pequenas",
+          "text": "Seguridad de los juguetes: marcado CE, edad y piezas pequeñas"
+        }
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Es mejor un tren de madera o uno eléctrico?",
+          "a": "Depende de la edad. El de madera, que se empuja, es sencillo y no necesita pilas; el eléctrico da más movimiento, pero requiere pilas o carga."
+        },
+        {
+          "q": "¿Se pueden mezclar vías de marcas distintas?",
+          "a": "A veces. Algunas marcas son compatibles entre sí y otras no, así que conviene comprobarlo antes de comprar y no fiarse solo de la foto."
+        },
+        {
+          "q": "¿Qué circuito es mejor para empezar?",
+          "a": "Uno con pocas piezas y un montaje claro. Si al niño le gusta, se amplía después con más piezas."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
