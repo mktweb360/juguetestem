@@ -302,4 +302,550 @@ export const CATEGORIA_GUIA: Record<string, CategoriaGuia> = {
       "Un telescopio nunca debe apuntarse al Sol sin un filtro solar adecuado.",
     ],
   },
+  "puzzles-infantiles": {
+    criterios: [
+      {
+        titulo: "Número de piezas según la edad",
+        texto:
+          "Un puzzle demasiado difícil frustra y uno demasiado fácil se abandona pronto. Empieza por la edad que indica el fabricante y sube de dificultad cuando el niño lo termine sin ayuda y con ganas de repetir.",
+      },
+      {
+        titulo: "Tamaño y grosor de la pieza",
+        texto:
+          "En edades tempranas conviene una pieza grande, gruesa y fácil de agarrar, de madera o cartón rígido. En los de muchas piezas, un buen troquelado evita que las piezas se separen o se deformen al encajarlas.",
+      },
+      {
+        titulo: "Tema y ayudas visuales",
+        texto:
+          "Un tema que le guste al niño mantiene la atención. Algunos puzzles traen una lámina guía o piezas con marco que ayudan a empezar por los bordes y a ordenar por colores.",
+      },
+    ],
+    errores: [
+      "Saltar demasiado pronto a muchas piezas y que el niño pierda el interés.",
+      "No tener una superficie plana y un lugar donde dejar el puzzle a medias.",
+      "Mezclar las piezas de varios puzzles sin guardarlas en su caja o bolsa.",
+    ],
+    faq: [
+      {
+        q: "¿A qué edad se puede empezar con puzzles?",
+        a: "Desde que el niño agarra objetos hay encajables de pocas piezas grandes. Cada puzzle indica la edad mínima del fabricante; úsala como límite y avanza en función de lo que el niño ya consigue.",
+      },
+      {
+        q: "¿Los puzzles ayudan a aprender?",
+        a: "Trabajan la observación, la coordinación de la mano y la paciencia. Son una actividad útil dentro del juego, no un sustituto de otras formas de aprender.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Mira el tamaño del puzzle terminado para saber dónde lo vas a montar.",
+    ],
+  },
+  "cocinitas-juego-simbolico": {
+    criterios: [
+      {
+        titulo: "Tamaño y estabilidad",
+        texto:
+          "Una cocinita, una tienda o un maletín deben ajustarse a la altura del niño y a tu espacio. Si es un mueble, comprueba que sea estable y que el montaje sea sólido, sobre todo si va a apoyarse en él.",
+      },
+      {
+        titulo: "Accesorios incluidos",
+        texto:
+          "Lo que más se usa son los accesorios: alimentos, cacharros, billetes o herramientas. Fíjate en cuántos trae, de qué material son y si es fácil guardarlos para recoger al terminar.",
+      },
+      {
+        titulo: "Materiales y juego abierto",
+        texto:
+          "La madera y los plásticos resistentes aguantan mejor el uso intenso. Un buen juguete de rol deja que el niño invente situaciones, sin depender de luces o sonidos que marquen cada paso.",
+      },
+    ],
+    errores: [
+      "Comprar una cocina enorme sin medir el hueco disponible.",
+      "Elegir por la cantidad de piezas y no por la calidad de las que se usarán de verdad.",
+      "No dejar al niño participar en la cocina o la compra real para trasladar ese juego.",
+    ],
+    faq: [
+      {
+        q: "¿Desde qué edad se juega a las cocinitas?",
+        a: "Hacia el año y medio o los dos años ya imitan gestos cotidianos. La edad exacta la fija cada fabricante en su ficha.",
+      },
+      {
+        q: "¿Merece la pena una cocinita de madera?",
+        a: "La madera suele durar más y se ve mejor en casa, aunque pesa más y a veces cuesta más montarla. Depende del uso y del espacio.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Revisa las medidas montado y si exige herramientas o varias personas para el montaje.",
+    ],
+  },
+  "munecas-casas-munecas": {
+    criterios: [
+      {
+        titulo: "Tipo de muñeca y de juego",
+        texto:
+          "Hay muñecos bebé para cuidar, muñecas articuladas para vestir y casas para escenificar historias. Elige según lo que el niño ya hace: cuidar y alimentar, vestir y peinar o crear escenas.",
+      },
+      {
+        titulo: "Tamaño de casa y de figuras",
+        texto:
+          "Una casa de muñecas solo funciona si las figuras y los muebles son de una misma escala. Comprueba las medidas y si se pueden ampliar después con más habitaciones o muebles.",
+      },
+      {
+        titulo: "Materiales y acabado",
+        texto:
+          "La madera y el plástico resistente aguantan el juego diario. Los muebles y accesorios pequeños son lo más fácil de perder, así que conviene ver si hay una caja o espacio para guardarlos.",
+      },
+    ],
+    errores: [
+      "Comprar muebles de una escala distinta a la de las figuras.",
+      "Dar por hecho que los accesorios pequeños son aptos para cualquier edad.",
+      "No valorar el espacio de guardado antes de comprar una casa grande.",
+    ],
+    faq: [
+      {
+        q: "¿A qué edad se puede dar una casa de muñecas?",
+        a: "Depende del tamaño de las piezas y de lo que haya que montar. El fabricante indica la edad mínima; tenla en cuenta sobre todo por los accesorios pequeños.",
+      },
+      {
+        q: "¿Un muñeco bebé es solo para niñas?",
+        a: "No. El juego de cuidar, alimentar y acunar lo disfrutan niños y niñas por igual.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Mira si los accesorios de la foto están incluidos o se venden aparte.",
+    ],
+  },
+  "coches-circuitos-vehiculos": {
+    criterios: [
+      {
+        titulo: "Edad y control",
+        texto:
+          "Para los más pequeños, vehículos grandes y resistentes que se empujan. A partir de cierta edad, circuitos montables o coches con mando a distancia. Comprueba la edad del fabricante y la dificultad del mando.",
+      },
+      {
+        titulo: "Circuitos: ampliar o no",
+        texto:
+          "Un circuito que admite más piezas crece con el niño; uno cerrado es más sencillo pero tiene un límite. Revisa si el sistema es compatible con otras piezas de la misma marca.",
+      },
+      {
+        titulo: "Resistencia y pilas",
+        texto:
+          "Los coches de metal o de plástico duro aguantan golpes. Si lleva pilas o batería, mira si están incluidas y cuánto dura el juego, porque es un coste y un motivo de queja habitual.",
+      },
+    ],
+    errores: [
+      "Comprar un coche teledirigido de adulto para un niño pequeño.",
+      "No contar las pilas ni el cargador en la compra.",
+      "Elegir un circuito sin medir el espacio en el suelo.",
+    ],
+    faq: [
+      {
+        q: "¿Qué circuito es mejor para empezar?",
+        a: "Uno con pocas piezas y un montaje claro. Si al niño le gusta, se puede ampliar después con más piezas del mismo sistema.",
+      },
+      {
+        q: "¿Los coches teledirigidos valen para interior?",
+        a: "Muchos sí, pero conviene que sean de tamaño y velocidad moderados. Lee la ficha del fabricante para saber el uso previsto.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Comprueba si las pilas o la batería van incluidas y si hay que comprar un cargador.",
+      "Mira el espacio que ocupa montado y las piezas que se pueden ampliar.",
+    ],
+  },
+  "instrumentos-musicales-infantiles": {
+    criterios: [
+      {
+        titulo: "Instrumento y edad",
+        texto:
+          "Maracas, panderetas y xilófonos son un buen comienzo. Los teclados y guitarras infantiles encajan cuando el niño ya sabe lo que quiere tocar. Comprueba la edad del fabricante.",
+      },
+      {
+        titulo: "Calidad de sonido",
+        texto:
+          "Un instrumento mal afinado desanima. En un xilófono o metalófono, las notas deben sonar afinadas; en uno electrónico, comprueba que el volumen se pueda regular.",
+      },
+      {
+        titulo: "Volumen y convivencia",
+        texto:
+          "Los instrumentos son ruidosos. Una pandereta o un tambor tienen un sonido más fuerte que un xilófono; valora el sitio y la paciencia de la casa.",
+      },
+    ],
+    errores: [
+      "Elegir un instrumento electrónico con muchos botones y pocas notas reales.",
+      "No comprobar si el volumen se puede bajar.",
+      "Comprar un juguete que no se puede afinar y que sonará mal desde el primer día.",
+    ],
+    faq: [
+      {
+        q: "¿Cuál es el mejor primer instrumento?",
+        a: "Uno de percusión sencilla, como unas maracas o un xilófono. Permite descubrir ritmo y sonido sin necesidad de técnica.",
+      },
+      {
+        q: "¿Sirven los instrumentos de juguete para aprender música?",
+        a: "Son una puerta de entrada: despiertan el oído y el ritmo. Para aprender un instrumento real hará falta uno de verdad y un buen profesor.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Si es electrónico, comprueba si tiene control de volumen y qué pilas necesita.",
+    ],
+  },
+  "manualidades-creatividad": {
+    criterios: [
+      {
+        titulo: "Materiales seguros",
+        texto:
+          "Pintura, plastilina o arena mágica entran en contacto con las manos y a veces con la boca. Busca en la ficha el marcado CE y que sean materiales no tóxicos para niños; es lo mínimo.",
+      },
+      {
+        titulo: "Qué se necesita aparte",
+        texto:
+          "Muchos kits piden pegamento, tijeras, agua o papel. Mira qué incluye la caja y qué tendrás que comprar, y prepara una superficie que se pueda ensuciar.",
+      },
+      {
+        titulo: "Grado de libertad",
+        texto:
+          "Un kit cerrado da un resultado seguro; uno abierto, con colores, papel y formas libres, deja más creatividad. Elige según si al niño le gusta seguir instrucciones o inventar.",
+      },
+    ],
+    errores: [
+      "Dejar a niños pequeños con pintura o arena sin vigilancia.",
+      "No proteger la mesa ni la ropa.",
+      "Comprar un kit sin comprobar si incluye todo lo necesario.",
+    ],
+    faq: [
+      {
+        q: "¿Qué manualidad es buena para empezar?",
+        a: "La plastilina y los rotuladores son muy versátiles y se limpian bien. A partir de ahí, se puede pasar a kits de abalorios, arena o pintura.",
+      },
+      {
+        q: "¿Es normal que se manche?",
+        a: "Sí. Prepara un mantel, ropa vieja y un sitio para dejar secar el trabajo.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Comprueba el marcado CE y que el fabricante indique que los materiales no son tóxicos.",
+      "Mira qué herramientas faltan: pegamento, tijeras o agua.",
+    ],
+  },
+  "robots-programacion-ninos": {
+    criterios: [
+      {
+        titulo: "Edad y nivel",
+        texto:
+          "Hay robots que se programan con flechas o tarjetas, otros con una aplicación y otros con código real. Elige el que corresponda a lo que el niño ya sabe, no al más avanzado.",
+      },
+      {
+        titulo: "Con pantalla o sin pantalla",
+        texto:
+          "Algunos funcionan con tablet o móvil; otros no la necesitan. Comprueba si hay que descargar una aplicación y si es compatible con tu dispositivo.",
+      },
+      {
+        titulo: "Qué se aprende de verdad",
+        texto:
+          "Lo importante es la secuencia: ordenar pasos, probar, equivocarse y corregir. Un buen robot de iniciación deja experimentar sin mucha teoría.",
+      },
+    ],
+    errores: [
+      "Comprar un kit que exige conocimientos que el niño aún no tiene.",
+      "No mirar la compatibilidad de la aplicación.",
+      "Esperar que el niño juegue solo sin compañía.",
+    ],
+    faq: [
+      {
+        q: "¿A qué edad se puede empezar a programar?",
+        a: "Con juegos de secuencias o robots sencillos se puede empezar desde edades tempranas, sin teclado. El fabricante indica la edad mínima.",
+      },
+      {
+        q: "¿Hace falta saber programar para ayudar?",
+        a: "No. Acompañar, probar y comentar los errores basta para empezar.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Mira si necesita app, tablet o móvil y qué sistema es compatible.",
+      "Comprueba si las pilas o la batería van incluidas.",
+    ],
+  },
+  "juegos-cartas-familia": {
+    criterios: [
+      {
+        titulo: "Edad y tiempo de partida",
+        texto:
+          "Un juego de cartas para familia debe entenderse en pocos minutos. Mira la edad y la duración que indica el fabricante y si hay un modo sencillo para los más pequeños.",
+      },
+      {
+        titulo: "Cooperativo o competitivo",
+        texto:
+          "En un juego cooperativo todos juegan contra el juego; es útil si no queréis que haya perdedores. En uno competitivo, el reto es mayor, pero el niño necesita tolerar perder.",
+      },
+      {
+        titulo: "Número de jugadores y reglas",
+        texto:
+          "Comprueba que funciona con el número de jugadores que sois en casa y que las reglas caben en una hoja. Las que se explican en un minuto se juegan más veces.",
+      },
+    ],
+    errores: [
+      "Elegir un juego complejo y abandonarlo en dos partidas.",
+      "No fijarse en el número mínimo de jugadores.",
+      "Comprar por el tema sin mirar la dificultad.",
+    ],
+    faq: [
+      {
+        q: "¿Qué juego sirve para toda la familia?",
+        a: "Los de reglas simples, partidas cortas y un modo para varias edades. Mira siempre la edad mínima y el número de jugadores en la ficha.",
+      },
+      {
+        q: "¿Aprenden algo los niños con juegos de cartas?",
+        a: "Practican atención, memoria, turnos y lectura. Además, mejoran la convivencia al compartir un rato sin pantallas.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Comprueba el número de jugadores y la duración de la partida.",
+      "Mira el idioma de las reglas y de las cartas: tiene que estar en español.",
+    ],
+  },
+  "bloques-magneticos-imanes": {
+    criterios: [
+      {
+        titulo: "Imanes bien sellados",
+        texto:
+          "En un juguete magnético, los imanes deben ir bien encerrados en las piezas. Un imán suelto que se traga es un riesgo grave: elige una marca conocida y comprueba el marcado CE.",
+      },
+      {
+        titulo: "Compatibilidad y tamaño de pieza",
+        texto:
+          "Las piezas de una marca suelen encajar solo con las de la misma. Comprueba si el set se puede ampliar y qué tamaño tienen las piezas según la edad.",
+      },
+      {
+        titulo: "Qué se puede construir",
+        texto:
+          "Un set con pocas formas limita el juego. Las piezas con distintas figuras, translúcidas o con ruedas dan más posibilidades de juego libre.",
+      },
+    ],
+    errores: [
+      "Comprar imanes sueltos o de dudosa procedencia.",
+      "Dejarlos al alcance de niños pequeños.",
+      "Mezclar sets de marcas distintas sin comprobar la compatibilidad.",
+    ],
+    faq: [
+      {
+        q: "¿Son seguros los bloques magnéticos?",
+        a: "Lo son si están bien fabricados, llevan marcado CE y se usan con la edad indicada. Los imanes sueltos o dañados son un riesgo y deben retirarse.",
+      },
+      {
+        q: "¿Desde qué edad se pueden dar?",
+        a: "Depende del tamaño de las piezas y del tipo de imán. La edad la indica el fabricante en la ficha.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Comprueba el marcado CE y que los imanes vayan sellados dentro de las piezas.",
+      "Revisa las piezas con regularidad y retira las que se hayan roto.",
+    ],
+  },
+  "juguetes-madera-bebes": {
+    criterios: [
+      {
+        titulo: "Acabados y pintura",
+        texto:
+          "Los bebés se llevan todo a la boca. La madera debe estar bien lijada y las pinturas tienen que ser aptas para juguetes; busca el marcado CE y la información del fabricante.",
+      },
+      {
+        titulo: "Tamaño de la pieza",
+        texto:
+          "Las piezas deben ser lo bastante grandes como para que no puedan tragarse. Fíjate en el aviso del fabricante para menores de 36 meses.",
+      },
+      {
+        titulo: "Qué desarrolla",
+        texto:
+          "Apilar, empujar, encajar y agitar trabajan la mano y la coordinación. Un cubo de actividades o un apilable ofrece varias cosas por hacer en un solo juguete.",
+      },
+    ],
+    errores: [
+      "Dar a un bebé juguetes con piezas pequeñas.",
+      "Elegir uno por su aspecto y no por la edad.",
+      "Dejar de revisar los desperfectos con el uso.",
+    ],
+    faq: [
+      {
+        q: "¿La madera es mejor que el plástico para un bebé?",
+        a: "La madera suele ser más duradera y agradable, aunque lo importante es que el juguete sea seguro y adecuado a la edad. Comprueba el marcado CE.",
+      },
+      {
+        q: "¿Cuántos juguetes necesita un bebé?",
+        a: "Pocos y variados. Dejar al alcance unos cuantos y rotarlos mantiene el interés.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Comprueba el marcado CE y que la pintura sea apta para juguetes.",
+    ],
+  },
+  "figuras-animales-dinosaurios": {
+    criterios: [
+      {
+        titulo: "Realismo y escala",
+        texto:
+          "Hay figuras de aspecto muy realista y otras más sencillas para jugar. Si las vais a combinar, conviene comprarlas de una misma colección o escala.",
+      },
+      {
+        titulo: "Material y acabado",
+        texto:
+          "El plástico blando y resistente aguanta el juego y las caídas. Las piezas pintadas a mano o muy pequeñas son más delicadas.",
+      },
+      {
+        titulo: "Uso en el juego",
+        texto:
+          "Con figuras se montan granjas, selvas o museos. Un set con varias piezas y un escenario, o un libro, hace más fácil que el niño cuente historias.",
+      },
+    ],
+    errores: [
+      "Comprar figuras de escalas distintas que no encajan entre sí.",
+      "Dar piezas muy pequeñas a niños que se las llevan a la boca.",
+      "Asumir que cualquier figura sirve para todas las edades.",
+    ],
+    faq: [
+      {
+        q: "¿Qué aprenden los niños con las figuras de animales?",
+        a: "Aprenden vocabulario, nombres y rasgos de cada animal, y ensayan historias. Combinadas con libros, ayudan a despertar la curiosidad.",
+      },
+      {
+        q: "¿Son figuras de colección o de juego?",
+        a: "Depende del modelo. Las de juego se diseñan para durar; las de colección son más detalladas y frágiles. Mira la descripción de la ficha.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Mira el tamaño real de la figura, que en las fotos puede parecer mayor.",
+    ],
+  },
+  "juegos-exterior-aire-libre": {
+    criterios: [
+      {
+        titulo: "Edad y espacio",
+        texto:
+          "Las pompas, las cometas o la petanca infantil funcionan en un parque o un jardín. Comprueba la edad del fabricante y el espacio que necesita cada juego.",
+      },
+      {
+        titulo: "Resistencia",
+        texto:
+          "Al aire libre, el material sufre más: sol, agua, golpes. Los plásticos gruesos y las telas resistentes duran más que los finos.",
+      },
+      {
+        titulo: "Supervisión",
+        texto:
+          "Cuerdas, zancos o dardos de velcro requieren que un adulto esté cerca. Comprueba que el juego sea adecuado para la edad del niño.",
+      },
+    ],
+    errores: [
+      "Comprar una cometa sin viento ni espacio abierto cerca.",
+      "Dejar a niños pequeños con juguetes de lanzamiento sin vigilar.",
+      "No guardar bien los juegos y que se estropeen con la humedad.",
+    ],
+    faq: [
+      {
+        q: "¿Qué juego de exterior es bueno para empezar?",
+        a: "Las pompas de jabón y las tizas son una buena opción para los más pequeños; la cometa o la cuerda, para los mayores.",
+      },
+      {
+        q: "¿Hace falta supervisión?",
+        a: "En general sí, y más en juegos que implican lanzar objetos o saltar. Lee las instrucciones del fabricante.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Mira si necesita espacio abierto o condiciones concretas, como viento o suelo liso.",
+      "Comprueba que el material aguante la intemperie.",
+    ],
+  },
+  "lego-clasicos-creativos": {
+    criterios: [
+      {
+        titulo: "Edad y número de piezas",
+        texto:
+          "La edad y el número de piezas indican la dificultad. Un set grande y complejo puede frustrar a un niño pequeño; uno pequeño suele ser una buena opción para empezar.",
+      },
+      {
+        titulo: "Juego libre o set temático",
+        texto:
+          "Una caja de ladrillos básica deja construir lo que se quiera. Un set temático da un resultado concreto, pero se acaba antes. Piensa si al niño le gusta seguir un plano o inventar.",
+      },
+      {
+        titulo: "Colección y compatibilidad",
+        texto:
+          "Los ladrillos de la misma marca son compatibles entre sí. Si ya hay piezas en casa, un set nuevo las amplía y renueva el juego.",
+      },
+    ],
+    errores: [
+      "Comprar un set de muchas piezas para un niño que aún no sigue instrucciones largas.",
+      "No guardar las piezas de forma ordenada y perder las pequeñas.",
+      "Mezclar marcas esperando que encajen igual.",
+    ],
+    faq: [
+      {
+        q: "¿Qué set es mejor para empezar?",
+        a: "Una caja de ladrillos básica o un set pequeño con un tema que guste al niño. Después se puede pasar a otros más grandes.",
+      },
+      {
+        q: "¿Merece la pena pagar más por la marca original?",
+        a: "Las piezas originales mantienen las tolerancias y el ajuste entre ellas, lo que se nota al montar y desmontar. La decisión depende del uso y del presupuesto.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Mira el número de piezas y la dificultad del montaje en la ficha.",
+      "Comprueba que el set esté en español si lleva instrucciones o accesorios.",
+    ],
+  },
+  "disfraces-juego-imaginativo": {
+    criterios: [
+      {
+        titulo: "Rol y edad",
+        texto:
+          "Un kit de médico, de veterinario o de detective funciona cuando el niño ya imita oficios. Comprueba la edad del fabricante y qué piezas lleva.",
+      },
+      {
+        titulo: "Calidad de los accesorios",
+        texto:
+          "Los accesorios de plástico fino se rompen pronto. Busca piezas gruesas, con aristas redondeadas y bien acabadas.",
+      },
+      {
+        titulo: "Juego compartido",
+        texto:
+          "Estos kits invitan a jugar con otros, ya sea un hermano o un adulto. Un maletín con varios accesorios da más situaciones de juego.",
+      },
+    ],
+    errores: [
+      "Comprar un kit con piezas diminutas para menores de tres años.",
+      "No comprobar qué incluye y qué se vende aparte.",
+      "Esperar que sustituya al juego libre.",
+    ],
+    faq: [
+      {
+        q: "¿A qué edad se juega a ser médico o detective?",
+        a: "Desde los dos o tres años imitan gestos simples. Los kits más elaborados son para edades mayores; el fabricante indica la edad.",
+      },
+      {
+        q: "¿Merecen la pena estos kits?",
+        a: "Si al niño le gusta el rol, se usan mucho. Si no, quedan en un cajón. Mejor observar primero a qué juega.",
+      },
+    ],
+    antesDeComprar: [
+      "Comprueba la edad mínima que indica el fabricante en la ficha de Amazon.",
+      "Si lleva piezas pequeñas, mira si el fabricante advierte que no es apto para menores de 36 meses.",
+      "Mira qué accesorios trae y cuáles faltan en la foto.",
+    ],
+  },
 };
