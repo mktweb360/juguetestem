@@ -1993,6 +1993,242 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "cocinita-o-supermercado-de-madera-que-elegir": [
+    {
+      "text": "Una cocinita y una tienda ofrecen el mismo tipo de juego, el de imitar lo que el niño ve hacer en casa, pero ocupan espacios distintos y piden accesorios distintos. Esta guía ayuda a decidir entre las dos familias antes de mirar modelos. Las edades y características son las que figuran en cada ficha de Amazon."
+    },
+    {
+      "heading": "Cocinitas: cocinar, servir y limpiar",
+      "text": "Una cocina de juguete sirve sobre todo para el juego de rol dentro de casa: preparar comida, poner la mesa, lavar los platos. Los modelos de madera suelen pesar más y tener más fondo, así que conviene medir el hueco, mirar la altura frente a la del niño y revisar si el montaje exige herramientas.",
+      "picks": [
+        {
+          "asin": "B0CKBZBDPB",
+          "name": "WOOMAX Cocinita de madera, Cocina de juguete eléctrica, 60x30x85 cm, Fregadero de juguete, Lavadora",
+          "text": "Cocinita de madera de la marca Woomax, recomendada a partir de 3 años según la ficha."
+        },
+        {
+          "asin": "B0F8JDWMNX",
+          "name": "mamabrum Cocina Infantil de Madera Montessori con microondas y Horno sonoros",
+          "text": "Cocina de madera con horno, microondas y mandos sonoros, de la marca mamabrum; es un modelo con accesorios y sonidos, que conviene valorar si se prefiere un juego más silencioso."
+        },
+        {
+          "asin": "B0CS53B8Q7",
+          "name": "Mamabrum Cocina de Juguete para Niños de Madera con Luces LED - Juguetes Cocina Niños Interactiva",
+          "text": "Cocina de madera con luces cuya altura se ajusta en dos niveles, según la ficha, de modo que se adapta al crecimiento del niño. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Tiendas y supermercados: comprar, vender y contar",
+      "text": "Una tienda mueve al niño a hacer de vendedor y de cliente, algo que se juega mejor entre dos. Fíjate en si trae caja registradora, estantes, alimentos y cestas, y en el espacio que ocupa. Un modelo compacto cabe en un rincón y se guarda con más facilidad.",
+      "picks": [
+        {
+          "asin": "B0HKJHD7WD",
+          "name": "Mamabrum Tienda de madera para niños con caja registradora 38 accesorios 3+",
+          "text": "Tienda de madera con caja registradora, 4 ganchos de metal y comestibles, de la marca mamabrum."
+        },
+        {
+          "asin": "B0HDCSV6CV",
+          "name": "small foot Tienda de Juguete compacta, de Madera y Color Azul, con Techo de Tela, a Partir de 3 años",
+          "text": "Tienda compacta de madera de small foot, con mostrador, tres escalones, estantería, techo de tela desmontable y superficies de pizarra, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "Las medidas montado y el espacio que hay en casa.",
+        "La edad mínima del fabricante y el marcado CE.",
+        "Si los accesorios van incluidos o se venden aparte.",
+        "Si funciona con pilas, luces o sonidos, y si hay modo silencioso.",
+        "Que el montaje esté explicado y no exija varias personas.",
+        "Si el niño ya imita tareas de cocina o de compra, que es la señal de que el juguete va a usarse."
+      ]
+    },
+    {
+      "text": "Si el interés del niño por este tipo de juego aún no está claro, quizá convenga empezar por un set de cocinar o de compra más pequeño y comprobar si le gusta.",
+      "links": [
+        {
+          "href": "/blog/juego-simbolico-juguetes-por-edad",
+          "text": "Juego simbólico: cocinitas, médicos, herramientas y tiendas, por edades"
+        }
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se puede dar una cocinita?",
+          "a": "Cada ficha indica la edad mínima del fabricante, que en estos modelos suele ser de 3 años. Los más pequeños pueden empezar antes con sets pequeños, de piezas grandes."
+        },
+        {
+          "q": "¿Qué es mejor, una cocinita o una tienda?",
+          "a": "Depende de lo que le guste al niño. La cocinita sirve para el juego solitario o con un adulto; la tienda funciona mejor con dos niños, uno de cliente y otro de vendedor."
+        },
+        {
+          "q": "¿Madera o plástico?",
+          "a": "La madera suele durar más y se ve mejor en casa, aunque pesa más y a veces cuesta montarla. El plástico es más ligero. Conviene mirar la ficha del producto concreto."
+        }
+      ]
+    }
+  ],
+  "juegos-de-cartas-para-jugar-en-familia-con-ninos": [
+    {
+      "text": "Un juego de cartas es una de las formas más baratas y portátiles de jugar en familia, pero no todos sirven para cualquier edad. Los hay de emparejar, de rapidez, de palabras y cooperativos, y cada tipo pide una destreza distinta. Esta guía ordena los más habituales; las edades y el número de jugadores son los de cada ficha de Amazon."
+    },
+    {
+      "heading": "Para empezar: emparejar y reconocer",
+      "text": "Los juegos de emparejar son los más sencillos de explicar. Basta con reconocer colores, números o figuras. Una baraja infantil clásica, como la de familias, sirve a la vez para aprender a esperar el turno y para practicar la memoria.",
+      "picks": [
+        {
+          "asin": "B0013H3JUW",
+          "name": "Fournier- Familias 7 Países Baraja de cartas infantil clásica, Multicolor (21966)",
+          "text": "Baraja infantil clásica de Familias, de la marca Fournier, con las familias de 7 países."
+        },
+        {
+          "asin": "B005I5M2F8",
+          "name": "Mattel Games Juego de Cartas UNO, 7+ años, 2-10 Jugadores",
+          "text": "UNO, de Mattel, un juego de emparejar colores y números para de 2 a 10 jugadores, a partir de 7 años según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Rapidez y palabras",
+      "text": "Son juegos más animados: descartar cartas diciendo una palabra, responder antes que los demás. Funcionan bien con niños que ya leen o que reconocen las cartas con fluidez. Conviene probar si el niño tolera perder en una partida corta, ya que la presión del tiempo puede cansar.",
+      "picks": [
+        {
+          "asin": "B085DTTYP7",
+          "name": "Ludilo - Taco Gato Cabra Queso Pizza",
+          "text": "Taco Gato Cabra Queso Pizza, de Ludilo: por turnos, cada jugador descarta una carta mientras dice la siguiente palabra de la serie."
+        }
+      ]
+    },
+    {
+      "heading": "Cooperativos: ganar o perder todos juntos",
+      "text": "En un juego cooperativo no hay un ganador: se gana o se pierde entre todos contra el propio juego. Son útiles si en casa hay hermanos de edades distintas o si a algún niño le cuesta perder.",
+      "picks": [
+        {
+          "asin": "B0D8PMT697",
+          "name": "Trefl - Spy Guy Junior Animals - Juego cooperativo",
+          "text": "Spy Guy Junior Animals, de Trefl, un juego cooperativo de detectives con reglas sencillas, según la ficha."
+        },
+        {
+          "asin": "B0H36FLLK6",
+          "name": "Los 3 Cerditos Juego de Mesa Educativo Regalo para Niños 3 4 5 6 Años",
+          "text": "Los 3 Cerditos, un juego de mesa con un modo simple y uno cooperativo contra el lobo, indicado en la ficha para niños pequeños. Se vende por un tercero en Amazon.es."
+        }
+      ],
+      "links": [
+        {
+          "href": "/blog/juegos-mesa-cooperativos-ninos-edad-como-elegir",
+          "text": "Juegos de mesa cooperativos para niños: cómo elegir según la edad"
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad mínima y el número de jugadores que admite.",
+        "La duración de la partida: con niños, cuanto más corta, mejor.",
+        "Que las reglas estén en español y se expliquen en pocos minutos.",
+        "Que las cartas sean resistentes si se van a usar a menudo.",
+        "Si hay un modo sencillo para los más pequeños."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué juego de cartas es mejor para empezar con niños pequeños?",
+          "a": "Uno de emparejar o una baraja infantil clásica, de reglas sencillas y partidas cortas. Después se puede pasar a juegos de rapidez o de palabras."
+        },
+        {
+          "q": "¿Cuándo conviene un juego cooperativo?",
+          "a": "Cuando se quiere jugar sin que haya perdedores o cuando hay niños de edades distintas. También ayuda a los que todavía llevan mal perder."
+        },
+        {
+          "q": "¿Aprenden algo con los juegos de cartas?",
+          "a": "Practican atención, memoria, turnos y lectura, y comparten un rato sin pantallas."
+        }
+      ]
+    }
+  ],
+  "plastilina-para-ninos-que-set-elegir": [
+    {
+      "text": "La plastilina es un material barato, versátil y que se mancha menos de lo que se teme si se prepara bien la mesa. Lo que cambia entre unos sets y otros es el formato, la cantidad y las herramientas. Esta guía ayuda a elegir; las edades y los contenidos son los de cada ficha de Amazon."
+    },
+    {
+      "heading": "Pastillas, botes o sets con herramientas",
+      "text": "Las pastillas de plastilina vienen en pack con un solo color por pastilla y sirven para modelar sin más complicaciones. Los botes son más fáciles de cerrar y de guardar, algo útil con niños pequeños. Los sets con moldes y herramientas dan más juego, pero se acaban antes en uso libre y hay que guardar más piezas.",
+      "picks": [
+        {
+          "asin": "B0CBSQPLXB",
+          "name": "Jovi - Plastilina de Colores 24 Pastillas de 50 gr, no se Seca",
+          "text": "24 pastillas de 50 g en distintos colores, de la marca Jovi, para modelar en casa o en el aula."
+        },
+        {
+          "asin": "B0FJSDDP29",
+          "name": "Jovi Plastilina, 12 Pastillas de 50g en 8 Colores Básicos + 4 Neón",
+          "text": "12 pastillas de 50 g de Jovi en 8 colores básicos y 4 neón."
+        },
+        {
+          "asin": "B07MV3FBWV",
+          "name": "Play-Doh Pack de 10 Botes de Colores Surtidos de Plastilina No Tóxica, Manualidades para Niños y",
+          "text": "Pack de 10 botes de Play-Doh en colores surtidos."
+        }
+      ]
+    },
+    {
+      "heading": "Para los más pequeños",
+      "text": "A partir del primer año hay plastilina pensada para manos pequeñas, con botes de buen tamaño y colores básicos. Lee la edad mínima que indica el fabricante y vigila siempre al niño, sobre todo si todavía se lleva cosas a la boca.",
+      "picks": [
+        {
+          "asin": "B08QHSV9QW",
+          "name": "CARIOCA Baby Do - Plastilina para Bebés y Niños +1 Año, 8 Botes de 75 g",
+          "text": "Plastilina Carioca Baby Do, en una caja de 8 botes de 75 g de colores distintos, para niños desde 1 año según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Si quieres herramientas y moldes",
+      "text": "Los extrusores, moldes y cuchillas de plástico animan a hacer figuras y comida de juguete. Revisa que las herramientas sean de plástico, sin bordes cortantes, y cuántas piezas lleva el set.",
+      "picks": [
+        {
+          "asin": "B0H2LTGHDC",
+          "name": "Kitojoy Juego de Plastilina 33 Piezas, Moldes Plastilina con 12 Colores",
+          "text": "Set de 33 piezas con 12 plastilinas de colores, 5 extrusores y moldes, según la ficha. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Cómo reducir el desorden",
+      "list": [
+        "Usa un mantel o una bandeja que se pueda limpiar y un rincón fijo para jugar.",
+        "Guarda cada color en su bote o en bolsas con cierre para que no se mezclen.",
+        "Enseña a recoger las pastillas pequeñas antes de cambiar de actividad.",
+        "Evita jugar sobre alfombras o tejidos, a los que la plastilina se pega.",
+        "Si se pegan restos al suelo, déjalos secar y retíralos con una espátula."
+      ]
+    },
+    {
+      "heading": "Seguridad",
+      "text": "Comprueba que el producto lleve marcado CE y que el fabricante lo indique como apto para la edad del niño. La plastilina no es comestible: si el niño es pequeño, el juego debe hacerse con un adulto cerca."
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se puede dar plastilina?",
+          "a": "Depende del producto. Algunas marcas la indican desde el primer año y otras desde los tres. Lee la edad mínima del fabricante."
+        },
+        {
+          "q": "¿Se seca la plastilina?",
+          "a": "Con el uso y el aire, muchas plastilinas se endurecen. Cerrar bien el bote o guardar la pastilla en una bolsa alarga su duración."
+        },
+        {
+          "q": "¿Qué conviene comprar primero?",
+          "a": "Un set básico de colores sin muchas herramientas. Si al niño le gusta, se añaden moldes o extrusores después."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
