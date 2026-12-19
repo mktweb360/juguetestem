@@ -1084,6 +1084,30 @@ export const posts: Post[] = [
     relatedPosts: ["figuras-de-dinosaurios-para-ninos-que-comprar", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
     categoryCta: { href: "/tienda/figuras-animales-dinosaurios", text: "Ver figuras de animales y dinosaurios →" },
   },
+  {
+    slug: "kit-de-detective-para-ninos-que-elegir",
+    title: "Kit de detective para niños: huellas, pistas y exploración de la naturaleza",
+    seoTitle: "Kit de detective para niños: qué elegir",
+    excerpt: "Maletín con moldes de yeso, kit de huellas dactilares o lupa y silbato para explorar la naturaleza: qué ofrece cada kit de detective del catálogo según su ficha.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["clementoni-maletin-detective-juego-de-ciencia-y-misterio-para-ninos-in", "kosmos-huellas-dactilares-experimentos-de-detectives", "4m-kit-detective-004m3248", "hape-magnifying-glass-sustainable-bamboo-and-plant-plastic-detective-p"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "set-de-veterinario-o-medico-de-juguete-que-elegir"],
+    categoryCta: { href: "/tienda/disfraces-juego-imaginativo", text: "Ver disfraces y juego imaginativo →" },
+  },
+  {
+    slug: "kit-de-experimentos-cientificos-para-ninos-que-elegir",
+    title: "Kit de experimentos científicos para niños: cuál elegir según la edad",
+    seoTitle: "Kit de experimentos científicos para niños",
+    excerpt: "Kits de 230 o 310 experimentos, laboratorio de química o maletín de detective con ciencia: qué incluye cada uno según su ficha y qué mirar antes de comprar.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["patifeed-230-kits-de-experimentos-cientificos-para-ninos", "patifeed-310-experimentos-kit-cientifico-para-ninos-juego-quimica", "clementoni-maletin-detective-juego-de-ciencia-y-misterio-para-ninos-in"],
+    relatedPosts: ["robot-programable-para-ninos-por-edad", "kit-de-detective-para-ninos-que-elegir", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/robots-programacion-ninos", text: "Ver robots y programación para niños →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
