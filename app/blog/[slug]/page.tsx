@@ -2523,6 +2523,148 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "maletin-de-pintura-infantil-que-elegir": [
+    {
+      "text": "Un set de pintura es un regalo que se usa de muchas maneras, pero la edad del niño decide qué conviene. Para los más pequeños, la pintura de dedos; para los mayores, un maletín con caballete o un set de dibujo con pinceles. Los datos son los de cada ficha de Amazon; los sets no se han probado."
+    },
+    {
+      "heading": "Pintura de dedos",
+      "text": "Un kit de pintura de dedos es el punto de entrada: pocas herramientas y mucho color. La ficha del Shuttle Art de 53 piezas lo presenta con más de 30 herramientas y accesorios de pintura, como un tampón de pintura infantil y pinceles. Antes de comprar, mira la edad mínima en la ficha y protege la mesa.",
+      "picks": [
+        {
+          "asin": "B08JQ77BZR",
+          "name": "Shuttle Art 53 PCS Kit Pintura de Dedos para Niños 14 Colores Pintura Dedos",
+          "text": "Kit de pintura de dedos de Shuttle Art con 53 piezas, 14 colores y más de 30 herramientas y accesorios, según la ficha. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Set de dibujo con muchas piezas",
+      "text": "Un set de dibujo reúne colores, rotuladores y lápices en una caja. La ficha del Colorbaby de 130 piezas lo recomienda a partir de 3 años; es una opción cómoda como regalo porque trae material para varias sesiones.",
+      "picks": [
+        {
+          "asin": "B0GJZ9KVWJ",
+          "name": "COLORBABY Set de dibujo infantil, Set de arte 130 piezas, Rotuladores, Ceras y lápices de grafito",
+          "text": "Set de dibujo infantil de Colorbaby de 130 piezas, recomendado a partir de 3 años según la ficha. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Maletín con caballete",
+      "text": "Para niños mayores que quieren pintar con acrílicos, un maletín con caballete ofrece una mesa de trabajo. El kit Zenacolor se presenta como un maletín de pinturas con caballete para pintar con acrílicos; el Artina, como una caja caballete de madera con compartimentos integrados; y el Buki Professional Studio, como un maletín de madera que se convierte en caballete con 2 muescas de inclinación. Revisa las medidas si el espacio es pequeño.",
+      "picks": [
+        {
+          "asin": "B07YSNXZ36",
+          "name": "Zenacolor Caballete Pintura de Mesa - Kit Completo para Pintar 34 Piezas",
+          "text": "Kit de pintura con caballete de mesa de Zenacolor, con acrílicos. Se vende por un tercero en Amazon.es."
+        },
+        {
+          "asin": "B016Y3UFXS",
+          "name": "Artina Kit de pintura con maletín caballete de madera para niños piezas",
+          "text": "Kit de pintura con maletín caballete de madera de Artina, con compartimentos integrados. Se vende por un tercero en Amazon.es."
+        },
+        {
+          "asin": "B0FJMP7VNQ",
+          "name": "BUKI 5440 - Professional Studio Artista - Maletín de madera con caballete, pinturas acrílicas",
+          "text": "Buki Professional Studio Artista: maletín de madera que se convierte en caballete con 2 muescas de inclinación. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad mínima del fabricante.",
+        "Si las pinturas son lavables y no tóxicas, según la ficha.",
+        "Qué piezas trae: pinceles, paleta, papel o lienzo.",
+        "El espacio para guardarlo: un maletín cierra mejor que una caja suelta.",
+        "Si el niño ya dibuja con regularidad; si no, un set pequeño basta."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se puede dar pintura de dedos?",
+          "a": "Depende del producto; la edad mínima figura en cada ficha. Para los más pequeños, siempre con un adulto cerca."
+        },
+        {
+          "q": "¿Sirve un maletín con caballete para niños pequeños?",
+          "a": "Las fichas con caballete suelen estar pensadas para niños mayores. Para los pequeños, un set de dibujo o pintura de dedos es más sencillo."
+        },
+        {
+          "q": "¿Qué conviene comprar primero?",
+          "a": "Un set pequeño para ver si al niño le gusta; después, uno más completo."
+        }
+      ]
+    }
+  ],
+  "robot-programable-para-ninos-por-edad": [
+    {
+      "text": "Un robot programable introduce al niño en la lógica de la programación sin necesidad de un ordenador. Cambian la edad, la forma de programar y si hay que montarlo. Los datos son los de cada ficha de Amazon; los robots no se han probado."
+    },
+    {
+      "heading": "Para empezar a los 3–5 años",
+      "text": "A esta edad conviene un robot sencillo que se programe con tarjetas o botones. La ficha del coche robot MatataStudio lo presenta para niños de 3 a 5 años y como la versión más sencilla de la serie de robots codificables. El Botley 2.0 de Learning Resources se describe como un robot codificador de nueva generación para programar desde la primera vez.",
+      "picks": [
+        {
+          "asin": "B0CZ6R182M",
+          "name": "Robot Programable para Niños de 3-5 años, MatataStudio Tale-Bot Pro Robot Juguete de Codificación",
+          "text": "Robot programable para niños de 3 a 5 años de MatataStudio, la versión más sencilla de su serie, según la ficha. Se vende por un tercero en Amazon.es."
+        },
+        {
+          "asin": "B083T5G5ZK",
+          "name": "Learning Resources Botley 2.0 Robot Programable, Retos sin Pantallas, 5+",
+          "text": "Robot programable Botley 2.0 de Learning Resources, que permite codificar desde la primera vez, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Para montar y programar",
+      "text": "Con niños mayores, un kit que se monta añade el trabajo manual. El mBot de Makeblock se presenta como un kit para introducir a los niños a la programación; el Omegabot de Science4you, para construir y programar, y el R2-D2 de Clementoni, con más de 50 piezas para montar paso a paso.",
+      "picks": [
+        {
+          "asin": "B07XR98YYQ",
+          "name": "Makeblock mBot Juguete Stem Robots programables para niño Juguetes Controlados a Distancia",
+          "text": "Kit de robot Makeblock mBot para introducir a los niños en la programación, según la ficha. Se vende por un tercero en Amazon.es."
+        },
+        {
+          "asin": "B0CBDC7F2Y",
+          "name": "Science4you Robotics Omegabot - Kit de Robótica Educativo para Niños 8-11 Años, Set de Construcción",
+          "text": "Science4you Robotics Omegabot, kit de robótica educativa para construir y programar, según la ficha."
+        },
+        {
+          "asin": "B0FHW8D5R2",
+          "name": "Clementoni",
+          "text": "Clementoni R2-D2 con más de 50 piezas para montar paso a paso, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad que indica la ficha: de 3-5 años a 8-12 años según el modelo.",
+        "Si se programa con botones, tarjetas o una app, y si necesita móvil o tablet.",
+        "Si viene montado o hay que montarlo.",
+        "Si necesita pilas o carga por USB, y si van incluidas.",
+        "Si el niño tolera la frustración: montar un robot exige paciencia."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Cuál es la edad mínima para un robot programable?",
+          "a": "Las fichas del catálogo van de unos 3 años para los modelos más sencillos hasta 8-12 años para kits más avanzados."
+        },
+        {
+          "q": "¿Hace falta un móvil o una tablet?",
+          "a": "En algunos modelos sí, para la app; en otros se programa con botones o tarjetas. Lo indica cada ficha."
+        },
+        {
+          "q": "¿Es mejor montarlo o comprarlo ya montado?",
+          "a": "Montarlo añade trabajo manual y paciencia; uno montado permite empezar a programar al instante."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

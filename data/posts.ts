@@ -988,6 +988,30 @@ export const posts: Post[] = [
     relatedPosts: ["primer-instrumento-musical-infantil-que-elegir", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/instrumentos-musicales-infantiles", text: "Ver instrumentos musicales infantiles →" },
   },
+  {
+    slug: "maletin-de-pintura-infantil-que-elegir",
+    title: "Maletín de pintura infantil: caballete, pintura de dedos o set de dibujo",
+    seoTitle: "Maletín de pintura infantil: qué elegir",
+    excerpt: "Pintura de dedos para los pequeños, maletines con caballete para los mayores y sets de dibujo con muchas piezas: qué ofrece cada opción según las fichas del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 6,
+    relatedProducts: ["shuttle-art-53-pcs-kit-pintura-de-dedos-para-ninos-14-colores-pintura", "colorbaby-set-de-dibujo-infantil-set-de-arte-130-piezas-rotuladores-ce", "zenacolor-caballete-pintura-de-mesa-kit-completo-para-pintar-34-piezas", "artina-kit-de-pintura-con-maletin-caballete-de-madera-para-ninos-pieza", "buki-5440-professional-studio-artista-maletin-de-madera-con-caballete"],
+    relatedPosts: ["plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
+  },
+  {
+    slug: "robot-programable-para-ninos-por-edad",
+    title: "Robot programable para niños: cuál elegir según la edad",
+    seoTitle: "Robot programable para niños: cuál elegir",
+    excerpt: "Robots que se programan con botones, con app o montando piezas: qué edad indica cada ficha del catálogo y qué tipo de robot encaja con cada niño.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 6,
+    relatedProducts: ["robot-programable-para-ninos-de-3-5-anos-matatastudio-tale-bot-pro-rob", "learning-resources-botley-2-0-robot-programable-retos-sin-pantallas-5", "makeblock-mbot-juguete-stem-robots-programables-para-nino-juguetes-con", "science4you-robotics-omegabot-kit-de-robotica-educativo-para-ninos-8-1", "clementoni"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/robots-programacion-ninos", text: "Ver robots y programación →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
