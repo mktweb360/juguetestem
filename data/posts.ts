@@ -1060,6 +1060,30 @@ export const posts: Post[] = [
     relatedPosts: ["tren-de-madera-o-circuito-de-coches-que-regalar", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/coches-circuitos-vehiculos", text: "Ver coches, circuitos y vehículos →" },
   },
+  {
+    slug: "set-de-veterinario-o-medico-de-juguete-que-elegir",
+    title: "Set de veterinario o de médico de juguete: qué elegir para el juego de rol",
+    seoTitle: "Set de veterinario o médico de juguete",
+    excerpt: "Centro veterinario con peluches, maletín con perrito electrónico o botiquín para muñecos: qué ofrece cada set de juego de rol del catálogo según su ficha.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["melissa-doug-juego-de-veterinario-cuidado-de-mascotas-peluche-perro-pe", "battat-set-veterinario-con-cachorro-dalmata-de-peluche-y-transportin", "ecoiffier-centro-veterinario-incluye-perro-de-peluche-con-muchos-acces", "set-veterinario-de-hape", "nenuco-botiquin-de-emergencias-para-munecos"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/disfraces-juego-imaginativo", text: "Ver disfraces y juego imaginativo →" },
+  },
+  {
+    slug: "figuras-de-animales-de-granja-para-ninos-que-elegir",
+    title: "Figuras de animales de granja para niños: sets grandes, realistas y de colección",
+    seoTitle: "Figuras de animales de granja para niños",
+    excerpt: "Sets de 60 figuras, animales grandes y realistas o figuras Schleich: qué ofrece cada tipo de figuras de granja del catálogo según sus fichas.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["learning-resources-figuras-de-animales-de-la-granja-60-piezas-3-anos", "terra-by-battat-animales-de-granja-en-tubo-disenos-realistas", "buyger-animales-de-juguete-animales-de-granja-grandes-y-realistas", "schleich-farm-world"],
+    relatedPosts: ["figuras-de-dinosaurios-para-ninos-que-comprar", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/figuras-animales-dinosaurios", text: "Ver figuras de animales y dinosaurios →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
