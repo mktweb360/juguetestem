@@ -2982,6 +2982,149 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "set-de-veterinario-o-medico-de-juguete-que-elegir": [
+    {
+      "text": "El juego de veterinario o de médico es de los más repetidos entre los 3 y los 6 años: el niño cuida, examina y 'cura'. Esta guía separa los sets del catálogo según lo que incluyen sus fichas de Amazon; no los hemos probado. Revisa la edad mínima en cada ficha."
+    },
+    {
+      "heading": "Sets de veterinario con peluches",
+      "text": "El set de Melissa & Doug, según su ficha, permite cuidar un perro de peluche y un gato de peluche como verdaderos veterinarios. El de Battat trae un cachorro dálmata de peluche y un transportín, y su ficha lo presenta como un juego portátil para consultas y cuidados. El Centro veterinario de Ecoiffier incluye un perro de peluche con accesorios y está pensado para que tus peluches favoritos también reciban cuidados.",
+      "picks": [
+        {
+          "asin": "B074L8RV1F",
+          "name": "Melissa & Doug - Juego de Veterinario Cuidado de Mascotas: Peluche Perro, Peluche Gato + 25",
+          "text": "Set de veterinario de Melissa & Doug con perro y gato de peluche, según la ficha."
+        },
+        {
+          "asin": "B01MUDW7PS",
+          "name": "Battat Set Veterinario con Cachorro dálmata de Peluche y transportín",
+          "text": "Set de veterinario de Battat con cachorro dálmata de peluche y transportín, según la ficha."
+        },
+        {
+          "asin": "B089Q9PLLK",
+          "name": "Ecoiffier - Centro veterinario incluye perro de peluche con muchos accesorios (7600001908)",
+          "text": "Centro veterinario de Ecoiffier con perro de peluche y accesorios, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Con perrito que reacciona",
+      "text": "La ficha del Set Veterinario de Hape incluye un perrito electrónico que reacciona con varios sonidos a las interacciones de los niños.",
+      "picks": [
+        {
+          "asin": "B0F2FGDGF7",
+          "name": "Set Veterinario de Hape",
+          "text": "Set veterinario de Hape con perrito electrónico que reacciona con sonidos, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Botiquín para muñecos",
+      "text": "Si el niño ya tiene muñecos, el botiquín de Nenuco, según su ficha, contiene estetoscopio, termómetro, palito para la garganta, jeringuilla, tirita y mascarilla.",
+      "picks": [
+        {
+          "asin": "B08RRYMNN8",
+          "name": "Nenuco Botiquín de Emergencias para Muñecos",
+          "text": "Botiquín de emergencias de Nenuco para muñecos con estetoscopio, termómetro y tirita, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima y las piezas pequeñas de los accesorios.",
+        "Si el set incluye peluche o hay que tenerlo en casa.",
+        "Si el producto lleva pilas.",
+        "Si lo vende un tercero: revisa envío y devolución.",
+        "Si encaja con los muñecos o peluches que el niño ya tiene."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Veterinario o médico?",
+          "a": "Depende de lo que le guste: cuidar mascotas o peluches, o examinar a muñecos. Los dos sirven para el mismo juego de rol."
+        },
+        {
+          "q": "¿Desde qué edad?",
+          "a": "La edad indicada en cada ficha; los accesorios pequeños no son para menores de 3 años."
+        },
+        {
+          "q": "¿Hace falta un peluche aparte?",
+          "a": "Algunos sets lo traen y otros no; la ficha lo indica."
+        }
+      ]
+    }
+  ],
+  "figuras-de-animales-de-granja-para-ninos-que-elegir": [
+    {
+      "text": "Las figuras de animales de granja sirven para jugar a la granja, para aprender nombres de animales y para montar escenas con bloques o con un tapete. Esta guía las ordena según sus fichas de Amazon; no las hemos probado. Revisa la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Sets con muchas figuras",
+      "text": "El set de Learning Resources reúne, según su ficha, 60 figuras con 10 animales distintos, de vacas a gallinas, y se recomienda desde los 3 años. El de Terra by Battat incluye 12 animales de granja en miniatura en un tubo y, según su ficha, 60 animales en total.",
+      "picks": [
+        {
+          "asin": "B01LZS1DNO",
+          "name": "Learning Resources Figuras de Animales de la Granja, 60 Piezas, 3+ Años",
+          "text": "Set de 60 figuras con 10 animales de granja distintos, para 3+ años, según la ficha."
+        },
+        {
+          "asin": "B00TYO5W8I",
+          "name": "Terra by Battat - Animales de Granja en Tubo, diseños realistas",
+          "text": "Animales de granja de Terra by Battat en tubo, de diseño realista, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Figuras grandes y realistas",
+      "text": "Si prefieres menos animales pero más grandes, la ficha de BUYGER describe un set de 12 figuras realistas y de gran tamaño (vacas, cerdos, ovejas).",
+      "picks": [
+        {
+          "asin": "B0C2HKBFWK",
+          "name": "BUYGER Animales de Juguete, Animales de Granja Grandes y Realistas",
+          "text": "Set de 12 animales de granja grandes y realistas de BUYGER, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Figuras de colección",
+      "text": "Schleich Farm World ofrece figuras más detalladas. La ficha del set incluye ternero, potro mustang, gato, border collie y oca.",
+      "picks": [
+        {
+          "asin": "B0BSP2WZSS",
+          "name": "schleich FARM WORLD",
+          "text": "Set Schleich Farm World con ternero, potro mustang, gato, border collie y oca, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha: son piezas pequeñas.",
+        "El número de figuras y la variedad de animales.",
+        "El tamaño: las grandes son más fáciles de manejar.",
+        "Si lo vende un tercero: revisa envío y devolución.",
+        "Si ya tiene una granja o vallas: elige figuras de escala parecida."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Cuántas figuras hacen falta?",
+          "a": "Con diez animales distintos ya se monta una granja; más figuras amplían el juego."
+        },
+        {
+          "q": "¿Desde qué edad?",
+          "a": "Mira la edad de cada ficha; muchas indican desde 3 años."
+        },
+        {
+          "q": "¿Schleich o un set genérico?",
+          "a": "Schleich se describe con más detalle y los sets genéricos dan más cantidad. Depende de si quieres juego o colección."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
