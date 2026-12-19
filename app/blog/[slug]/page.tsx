@@ -2229,6 +2229,152 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "bloques-magneticos-para-ninos-como-elegir": [
+    {
+      "text": "Los bloques magnéticos se han vuelto uno de los regalos de construcción más habituales: se enganchan solos, se montan sin instrucciones y valen para jugar en solitario o en grupo. Lo que cambia entre sets es el número de piezas, las formas y los extras. Los datos de esta guía son los de cada ficha de Amazon; los modelos no se han probado."
+    },
+    {
+      "heading": "Cuántas piezas necesita un niño",
+      "text": "Un set de 40 a 60 piezas da para torres y casas sencillas; con 100 o más se pueden hacer construcciones mayores o jugar entre varios niños. No hace falta empezar por el más grande, aunque más piezas permiten más variedad.",
+      "picks": [
+        {
+          "asin": "B0DRJPBDY3",
+          "name": "Kaysaitoy 100 Piezas Bloques de Construcción Magnéticos Juguetes de Construcciones Magneticas Niños",
+          "text": "Set de 100 piezas de formas y colores, indicado en la ficha para niños de 3 años en adelante."
+        },
+        {
+          "asin": "B0DJRPG6TC",
+          "name": "Desire Deluxe Set con 100 Bloques Magnéticos para Niños a Partir de 3 Años, Juguete Pedagógico para",
+          "text": "Set de 100 bloques para niños a partir de 3 años, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "De viaje o con coches",
+      "text": "Si lo vas a llevar en el coche o a casa de los abuelos, un set con caja es más cómodo. Y si al niño le tiran los vehículos, hay sets con plataformas con ruedas o coches pull-back.",
+      "picks": [
+        {
+          "asin": "B0FD77V4XT",
+          "name": "Bloques Magneticos de Viaje 60 Piezas con Caja de Metal Portátil, Construcciones Magneticas Niños",
+          "text": "60 piezas con estuche metálico portátil, pensadas para viaje, según la ficha."
+        },
+        {
+          "asin": "B0FKG26MWL",
+          "name": "hahaland Construcciones Magneticas Niños, Caminos de Ciudad Magnetic Tiles",
+          "text": "38 piezas de carreteras magnéticas con 2 coches pull-back, para crear calles y cruces, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "Que la ficha indique la edad mínima y que sea la de tu hijo.",
+        "Que mencione la norma EN 71 u otra certificación de seguridad de juguetes; por ejemplo, la ficha de Magneo (120 piezas) dice que está certificado según EN71 y sin BPA.",
+        "Que las piezas sean lo bastante grandes para no tragarse: los imanes pequeños son un riesgo si se ingieren, y en ese caso hay que acudir a urgencias.",
+        "El número de piezas y de formas, y si incluye extras como ruedas o coches.",
+        "Que la caja permita guardar el set completo."
+      ]
+    },
+    {
+      "text": "Si ya tienes otro set de bloques magnéticos, mira en la ficha si el nuevo declara compatibilidad con otros juegos magnéticos, como hace la de Desire Deluxe en su versión micro.",
+      "picks": [
+        {
+          "asin": "B0G2SJFMZ4",
+          "name": "Magneo® Bloques Magnéticos Construcción Niños 120 Piezas (2 Coches)",
+          "text": "Set de 120 piezas con 2 coches, certificado según EN71 y sin BPA, según la ficha."
+        }
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se pueden dar bloques magnéticos?",
+          "a": "Las fichas de este catálogo indican desde 3 años. Con menores, el riesgo de ingerir piezas pequeñas es mayor; sigue siempre la edad del fabricante."
+        },
+        {
+          "q": "¿Cuántas piezas conviene comprar?",
+          "a": "Con 40 a 60 piezas se juega bien en solitario; con 100 o más hay más margen para construcciones grandes o varios niños."
+        },
+        {
+          "q": "¿Son compatibles entre marcas?",
+          "a": "Algunas fichas lo indican, otras no. Si quieres combinar sets, comprueba que la ficha lo declare."
+        }
+      ]
+    }
+  ],
+  "lego-classic-que-caja-elegir-primera-vez": [
+    {
+      "text": "Las cajas LEGO Classic no llevan instrucciones de un único modelo: dan ladrillos de colores para construir lo que se le ocurra al niño. Entre unas y otras cambian la cantidad de piezas, el tamaño y los extras. Los datos son los de cada ficha de Amazon; los sets no se han probado."
+    },
+    {
+      "heading": "Para empezar: una caja creativa",
+      "text": "Si es el primer set, una caja con ladrillos variados y alguna pieza especial da más libertad que un set temático. El maletín amarillo de LEGO Classic se describe con compartimentos de clasificación y piezas de colores, ruedas y ojos, útil para guardar y ordenar.",
+      "picks": [
+        {
+          "asin": "B075GQ87PV",
+          "name": "LEGO Classic Maletín creativo 10713",
+          "text": "LEGO Classic Maletín creativo 10713, con maleta amarilla y compartimentos de clasificación, según la ficha."
+        },
+        {
+          "asin": "B0B1LX1BXZ",
+          "name": "LEGO 10698 Classic Caja Ladrillos Creativos Grande, 2 Bases Verdes, Animales & 11023 Classic Base",
+          "text": "LEGO 10698 Classic Caja de Ladrillos Creativos Grande, con 2 bases verdes, indicada en la ficha para niños de 4 años en adelante."
+        }
+      ]
+    },
+    {
+      "heading": "Para los más pequeños",
+      "text": "LEGO DUPLO tiene piezas más grandes. La ficha de la caja de ladrillos DUPLO Classic 10913 la presenta como una caja de almacenamiento con variadas piezas; revisa la edad mínima en la ficha antes de comprar.",
+      "picks": [
+        {
+          "asin": "B07W4KVGJM",
+          "name": "LEGO Duplo Classic Caja de Ladrillos 10913",
+          "text": "LEGO DUPLO Classic Caja de Ladrillos 10913, una caja de almacenamiento con piezas variadas, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Con una idea de partida",
+      "text": "Si el niño prefiere una guía, el set de Ladrillos y Casas permite construir 6 lugares distintos para vivir: una casa familiar, un faro, un iglú, un castillo, una casita y un molino de viento, según la ficha. Y una placa base ayuda a que las construcciones no se muevan: la verde de 32 x 32 pernos da, según la ficha, un paisaje abierto para las creaciones.",
+      "picks": [
+        {
+          "asin": "B07W5PW3K8",
+          "name": "LEGO 11008 Classic Ladrillos y Casas, Set de Construcción Creativo, Juguetes para Niños y Niñas de",
+          "text": "LEGO 11008 Classic Ladrillos y Casas, con 6 construcciones posibles, según la ficha."
+        },
+        {
+          "asin": "B09BNVXRCY",
+          "name": "LEGO Classic Base Verde 11023",
+          "text": "LEGO Classic Base Verde 11023, placa de 32 x 32 pernos."
+        }
+      ]
+    },
+    {
+      "heading": "Cómo decidir",
+      "list": [
+        "Primer set y niño de 4 años o más: caja grande o maletín.",
+        "Con ganas de modelos concretos: ladrillos y casas.",
+        "Si ya tiene ladrillos: una base verde para ordenar las construcciones.",
+        "Hay niños menores de 4 años: mira siempre la edad mínima de la ficha, y valora DUPLO."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué diferencia hay entre LEGO Classic y los sets temáticos?",
+          "a": "Classic da ladrillos para construir lo que quieras; los sets temáticos traen un modelo concreto con instrucciones."
+        },
+        {
+          "q": "¿Hace falta una base verde?",
+          "a": "No, pero ayuda a que lo construido no se desarme al moverlo."
+        },
+        {
+          "q": "¿Desde qué edad?",
+          "a": "La ficha de la caja grande 10698 indica 4 años en adelante. Revisa la de cada set."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

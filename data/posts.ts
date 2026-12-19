@@ -940,6 +940,30 @@ export const posts: Post[] = [
     relatedPosts: ["beneficios-juego-libre-montessori", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
   },
+  {
+    slug: "bloques-magneticos-para-ninos-como-elegir",
+    title: "Bloques magnéticos para niños: cuántas piezas, qué comprobar y qué set elegir",
+    seoTitle: "Bloques magnéticos para niños: cómo elegir",
+    excerpt: "Sets de 40 a 150 piezas, de viaje o con coches: qué cambia entre unos bloques magnéticos y otros, qué comprobar en la ficha y qué modelos hay en el catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 6,
+    relatedProducts: ["kaysaitoy-100-piezas-bloques-de-construccion-magneticos-juguetes-de-co", "desire-deluxe-set-con-100-bloques-magneticos-para-ninos-a-partir-de-3", "magneo-bloques-magneticos-construccion-ninos-120-piezas-2-coches", "graceduck-bloques-magneticos-de-viaje-60-piezas-con-caja-de-metal-port", "hahaland-construcciones-magneticas-ninos-caminos-de-ciudad-magnetic-ti"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/bloques-magneticos-imanes", text: "Ver bloques magnéticos →" },
+  },
+  {
+    slug: "lego-classic-que-caja-elegir-primera-vez",
+    title: "LEGO Classic: qué caja elegir para empezar a construir en casa",
+    seoTitle: "LEGO Classic: qué caja elegir para empezar",
+    excerpt: "Maletín, caja grande, DUPLO o base verde: qué ofrece cada caja LEGO Classic del catálogo según su ficha y cuál encaja con un primer regalo de construcción libre.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 6,
+    relatedProducts: ["lego-classic-maletin-creativo-10713", "lego-10698-classic-caja-ladrillos-creativos-grande-2-bases-verdes-anim", "lego-duplo-classic-caja-de-ladrillos-10913", "lego-classic-base-verde-11023", "lego-11008-classic-ladrillos-y-casas-set-de-construccion-creativo-jugu"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/lego-clasicos-creativos", text: "Ver LEGO clásicos y creativos →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
