@@ -2375,6 +2375,154 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "pompas-de-jabon-para-ninos-que-comprar": [
+    {
+      "text": "Las pompas de jabón gustan a casi todas las edades y se gastan enseguida. Por eso conviene mirar qué formato compras: un pompero listo para usar, un pack para fiestas o una recarga grande. Los datos son los de cada ficha de Amazon; los productos no se han probado."
+    },
+    {
+      "heading": "Pomperos listos para usar",
+      "text": "Un frasco con varita es la opción más simple para un regalo o una bolsa de fiesta. Los de personajes, como los de Paw Patrol o Bluey de Dulcop, traen un frasco de 60 ml, según la ficha. Si necesitas varios, hay packs de 36 pomperos.",
+      "picks": [
+        {
+          "asin": "B07284JDPV",
+          "name": "DULCOP - Burbujas Paw Patrol/Patrulla Canina - Burbujas de Jabón - 60 Ml - 047709 - Blanco -",
+          "text": "Burbujas de Paw Patrol de Dulcop, con 1 frasco de 60 ml según la ficha."
+        },
+        {
+          "asin": "B07QY1HWJ9",
+          "name": "BUBBLE WORLD Pompero Unicornio 60ml, Pack de 36 pomperos, Burbujas de jabón niños, Regalos para",
+          "text": "Pack de 36 pomperos de unicornio de Bubble World, de 60 ml cada uno, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Recargas para no quedarse sin líquido",
+      "text": "Un pompero pequeño dura poco. Una recarga grande permite rellenarlo varias veces. La ficha de Gazillion habla de una solución segura y no tóxica que no mancha la ropa, y la de alldoro presenta una garrafa de 1200 ml lista para usar con tapón de rosca que mantiene la solución fresca.",
+      "picks": [
+        {
+          "asin": "B01HC3OOBI",
+          "name": "Gazillion Solución Premium de Pompas 1L en Botella| Burbujas, Vibrantes y Seguras",
+          "text": "Solución Premium de pompas de 1 litro, según la ficha segura y no tóxica."
+        },
+        {
+          "asin": "B092NJ5GSS",
+          "name": "alldoro Líquido para pompas de jabón, 1200 ml Listo para Usar, garrafa",
+          "text": "Líquido para pompas de 1200 ml listo para usar, con tapón de rosca."
+        }
+      ]
+    },
+    {
+      "heading": "Pompas gigantes",
+      "text": "Para pompas grandes hace falta un líquido pensado para ello. Pustefix ofrece una recarga XXL-Bubbles de 2,5 litros, según la ficha, para reponer el líquido de los juegos de pompas gigantes.",
+      "picks": [
+        {
+          "asin": "B077TXC3BD",
+          "name": "PUSTEFIX Recarga XXL-Bubbles 2,5 l",
+          "text": "Recarga Pustefix XXL-Bubbles de 2,5 litros, para juegos de pompas gigantes, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "Si el producto es un pompero o solo líquido de recarga.",
+        "La cantidad: 60 ml dura poco; 1 litro o más compensa si se juega a menudo.",
+        "Que la ficha indique que el líquido no es tóxico y la edad mínima del fabricante.",
+        "Si quieres pompas gigantes, que el líquido esté pensado para ello.",
+        "Para fiestas, packs con muchos pomperos."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué cantidad de líquido conviene comprar?",
+          "a": "Los frascos de 60 ml son para un rato de juego. Si se usa a menudo, una recarga de 1 litro o más sale más práctica."
+        },
+        {
+          "q": "¿Sirve cualquier líquido para pompas gigantes?",
+          "a": "Mejor uno pensado para ello; las fichas de Pustefix lo indican para juegos de pompas gigantes."
+        },
+        {
+          "q": "¿Son seguras para niños pequeños?",
+          "a": "Revisa la edad mínima de cada ficha y juega siempre con un adulto cerca, para evitar que se beba el líquido."
+        }
+      ]
+    }
+  ],
+  "xilofono-infantil-cual-elegir-madera-o-metal": [
+    {
+      "text": "El xilófono es de los primeros instrumentos que se regalan a un niño porque no requiere técnica: se golpea una tecla y suena. Entre unos modelos y otros cambian el material, los tonos y los extras. Los datos son los de cada ficha de Amazon; los modelos no se han probado."
+    },
+    {
+      "heading": "De varillas metálicas",
+      "text": "Un xilófono de varillas metálicas suele ser el más usado como primer instrumento. La ficha de Eichhorn lo describe con 8 tonos, mazo y libro, y con varillas metálicas de colores que permiten tocar melodías sencillas.",
+      "picks": [
+        {
+          "asin": "B0G751JBM9",
+          "name": "Eichhorn Música Xilófono para niños con 8 Tonos, mazo y Libro de Canciones con 5 Canciones",
+          "text": "Xilófono Eichhorn de 8 tonos con mazo y libro, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "De madera",
+      "text": "Los de madera ofrecen un aspecto más clásico. El arcoíris de Vilac trae 2 baquetas, y el de GICO es de madera con 8 tonos afinados en Do mayor (C-DUR), presentado como ideal para la educación musical temprana. Este último lo vende un tercero.",
+      "picks": [
+        {
+          "asin": "B07JZ6XRRS",
+          "name": "Vilac Xilófono arcoíris de Madera con 2 Baquetas",
+          "text": "Xilófono arcoíris de madera de Vilac con 2 baquetas, según la ficha."
+        },
+        {
+          "asin": "B01N5YEQ0V",
+          "name": "GICO Xilófono de madera con 8 tonos (C-DUR) para niños con 2 mazos y libro de canciones alemán",
+          "text": "Xilófono de madera de 8 tonos en Do mayor, con 2 mazos, según la ficha. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Para los más pequeños y para jugar en conjunto",
+      "text": "Para un bebé, la ficha de Baby Einstein Hape Piano Magic Touch lo presenta como el primer piano del bebé. Si se quieren varios sonidos, hay sets con varios instrumentos, como el de Buyger con 6 piezas: xilófono, maracas, castañuelas, triángulo, campanilla, pandereta y clarinete, según la ficha.",
+      "picks": [
+        {
+          "asin": "B07CP2FCCV",
+          "name": "Baby Einstein, Hape, Piano Magic Touch, Juguete Musical de Madera, Incluye 3 partituras y 6",
+          "text": "Piano Magic Touch de Baby Einstein y Hape, de madera, para el primer piano del bebé."
+        },
+        {
+          "asin": "B0F7X6ML9X",
+          "name": "BUYGER Juguetes Instrumentos Musicales Infantiles Bebés Niños 1 Año",
+          "text": "Set de instrumentos musicales Montessori de Buyger con xilófono, maracas, triángulo y otros. Se vende por un tercero en Amazon.es."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad mínima indicada en la ficha.",
+        "El número de tonos: 8 permite melodías sencillas.",
+        "Si incluye mazos o baquetas y de qué material son.",
+        "Si es de madera o metal, según el sonido y el estilo que prefieras.",
+        "Si se trata de un juguete suelto o de un set con varios instrumentos."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Cuántos tonos debe tener un xilófono infantil?",
+          "a": "Con 8 tonos se pueden tocar melodías sencillas, según las fichas del catálogo."
+        },
+        {
+          "q": "¿Madera o metal?",
+          "a": "Es una cuestión de sonido y estilo; la madera tiene un aspecto más clásico y el metal es el más habitual como primer xilófono."
+        },
+        {
+          "q": "¿A partir de qué edad?",
+          "a": "Depende de cada modelo; revisa la edad mínima de la ficha."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

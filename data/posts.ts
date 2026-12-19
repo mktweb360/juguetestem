@@ -964,6 +964,30 @@ export const posts: Post[] = [
     relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
     categoryCta: { href: "/tienda/lego-clasicos-creativos", text: "Ver LEGO clásicos y creativos →" },
   },
+  {
+    slug: "pompas-de-jabon-para-ninos-que-comprar",
+    title: "Pompas de jabón para niños: pomperos, recargas y pompas gigantes",
+    seoTitle: "Pompas de jabón para niños: qué comprar",
+    excerpt: "Pomperos individuales, recargas grandes y líquido para pompas gigantes: qué ofrece cada formato según las fichas del catálogo y cómo evitar quedarse sin líquido a media tarde.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["dulcop-burbujas-paw-patrol-patrulla-canina-burbujas-de-jabon-60-ml-047", "colorbaby-bubble-world-pompero-unicornio-60ml-pack-de-36-pomperos-burb", "gazillion-solucion-premium-de-pompas-1l-en-botella-burbujas-vibrantes", "alldoro-liquido-para-pompas-de-jabon-1200-ml-listo-para-usar-garrafa", "pustefix-recarga-xxl-bubbles-2-5-l"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/juegos-exterior-aire-libre", text: "Ver juegos de exterior →" },
+  },
+  {
+    slug: "xilofono-infantil-cual-elegir-madera-o-metal",
+    title: "Xilófono infantil: de madera o de metal, 8 tonos y qué mirar al comprar",
+    seoTitle: "Xilófono infantil: de madera o de metal",
+    excerpt: "Qué cambia entre un xilófono infantil de madera y uno de varillas metálicas, cuántos tonos necesita un niño y qué fichas del catálogo encajan con cada edad.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["eichhorn-musica-xilofono-para-ninos-con-8-tonos-mazo-y-libro-de-cancio", "vilac-xilofono-arcoiris-de-madera-con-2-baquetas", "gico-xilofono-de-madera-con-8-tonos-c-dur-para-ninos-con-2-mazos-y-lib", "buyger-juguetes-instrumentos-musicales-infantiles-bebes-ninos-1-ano", "baby-einstein-hape-piano-magic-touch-juguete-musical-de-madera-incluye"],
+    relatedPosts: ["primer-instrumento-musical-infantil-que-elegir", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/instrumentos-musicales-infantiles", text: "Ver instrumentos musicales infantiles →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
