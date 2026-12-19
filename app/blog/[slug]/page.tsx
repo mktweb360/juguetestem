@@ -2813,6 +2813,175 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "casa-de-munecas-de-madera-que-elegir": [
+    {
+      "text": "Una casa de muñecas es un juguete que dura años y que crece con el niño: primero se mueven los muebles y luego se inventan historias. Hay modelos de muy distinto tamaño. Esta guía repasa los que aparecen en el catálogo con datos de sus fichas de Amazon; no los hemos probado. Revisa en cada ficha la edad mínima y si los muebles van incluidos."
+    },
+    {
+      "heading": "Por número de plantas y tamaño",
+      "text": "La ficha de la casa de AIYAPLAY indica 69,5 cm de altura con tres niveles, balcón y escaleras. La de HOMCOM tiene 4 niveles y unas medidas de 60,5 x 30 x 80,5 cm, según la ficha. Mide el hueco antes de comprar: una casa de cuatro plantas ocupa más de lo que parece.",
+      "picks": [
+        {
+          "asin": "B0HKVJ31W7",
+          "name": "AIYAPLAY Casa de Muñecas de Madera 3 Pisos Balcón Escaleras 10 Muebles Rosa",
+          "text": "Casa de madera de 3 pisos, 69,5 cm de altura, con balcón, escaleras y 10 muebles, según la ficha."
+        },
+        {
+          "asin": "B01M4LNTM4",
+          "name": "HOMCOM Casa de Muñecas de Madera Muebles 4 Niveles 60,5x30x80,5 cm Rosa",
+          "text": "Casa de madera de 4 niveles de 60,5 x 30 x 80,5 cm, con muebles, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Techos extraíbles y puertas que se abren",
+      "text": "Para jugar cómodo importa poder meter la mano. La ficha de COSTWAY destaca los techos extraíbles por ambos lados y las puertas que se abren. La de ROBUD indica 5 habitaciones y 24 muebles.",
+      "picks": [
+        {
+          "asin": "B0DNW8FSVF",
+          "name": "COSTWAY Casa de muñecas de Madera, 3 Pisos con techos de Doble Cara y Puertas Que se abren, casa de",
+          "text": "Casa de madera de 3 pisos con techos extraíbles por ambos lados y puertas que se abren, según la ficha."
+        },
+        {
+          "asin": "B09324QJ58",
+          "name": "ROBUD Juego de casa de muñecas de Madera, 3 Cuentos, 5 Habitaciones, 24 Uds. Muebles, Pretender",
+          "text": "Casa de madera de 3 cuentos y 5 habitaciones con 24 muebles, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Plegable y con figuras",
+      "text": "La Little Dutch es una casa de madera plegable que, según su ficha, incluye accesorios, figuras y muebles; es la opción más fácil de guardar.",
+      "picks": [
+        {
+          "asin": "B0CHMGSNPG",
+          "name": "Little Dutch - Gran casa de muñecas de madera plegable con muchos accesorios, figuras y muebles de",
+          "text": "Casa de muñecas plegable de Little Dutch, con accesorios, figuras y muebles, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Ampliar con muebles",
+      "text": "Si la casa se queda corta de muebles, hay sets sueltos: el de ROBUD trae 28 piezas con sofá, cama, cocina y baño, según la ficha.",
+      "picks": [
+        {
+          "asin": "B0FNR2PWM9",
+          "name": "ROBUD Juego de Muebles de Madera para casa de muñecas, 28 Piezas, Accesorios para casa de muñecas",
+          "text": "Set de 28 piezas de muebles de madera para casa de muñecas, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha y las piezas pequeñas, sobre todo si hay hermanos menores.",
+        "Las medidas de la casa y del hueco donde irá.",
+        "Si los muebles van incluidos y cuántos.",
+        "Si hay que montarla y qué herramientas pide.",
+        "Que los muebles y figuras sean de una escala parecida."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿A partir de qué edad se usa una casa de muñecas?",
+          "a": "Depende del modelo y de sus piezas; sigue la edad que indique el fabricante en la ficha."
+        },
+        {
+          "q": "¿Hay que montarla?",
+          "a": "Muchas llegan desmontadas. La ficha de cada modelo indica si lleva montaje."
+        },
+        {
+          "q": "¿Sirven los muebles de otras marcas?",
+          "a": "A veces, si la escala es parecida. Comprueba las medidas antes de comprar."
+        }
+      ]
+    }
+  ],
+  "coches-y-vehiculos-de-juguete-que-regalar-a-ninos": [
+    {
+      "text": "Los coches son un regalo casi seguro, pero hay mucha diferencia entre un camión de obra para jugar en el suelo, un pack de coches pequeños y una pista para montar. Esta guía los separa con datos de las fichas de Amazon; no se han probado. Revisa la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Vehículos de obra",
+      "text": "Para jugar en el arenero o en el suelo, la ficha del Dickie Volvo FMX es un camión volquete de 26 cm con rueda libre y chasis articulado. El set Volvo de Dickie reúne tres vehículos de construcción.",
+      "picks": [
+        {
+          "asin": "B0DX6X7PTX",
+          "name": "Dickie, Volvo FMX camión volquete 26 cm con Rueda Libre, chasis articulado Flexible, Zona de Carga",
+          "text": "Camión volquete Volvo FMX de 26 cm con rueda libre y chasis articulado, con licencia Volvo, según la ficha."
+        },
+        {
+          "asin": "B0CMHCQMCT",
+          "name": "Dickie Toys- Vehículos de Obras Volvo Set Construcción, 3 Vehículos Juguete (Excavadora, Pala",
+          "text": "Set de tres vehículos de obra Volvo de Dickie Toys, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Coches pequeños para coleccionar",
+      "text": "Los coches a escala 1:64 se compran en packs. La ficha de Hot Wheels indica un pack de 5 coches Ferrari y otro de 10 con modelos que pueden variar. Majorette ofrece un Mercedes AMG metálico de 7,5 cm con ruedas libres y piezas móviles, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0FHKLTSS6",
+          "name": "Hot Wheels Pack de 5 Coches Ferrari a Escala 1:64",
+          "text": "Pack de 5 coches Ferrari Hot Wheels a escala 1:64, según la ficha."
+        },
+        {
+          "asin": "B000B6MKMO",
+          "name": "Hot Wheels Pack de 10 (Modelos Pueden Variar)",
+          "text": "Pack de 10 coches Hot Wheels; el modelo puede variar, según la ficha."
+        },
+        {
+          "asin": "B0FP5BXMXR",
+          "name": "Majorette, Mercedes AMG Premium, Coche metálico, 7,5 cm, Licencia Oficial, con Partes móviles",
+          "text": "Mercedes AMG de Majorette, metálico de 7,5 cm, con partes móviles, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Pistas y garajes",
+      "text": "Si el niño ya tiene coches, una pista alarga el juego. La Roll&Race, según su ficha, es un circuito flexible y enrollable de 400 cm. El VTech Parking VIP TutTut Bólidos es un aparcamiento y pista de juguete.",
+      "picks": [
+        {
+          "asin": "B0FDBKJVSF",
+          "name": "Roll&Race Pista de Coches para Niños, Circuito Flexible y Enrollable 400 cm",
+          "text": "Pista de coches flexible y enrollable de 400 cm, según la ficha."
+        },
+        {
+          "asin": "B0CWVL2R3Y",
+          "name": "VTech - Parking VIP TutTut Bólidos, Circuitos, Pistas y playsets de Juguete, Aparcamiento",
+          "text": "Parking VIP TutTut Bólidos de VTech, pista y aparcamiento de juguete, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima: los coches pequeños llevan piezas que no son para menores de 3 años.",
+        "Si el modelo del pack es aleatorio.",
+        "El material: metal para coleccionar, plástico grueso para jugar fuerte.",
+        "Si ya tiene pista: elige coches que quepan en ella.",
+        "El espacio para guardar una pista de 4 metros."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Hot Wheels o Majorette?",
+          "a": "Las fichas describen ambos como coches pequeños de metal. La diferencia está en el modelo y la licencia que le guste al niño."
+        },
+        {
+          "q": "¿Cuántos coches hacen falta?",
+          "a": "Con un pack pequeño y una pista se juega bien; añade más según el interés."
+        },
+        {
+          "q": "¿Son aptos para menores de 3 años?",
+          "a": "Mira la edad de cada ficha; los coches pequeños suelen llevar advertencia por piezas pequeñas."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

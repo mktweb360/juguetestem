@@ -1036,6 +1036,30 @@ export const posts: Post[] = [
     relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
     categoryCta: { href: "/tienda/figuras-animales-dinosaurios", text: "Ver figuras de animales y dinosaurios →" },
   },
+  {
+    slug: "casa-de-munecas-de-madera-que-elegir",
+    title: "Casa de muñecas de madera: qué mirar antes de elegir una",
+    seoTitle: "Casa de muñecas de madera: qué elegir",
+    excerpt: "Plantas, muebles incluidos, techos extraíbles y plegable: qué ofrecen las casas de muñecas de madera del catálogo según sus fichas y qué comprobar antes de comprar.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["aiyaplay-casa-de-munecas-de-madera-3-pisos-balcon-escaleras-10-muebles", "costway-casa-de-munecas-de-madera-3-pisos-con-techos-de-doble-cara-y-p", "homcom-casa-de-munecas-de-madera-muebles-4-niveles-60-5x30x80-5-cm-ros", "robud-juego-de-casa-de-munecas-de-madera-3-cuentos-5-habitaciones-24-u", "little-dutch-gran-casa-de-munecas-de-madera-plegable-con-muchos-acceso", "robud-juego-de-muebles-de-madera-para-casa-de-munecas-28-piezas-acceso"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "cocinita-o-supermercado-de-madera-que-elegir", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/munecas-casas-munecas", text: "Ver muñecas y casas de muñecas →" },
+  },
+  {
+    slug: "coches-y-vehiculos-de-juguete-que-regalar-a-ninos",
+    title: "Coches y vehículos de juguete para niños: de obra, de colección y con pista",
+    seoTitle: "Coches y vehículos de juguete: qué regalar",
+    excerpt: "Camiones de obra, packs de coches de metal y pistas para montar: qué ofrece cada tipo de vehículo de juguete según las fichas del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["dickie-toys-vehiculos-de-obras-volvo-set-construccion-3-vehiculos-jugu", "dickie-volvo-fmx-camion-volquete-26-cm-con-rueda-libre-chasis-articula", "hot-wheels-pack-de-5-coches-ferrari-a-escala-1-64", "hot-wheels-pack-de-10-modelos-pueden-variar", "majorette-mercedes-amg-premium-coche-metalico-7-5-cm-licencia-oficial", "roll-race-roll-race-pista-de-coches-para-ninos-circuito-flexible-y-enr", "vtech-parking-vip-tuttut-bolidos-circuitos-pistas-y-playsets-de-juguet"],
+    relatedPosts: ["tren-de-madera-o-circuito-de-coches-que-regalar", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/coches-circuitos-vehiculos", text: "Ver coches, circuitos y vehículos →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
