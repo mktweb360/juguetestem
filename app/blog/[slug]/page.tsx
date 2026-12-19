@@ -2665,6 +2665,154 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "juguetes-de-madera-para-bebes-de-un-ano-que-elegir": [
+    {
+      "text": "Hacia el primer año, los bebés agarran, apilan, golpean y escuchan. Los juguetes de madera encajan bien con esa etapa porque son resistentes y tienen formas sencillas. Esta guía repasa tres grupos de juguetes, con datos de las fichas de Amazon; no los hemos probado. Revisa siempre la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Apilables: torres y nidos",
+      "text": "Las torres de anillos se apilan, se tiran y se vuelven a montar. La torre Jollein tiene forma de guepardo y 5 anillos, según su ficha; la torre Small Foot Tigre Safari se forma al apilar anillos de madera; y el Janod Pure, un nido apilable de madera FSC, indicado desde los 12 meses.",
+      "picks": [
+        {
+          "asin": "B0D98BCZP2",
+          "name": "Jollein 120-001-68103 Torre apilable de Madera con Anillos",
+          "text": "Torre apilable de Jollein con forma de guepardo y 5 anillos, según la ficha."
+        },
+        {
+          "asin": "B08HK8C9TW",
+          "name": "11706 Torre de apilamiento Tigre Safari, Small Foot, de Madera, Juego de ensartar, a Partir de 12",
+          "text": "Torre de apilamiento Tigre Safari de Small Foot, con anillos de madera, según la ficha."
+        },
+        {
+          "asin": "B0DTQD8738",
+          "name": "Janod, Pure, Juguete Apilable Nido de Madera, Desde 12 Meses",
+          "text": "Janod Pure, juguete apilable nido de madera FSC, desde 12 meses según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Sensoriales y de sonido",
+      "text": "El sonido atrae a los bebés. La ficha de la lluvia de madera de Jollein explica que al darle la vuelta las bolas de colores fluyen por el interior transparente y producen un sonido de lluvia.",
+      "picks": [
+        {
+          "asin": "B0FJ6FHL7T",
+          "name": "Jollein Lluvia de madera para bebé, Lovely Birds, juguete para bebés a partir de 0 meses, con",
+          "text": "Lluvia de madera Lovely Birds de Jollein, que produce sonido de lluvia al girarla, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Libros y primeros puzles",
+      "text": "Un libro de madera ilustrado es un primer contacto con los animales. La ficha del Librito Montessori de Eichhorn lo indica para niños a partir de 12 meses, con animales.",
+      "picks": [
+        {
+          "asin": "B0DPJ8L955",
+          "name": "Eichhorn Librito Montessori de Madera, con Animales, 6 páginas, certificación FSC, con Anilla para",
+          "text": "Librito Montessori de madera de Eichhorn con animales, a partir de 12 meses según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha y las advertencias de piezas pequeñas.",
+        "Que el producto lleve marcado CE.",
+        "El material y el acabado: madera FSC o pinturas no tóxicas si se indica.",
+        "Que las piezas no se puedan soltar fácilmente.",
+        "Si el juguete encaja con lo que hace el bebé: apilar, agitar o mirar."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se pueden dar juguetes apilables?",
+          "a": "Depende del modelo: algunas fichas indican desde 12 meses. Sigue la edad del fabricante."
+        },
+        {
+          "q": "¿Madera o plástico para bebés?",
+          "a": "La madera es más resistente y tiene formas simples; el plástico suele ser más ligero. Lo importante es la edad indicada y la seguridad."
+        },
+        {
+          "q": "¿Cuántos juguetes necesita un bebé?",
+          "a": "Pocos y variados; con tres o cuatro de distinto tipo se juega bien."
+        }
+      ]
+    }
+  ],
+  "figuras-de-dinosaurios-para-ninos-que-comprar": [
+    {
+      "text": "Los dinosaurios son uno de los temas más constantes del juguete infantil, y hay figuras de muy distintos tipos: sets de muchas piezas, figuras grandes y modelos interactivos. Esta guía las ordena con datos de las fichas de Amazon; no se han probado. Revisa la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Un T-Rex para jugar y coleccionar",
+      "text": "Para quien prefiere pocas figuras y bien hechas, la ficha de la Schleich Dinosaurs describe un cuerpo macizo y una pintura detallada, para escenas prehistóricas.",
+      "picks": [
+        {
+          "asin": "B0744C2X26",
+          "name": "Schleich Dinosaurs",
+          "text": "Figura de T-Rex de Schleich, de cuerpo macizo y pintura detallada, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Sets con muchas figuras",
+      "text": "Un set de varias figuras da para organizar un mundo jurásico entero. La ficha de Fantesi indica que las figuras son de plástico duro y no se rompen con facilidad; hay sets de 24 y de 48 piezas.",
+      "picks": [
+        {
+          "asin": "B0BL6X51DT",
+          "name": "FANTESI 24 figuras de dinosaurio, juguete pequeño de 24 estilos",
+          "text": "Set de 24 figuras de dinosaurio pequeñas de Fantesi, de plástico duro, según la ficha."
+        },
+        {
+          "asin": "B0H38LZ5V8",
+          "name": "FANTESI 48 piezas de figuras de dinosaurio, juguetes de dinosaurios",
+          "text": "Set de 48 piezas de figuras de dinosaurio de Fantesi, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Con licencia e interactivos",
+      "text": "Si al niño le gusta Jurassic World, hay figuras con la licencia: la ficha del Mattel Jurassic World Rebirth Spinosaurus Tail Thrasher presenta una figura distintiva de la película, y la Primal Hatch es un dinosaurio interactivo en el que se golpea el huevo y la cría rompe la membrana para salir, según la ficha.",
+      "picks": [
+        {
+          "asin": "B0D9K5HB9Z",
+          "name": "Mattel Jurassic World Rebirth Tail Thrasher Spinosaurus Juguete Dinosaurio",
+          "text": "Mattel Jurassic World Rebirth Tail Thrasher Spinosaurus, según la ficha."
+        },
+        {
+          "asin": "B0DSL9L1ZS",
+          "name": "Primal Hatch - Dinosaurio Interactivo Jurassic World",
+          "text": "Primal Hatch, dinosaurio interactivo de Jurassic World con huevo que se rompe, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué mirar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha: las piezas pequeñas no son para menores de 3 años.",
+        "El tamaño de las figuras y el número de piezas.",
+        "El material: plástico duro o macizo.",
+        "Si te interesa una licencia concreta o figuras genéricas.",
+        "Si el niño juega a escenas: añade un tapete o una granja."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se pueden dar figuras de dinosaurios?",
+          "a": "Depende del modelo; muchas fichas indican a partir de 3 años por las piezas pequeñas. Sigue la del fabricante."
+        },
+        {
+          "q": "¿Un set grande o una figura buena?",
+          "a": "Un set da variedad para jugar; una figura detallada gusta más al coleccionista. Depende del niño."
+        },
+        {
+          "q": "¿Hay figuras para pintar?",
+          "a": "Sí, hay kits para pintar figuras de dinosaurio; el catálogo incluye alguno con material de pintura."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
