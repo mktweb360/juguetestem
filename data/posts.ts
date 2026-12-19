@@ -1012,6 +1012,30 @@ export const posts: Post[] = [
     relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
     categoryCta: { href: "/tienda/robots-programacion-ninos", text: "Ver robots y programación →" },
   },
+  {
+    slug: "juguetes-de-madera-para-bebes-de-un-ano-que-elegir",
+    title: "Juguetes de madera para bebés de un año: apilables, sensoriales y de motricidad",
+    seoTitle: "Juguetes de madera para bebés de un año",
+    excerpt: "Torres apilables, juguetes sensoriales y libros de madera para el primer año: qué ofrece cada tipo según las fichas del catálogo y qué comprobar antes de comprar.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 6,
+    relatedProducts: ["jollein-120-001-68103-torre-apilable-de-madera-con-anillos", "janod-pure-juguete-apilable-nido-de-madera-desde-12-meses", "11706-torre-de-apilamiento-tigre-safari-small-foot-de-madera-juego-de", "eichhorn-librito-montessori-de-madera-con-animales-6-paginas-certifica", "jollein-lluvia-de-madera-para-bebe-lovely-birds-juguete-para-bebes-a-p"],
+    relatedPosts: ["regalos-ninos-2-3-anos", "beneficios-juego-libre-montessori", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/juguetes-madera-bebes", text: "Ver juguetes de madera para bebés →" },
+  },
+  {
+    slug: "figuras-de-dinosaurios-para-ninos-que-comprar",
+    title: "Figuras de dinosaurios para niños: sets, figuras grandes y juego interactivo",
+    seoTitle: "Figuras de dinosaurios para niños: qué comprar",
+    excerpt: "Sets de 24 o 48 figuras, un T-Rex macizo para jugar o huevos que se rompen: qué ofrece cada tipo de figura de dinosaurio según las fichas del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-19",
+    readTime: 5,
+    relatedProducts: ["schleich-dinosaurs", "fantesi-24-figuras-de-dinosaurio-juguete-pequeno-de-24-estilos", "fantesi-48-piezas-de-figuras-de-dinosaurio-juguetes-de-dinosaurios", "mattel-jurassic-world-rebirth-tail-thrasher-spinosaurus-juguete-dinosa", "primal-hatch-dinosaurio-interactivo-jurassic-world"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo", "beneficios-juego-libre-montessori"],
+    categoryCta: { href: "/tienda/figuras-animales-dinosaurios", text: "Ver figuras de animales y dinosaurios →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
