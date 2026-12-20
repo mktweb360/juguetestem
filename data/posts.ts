@@ -1192,6 +1192,18 @@ export const posts: Post[] = [
     relatedPosts: ["maletin-de-pintura-infantil-que-elegir", "plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026"],
     categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
   },
+  {
+    slug: "kit-explorador-de-insectos-para-ninos-que-elegir",
+    title: "Kit explorador de insectos para niños: lupa, red y jaula, qué ofrece cada set",
+    seoTitle: "Kit explorador de insectos para niños",
+    excerpt: "Sets de caza de insectos de madera o plástico, cajas con lupa, prismáticos y un microscopio digital: qué dice la ficha de cada kit del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["ark-miido-juego-de-aventura-y-exploracion-de-insectos-de-madera-para-n", "dreamon-kit-de-caza-de-insectos-para-ninos-de-3-5-anos-jaula-de-madera", "funsland-kit-explorador-ninos-5-piezas-juego-de-caza-de-insectos-lupa", "terraride-2-piezas-caja-de-insectos-de-aumento-kit-explorador-ninos-ob", "kiztoys-kizplays-conjunto-explorador-al-aire-libre-juguetes-prismatico", "seekid-microscopio-para-ninos-con-set-de-accesorios-para-insectos"],
+    relatedPosts: ["kit-de-experimentos-cientificos-para-ninos-que-elegir", "kit-de-detective-para-ninos-que-elegir", "cometa-para-ninos-que-comprar"],
+    categoryCta: { href: "/tienda/disfraces-juego-imaginativo", text: "Ver juego imaginativo →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
