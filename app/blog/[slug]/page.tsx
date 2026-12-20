@@ -3395,6 +3395,153 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "juegos-de-punteria-para-ninos-bolos-y-petanca": [
+    {
+      "text": "Los juegos de puntería funcionan en jardín, parque o playa y se pueden jugar en familia. Esta guía separa los bolos y la petanca del catálogo según lo que dicen sus fichas de Amazon; no los hemos probado. Revisa la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Bolos de madera",
+      "text": "El juego de Eichhorn son 6 bolos de colores y una bola de madera para niños desde 3 años, para interior y exterior, según su ficha. El de Jacootoys incluye 10 pasadores con forma de animales y dos pelotas, y su ficha lo presenta como una forma de reconocer animales y contar. El de small foot Active lleva 9 bolos y 2 bolas, madera con certificado FSC y bolsa de transporte. El Cayro, de tamaño grande, se puede jugar entre 2 y 8 personas, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0DPJ87DHS",
+          "name": "Eichhorn",
+          "text": "Juego de 6 bolos de colores y una bola de madera de abedul, para 3+ años, según la ficha."
+        },
+        {
+          "asin": "B079GSVLHS",
+          "name": "Jacootoys Juego de Bolos de Madera con 10 Pasadores de Animales 2 Pelotas de Juguete Educativo para",
+          "text": "Bolos de madera con 10 pasadores de animales y dos pelotas, según la ficha."
+        },
+        {
+          "asin": "B08SJ1CNQY",
+          "name": "11912 Juego de Bolos Active, small foot, Madera cert. FSC® 100%, Juego Interior y Exterior, a",
+          "text": "Juego de bolos small foot Active con 9 bolos, 2 bolas y bolsa, madera FSC, según la ficha."
+        },
+        {
+          "asin": "B0BSL5W8ML",
+          "name": "Cayro - Bolos - + 3 Años - Modelo de Tamaño Grande de Madera - Juego Divertido de Mesa - Niños y",
+          "text": "Bolos grandes de madera de Cayro, para entre 2 y 8 jugadores, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Petanca de madera",
+      "text": "El juego GICO es de madera maciza con 8 bolas de 7 cm y una bola objetivo de unos 3 cm, para jardín o playa, según su ficha. El juego Compet' de madera se presenta para niños desde 4 años, con bolas y boliche incluidos.",
+      "picks": [
+        {
+          "asin": "B0B8DN1RC5",
+          "name": "GICO Juego de petanca de madera maciza, a rayas con 8 bolas, diámetro 7 cm. Fabricado en la UE",
+          "text": "Juego de petanca de madera maciza con 8 bolas de 7 cm, según la ficha."
+        },
+        {
+          "asin": "B0C5JVXBFL",
+          "name": "Juego de Petanca Compet' Juego al Aire Libre Niños 4+ de Madera",
+          "text": "Juego de petanca de madera para niños de 4+ años, con bolas y boliche, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima: algunas bolas y piezas son pequeñas.",
+        "Si es para interior, exterior o ambos.",
+        "El número de jugadores que admite.",
+        "El material: madera con certificado o acabado no tóxico, si te importa.",
+        "Si lo vende un tercero: revisa envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Bolos de madera o de plástico?",
+          "a": "Las fichas de madera destacan la resistencia; los de plástico suelen ser más ligeros. Depende del uso y del suelo."
+        },
+        {
+          "q": "¿Desde qué edad?",
+          "a": "Los bolos de Eichhorn indican 3+ años y el juego Compet' 4+. Sigue la edad de cada ficha."
+        },
+        {
+          "q": "¿Sirven en la playa?",
+          "a": "La petanca GICO se presenta para jardín o playa, según su ficha."
+        }
+      ]
+    }
+  ],
+  "zancos-y-combas-para-ninos-equilibrio-y-coordinacion": [
+    {
+      "text": "Los zancos y las combas son juegos clásicos que trabajan el equilibrio y la coordinación sin pantallas. Esta guía los separa según lo que dicen sus fichas de Amazon; no los hemos probado. Revisa la edad mínima y hazlos usar sobre suelo plano."
+    },
+    {
+      "heading": "Zancos de cubo, para empezar",
+      "text": "Los zancos de cubo de Lena son de plástico robusto y se indican para niños desde 3 años, según su ficha. Se juega en el jardín, en el parque o en casa.",
+      "picks": [
+        {
+          "asin": "B00091V9R8",
+          "name": "LENA - 61410 Tiesto Práctica Balance Balde Zancos por 3+ Años Niños, Multicolor",
+          "text": "Zancos de cubo de Lena, para 3+ años, de plástico robusto, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Zancos de madera",
+      "text": "Los zancos de Vilac son de madera maciza y miden 130 cm de altura, con reposapiés regulables en 3 posiciones, según su ficha; el fabricante indica 4 años o más. Los de small foot Active son de madera maciza, con dos lados que cambian el nivel de dificultad (plano o redondeado).",
+      "picks": [
+        {
+          "asin": "B00EQ7NR5I",
+          "name": "Vilac Zancos de Madera Maciza con reposapiés Verdes Regulables, 4 años+",
+          "text": "Zancos de madera de Vilac, 130 cm, con reposapiés regulables en 3 posiciones, según la ficha."
+        },
+        {
+          "asin": "B0CQK32CG6",
+          "name": "small foot Zancos de Madera Active, para niños de Altura Ajustable, Juguete para niños a Partir de",
+          "text": "Zancos de madera small foot Active, con lado plano y redondeado, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Combas",
+      "text": "La comba de Kleintober mide 220 cm, es ajustable, con mangos de madera de abedul y refuerzo central extraíble para principiantes, según su ficha. La de moses. lleva luces LED en tres modos y un contador de saltos.",
+      "picks": [
+        {
+          "asin": "B08SMFK4X2",
+          "name": "Kleintober Comba para niños, cuerda de saltar ajustable de 220 cm",
+          "text": "Comba de 220 cm ajustable con mangos de madera y refuerzo central extraíble, según la ficha."
+        },
+        {
+          "asin": "B09LBZVP5Z",
+          "name": "moses. 38137 - Cuerda de saltar ajustable con luces LED, 3 modos de iluminación diferentes y",
+          "text": "Comba con luces LED en 3 modos y contador de saltos, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima y la altura o el peso máximo que indica la ficha.",
+        "Si los zancos son regulables en altura.",
+        "Un suelo plano y sin obstáculos; supervisión de un adulto al empezar.",
+        "Si la comba es ajustable a la altura del niño.",
+        "Si lo vende un tercero: revisa envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Zancos de cubo o de madera?",
+          "a": "Los de cubo son más fáciles de empezar; los de madera ofrecen más altura y dificultad, según las fichas."
+        },
+        {
+          "q": "¿Hace falta casco?",
+          "a": "Las fichas no lo indican; para zancos altos conviene supervisión de un adulto y suelo plano."
+        },
+        {
+          "q": "¿Qué comba es mejor para empezar?",
+          "a": "La de refuerzo central extraíble está pensada para principiantes, según su ficha."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
