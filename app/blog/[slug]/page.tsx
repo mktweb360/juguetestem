@@ -4280,6 +4280,91 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "cajas-de-herramientas-de-juguete-para-ninos-que-elegir": [
+    {
+      "text": "Una caja de herramientas de juguete se elige por tres cosas que casi nunca están en la foto: si el taladro necesita pilas y cuántas, cuántas piezas hay de verdad para montar y de qué material son. Esta guía repasa siete del catálogo según sus fichas de Amazon; no los hemos probado. Cinco los venden terceros en Amazon.es, así que conviene revisar envío y devoluciones, y comprobar siempre la edad y las piezas pequeñas (tornillos, tuercas, clavos) en cada ficha antes de comprar."
+    },
+    {
+      "heading": "De madera, con maletín y para montar",
+      "text": "El set de Jerryvon trae un maletín de madera de 29 x 21 x 6,5 cm con dos cierres metálicos y asa de cuerda. Según su ficha, las herramientas y las piezas de montaje son de madera con acabado liso, el taladro atornilla y desatornilla con un botón de dos sentidos y viene con dos brocas, una de estrella y otra plana, y el manual propone montar coches, aviones y robots. Lo vende un tercero.",
+      "picks": [
+        {
+          "asin": "B0GJD3MH57",
+          "name": "Jerryvon Caja Herramientas Juguetes Niños 3 Años con Taladro, Regalo Niño",
+          "text": "Set de madera con maletín de 29 x 21 x 6,5 cm, taladro de dos sentidos con dos brocas y manual para montar coches, aviones y robots según la ficha; lo vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Las dos cajas de Bosch de Theo Klein",
+      "text": "Las dos las vende Amazon y comparten idea: una caja con asa y herramientas pensadas para manos pequeñas, y un destornillador eléctrico de Bosch con luz, sonido y rotación a derecha e izquierda. La ficha del maletín transparente enumera martillo, destornillador, llave inglesa y dos clavos de juguete, además de listones, tornillos y tuercas, y menciona elementos intercambiables. La de la caja con asa cita martillo, sierra y llave inglesa, y un taladro con broca giratoria e intercambiable.",
+      "picks": [
+        {
+          "asin": "B01CML4QAE",
+          "name": "Theo Klein 8394 - Bosch Maletín De Herramientas Con Atornillador De Acumuladores Ixolino II",
+          "text": "Maletín transparente con martillo, destornillador, llave inglesa y destornillador eléctrico Bosch con luz y sonido según la ficha; lo vende Amazon."
+        },
+        {
+          "asin": "B0002HWPB8",
+          "name": "Theo Klein Bosch Caja herramientas luz/sonido, a partir de 3 años",
+          "text": "Caja con asa con martillo, sierra, llave inglesa y destornillador eléctrico con luz y sonido según la ficha; lo vende Amazon."
+        }
+      ]
+    },
+    {
+      "heading": "Sets grandes de plástico, con más piezas",
+      "text": "El de Vanplay de 52 piezas incluye caja, taladro electrónico, destornillador, martillo y 12 pernos con 12 tuercas; su ficha avisa de que el taladro necesita 2 pilas AA que no vienen incluidas. El otro de Vanplay incluye motosierra, taladro eléctrico y sierra circular de juguete y necesita 7 pilas AA que no se incluyen, según la ficha. El banco de JONRRYIN tiene 46 piezas y, según su ficha, se transforma en banco, caja portátil o maleta con ruedas; su taladro gira hacia delante y hacia atrás con luces y sonidos. El banco de Lehoo Castle permite desmontar y montar vehículos de construcción con un taladro eléctrico o un destornillador manual.",
+      "picks": [
+        {
+          "asin": "B0H6HSZP2J",
+          "name": "Vanplay Juguetes Niños 3 4 Años Herramientas Juguete Juego Herramientas Regalo para Niños Niñas 3 4",
+          "text": "Set de 52 piezas con caja, taladro, destornillador, martillo, pernos y tuercas; el taladro necesita 2 pilas AA no incluidas según la ficha; lo vende un tercero."
+        },
+        {
+          "asin": "B0D4DSRTGD",
+          "name": "Vanplay Caja Herramientas Juguete Niños 3 Años con Motosierra Juguete, Taladro Eléctrico, Sierra",
+          "text": "Caja con motosierra, taladro y sierra circular de juguete; necesita 7 pilas AA no incluidas según la ficha; lo vende un tercero."
+        },
+        {
+          "asin": "B0FDKYZD9H",
+          "name": "JONRRYIN Banco de Herramientas para Niños, Caja de Herramientas, 46 Piezas",
+          "text": "Banco de 46 piezas que se convierte en caja portátil o maleta con ruedas, con taladro con luces y sonidos según la ficha; lo vende un tercero."
+        },
+        {
+          "asin": "B0DQ3NPZML",
+          "name": "Lehoo Castle Banco de Trabajo Jugete, Juego de Herramientas Infantil con Taladro y Vehículo, Caja",
+          "text": "Banco de trabajo con vehículos de construcción que se desmontan con taladro eléctrico o destornillador manual según la ficha; lo vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "Si el taladro lleva pilas incluidas y cuántas necesita: puede ir de 2 a 7 pilas AA.",
+        "El número real de piezas y cuántas son tornillos, tuercas o clavos pequeños.",
+        "El material de las herramientas y de la caja: madera o plástico, y si la ficha habla de bordes lisos.",
+        "La edad indicada en la ficha y las piezas pequeñas.",
+        "Si se puede guardar todo en la propia caja o maleta.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Llevan pilas los taladros de juguete?",
+          "a": "Según las fichas, los de Vanplay necesitan pilas AA que no se incluyen: 2 el de 52 piezas y 7 el de motosierra, taladro y sierra circular."
+        },
+        {
+          "q": "¿Qué diferencia hay entre el set de madera y los de plástico?",
+          "a": "El de Jerryvon trae herramientas y piezas de madera con acabado liso y un maletín de madera; los de Vanplay, JONRRYIN y Lehoo Castle son de plástico, con más piezas y luces o sonidos en algunos."
+        },
+        {
+          "q": "¿Qué se puede montar con ellas?",
+          "a": "El manual del set de madera propone coches, aviones y robots; el banco de Lehoo Castle permite desmontar y montar vehículos de construcción."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

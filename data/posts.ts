@@ -1264,6 +1264,18 @@ export const posts: Post[] = [
     relatedPosts: ["coches-y-vehiculos-de-juguete-que-regalar-a-ninos", "juguetes-reyes-magos-2026", "juguetes-regalo-navidad-ninos"],
     categoryCta: { href: "/tienda/coches-circuitos-vehiculos", text: "Ver coches, circuitos y vehículos →" },
   },
+  {
+    slug: "cajas-de-herramientas-de-juguete-para-ninos-que-elegir",
+    title: "Cajas de herramientas de juguete para niños: qué elegir según pilas, piezas y materiales",
+    seoTitle: "Cajas de herramientas de juguete: qué elegir",
+    excerpt: "Siete cajas y bancos de herramientas de juguete comparados por lo que dicen sus fichas: pilas necesarias, número de piezas, material y qué se puede montar.",
+    category: "Guías",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["jerryvon-caja-herramientas-juguetes-ninos-3-anos-con-taladro-regalo-ni", "theo-klein-8394-bosch-maletin-de-herramientas-con-atornillador-de-acum", "theo-klein-bosch-caja-herramientas-luz-sonido-a-partir-de-3-anos", "vanplay-juguetes-ninos-3-4-anos-herramientas-juguete-juego-herramienta", "vanplay-caja-herramientas-juguete-ninos-3-anos-con-motosierra-juguete", "jonrryin-banco-de-herramientas-para-ninos-caja-de-herramientas-46-piez", "lehoo-castle-banco-de-trabajo-jugete-juego-de-herramientas-infantil-co"],
+    relatedPosts: ["juguetes-reyes-magos-2026", "juguetes-regalo-navidad-ninos", "regalos-educativos-cumpleanos-guia"],
+    categoryCta: { href: "/tienda/cocinitas-juego-simbolico", text: "Ver juego simbólico →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
