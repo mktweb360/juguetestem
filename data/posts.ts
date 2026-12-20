@@ -1216,6 +1216,18 @@ export const posts: Post[] = [
     relatedPosts: ["juego-simbolico-juguetes-por-edad", "casa-de-munecas-de-madera-que-elegir", "cocinita-o-supermercado-de-madera-que-elegir"],
     categoryCta: { href: "/tienda/munecas-casas-munecas", text: "Ver muñecas y casas de muñecas →" },
   },
+  {
+    slug: "kit-de-costura-para-ninos-que-elegir",
+    title: "Kit de costura de fieltro para niños: qué proyectos incluye cada uno",
+    seoTitle: "Kit de costura para niños: qué elegir",
+    excerpt: "Kits de coser fieltro con piezas precortadas y agujas de plástico: bolsas, llaveros, muñecos y animales; qué dice la ficha de cada kit del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["krafun-kit-de-costura-para-ninos-5-anos-7-proyectos", "klever-kits-7-proyectos-de-costura-mi-primer-kit-de-costura-de-fieltro", "hahaland-kit-costura-de-nina-y-ninos-para-6-7-8-anos-manualidades-nino", "quokka-kit-de-costura-para-ninos-de-7-a-8-anos-manualidades-con-aguja", "yuegool-kit-costura-fieltro-ninos-6-anos-7-proyectos-cuentos-y-castill", "krafun-kit-costura-animales-ninos-5-anos-5-proyectos", "krafun-kit-costura-cachorros-gatitos-5-anos-8-munecos", "krafun-kit-costura-osito-amigos-7-anos-3-munecos"],
+    relatedPosts: ["kit-para-hacer-pulseras-ninos-que-elegir", "maletin-de-pintura-infantil-que-elegir", "pegatinas-para-ninos-reutilizables-3d-y-de-ventana"],
+    categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

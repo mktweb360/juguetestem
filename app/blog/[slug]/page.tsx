@@ -3927,6 +3927,95 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "kit-de-costura-para-ninos-que-elegir": [
+    {
+      "text": "Coser a mano con fieltro es una manualidad que trabaja la coordinación fina y la paciencia. Los kits para niños suelen traer las piezas precortadas, hilos, agujas de plástico y unas instrucciones ilustradas. Esta guía describe ocho kits del catálogo según sus fichas de Amazon; no los hemos probado. Los vende un tercero en Amazon.es: conviene revisar envío y devoluciones, y la edad mínima de cada ficha. Con una aguja de por medio, un adulto cerca ayuda."
+    },
+    {
+      "heading": "Kits de objetos útiles: bolsas, llaveros y organizadores",
+      "text": "El kit de KRAFUN de 7 proyectos incluye bolsa, adorno, almohada, tarjetero, organizador y llavero, con fieltro precortado y agujas de plástico, según su ficha, que lo recomienda desde 5 años. El de Klever Kits propone mini almohada, organizador, llavero, tarjeteros, fundas para tazas y bolsas de hilo, y su ficha lo indica para mayores de 6 años. El de hahaland suma 8 proyectos, entre ellos bolsa, almohada, marco de fotos, llavero, caja de lápices, tarjetero y marcapáginas, con telas de agujeros preperforados, según su ficha.",
+      "picks": [
+        {
+          "asin": "B091GXM2Y6",
+          "name": "KRAFUN Kit de Costura para Niños 5+ Años, 7 Proyectos",
+          "text": "Kit KRAFUN con 7 proyectos de fieltro precortado y agujas de plástico, desde 5 años según la ficha."
+        },
+        {
+          "asin": "B0CTTMWXYP",
+          "name": "Klever Kits 7 proyectos de costura: Mi primer kit de costura de fieltro: manualidades sencillas con",
+          "text": "Kit de Klever Kits con proyectos sencillos como organizador, llavero y fundas, para mayores de 6 años según la ficha."
+        },
+        {
+          "asin": "B0D5D2T7X3",
+          "name": "hahaland Kit Costura de Niña y Niños para 6 7 8 años, Manualidades Niños",
+          "text": "Kit hahaland con 8 proyectos y telas con agujeros preperforados, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Con niveles de dificultad y caja",
+      "text": "El kit para niños de 7 a 8 años que se anuncia con 3 niveles de dificultad trae manual de instrucciones y los agujeros preperforados, además de una caja de almacenamiento que facilita llevarlo de viaje, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0D83DVZ84",
+          "name": "Kit de Costura para Niños de 7 a 8 Años - Manualidades con Aguja e Hilo",
+          "text": "Kit con 3 niveles de dificultad, agujeros preperforados y caja de almacenamiento, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Kits para coser animales y personajes",
+      "text": "El kit de yuegool, para 6 años o más según su título, propone cinco personajes de fieltro, un castillo y un arcoíris para jugar a contar historias. Los kits de KRAFUN de animales incluyen cinco proyectos con búho, gato, zorro, león y oso y llaveros; ocho muñecos de perros y gatos; o tres muñecos (osito, mapache y búho) con etiquetas de tela, a partir de 7 años este último, según sus fichas.",
+      "picks": [
+        {
+          "asin": "B0HLD3LKL6",
+          "name": "yuegool Kit Costura Fieltro Niños 6+ Años, 7 Proyectos Cuentos y Castillo",
+          "text": "Kit de cuentos con cinco personajes, un castillo y un arcoíris de fieltro, según la ficha."
+        },
+        {
+          "asin": "B09GK6WQQ1",
+          "name": "KRAFUN Kit Costura Animales Niños 5+ Años, 5 Proyectos",
+          "text": "Kit KRAFUN de 5 animales de fieltro (búho, gato, zorro, león y oso) con llaveros, según la ficha."
+        },
+        {
+          "asin": "B0C2XYP6L3",
+          "name": "KRAFUN Kit Costura Cachorros & Gatitos 5+ Años, 8 Muñecos",
+          "text": "Kit KRAFUN con 8 muñecos de cachorros y gatitos, según la ficha."
+        },
+        {
+          "asin": "B08C7SWHY7",
+          "name": "KRAFUN Kit Costura Osito & Amigos 7+ Años, 3 Muñecos",
+          "text": "Kit KRAFUN con 3 muñecos (osito, mapache y búho), desde 7 años según el título."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha: varía entre 5 y 8 años según el kit.",
+        "Si las piezas vienen precortadas y con agujeros preperforados, que simplifica el primer proyecto.",
+        "Que las agujas sean de plástico, como indican varias fichas.",
+        "Qué se puede hacer con el resultado: objetos de uso diario o muñecos para jugar.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿A partir de qué edad se puede coser con un kit?",
+          "a": "Las fichas del catálogo indican desde 5 años en unos kits y desde 6, 7 u 8 años en otros; conviene seguir la edad de cada ficha y acompañar al niño."
+        },
+        {
+          "q": "¿Hace falta comprar hilo o tijeras aparte?",
+          "a": "Las fichas hablan de fieltro precortado, hilos y herramientas incluidos; revisa el contenido exacto de cada kit antes de comprar."
+        },
+        {
+          "q": "¿Qué kit es más sencillo para empezar?",
+          "a": "El que indica la edad más baja en su ficha y trae piezas precortadas y agujeros preperforados; los kits con niveles de dificultad permiten ir subiendo poco a poco."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
