@@ -1180,6 +1180,18 @@ export const posts: Post[] = [
     relatedPosts: ["maletin-de-pintura-infantil-que-elegir", "plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026"],
     categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
   },
+  {
+    slug: "pegatinas-para-ninos-reutilizables-3d-y-de-ventana",
+    title: "Pegatinas para niños: reutilizables, 3D y de ventana, qué ofrece cada set",
+    seoTitle: "Pegatinas para niños: qué set elegir",
+    excerpt: "Libros de pegatinas reutilizables, sets para crear pegatinas 3D y pegatinas de ventana: qué dice la ficha de cada set del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["joycat-libro-de-pegatinas-reutilizables-animales-50-reutilizables-pega", "buki-fk011-fabrica-de-pegatinas-set-de-pegatinas-3d-para-ninos-desde-6", "buki-fk026-pegatinas-en-3d", "maped-set-de-manualidades-para-ninos-pegatinas-para-ventanas-a-partir", "ticeyubime-set-de-100-pegatinas-realistas-de-animales-salvajes", "dtxybc-16-hojas-pegatinas-navidenas-infantiles-284-navidad-pegatinas-p"],
+    relatedPosts: ["maletin-de-pintura-infantil-que-elegir", "plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026"],
+    categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
