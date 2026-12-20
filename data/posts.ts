@@ -1240,6 +1240,18 @@ export const posts: Post[] = [
     relatedPosts: ["juguetes-de-madera-para-bebes-de-un-ano-que-elegir", "puzzle-infantil-como-elegir-por-edad-piezas", "mejores-juguetes-montessori-3-anos"],
     categoryCta: { href: "/tienda/puzzles-infantiles", text: "Ver puzzles infantiles →" },
   },
+  {
+    slug: "puzzles-de-suelo-y-puzzles-3d-para-ninos-que-elegir",
+    title: "Puzzles de suelo y puzzles 3D para niños: qué elegir según edad y número de piezas",
+    seoTitle: "Puzzles de suelo y 3D para niños: qué elegir",
+    excerpt: "Dos puzzles de suelo de cartón grueso y seis puzzles 3D de entre 32 y 522 piezas: qué dice la ficha de cada uno sobre edad, piezas y montaje.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["quokka-puzzle-gigante-de-suelo-para-ninos-3-a-5-anos-puzzle-xxl-5-a-6", "hzitcigm-puzzle-de-suelo-infantil-desde-3-anos-48-piezas-animales-mari", "educa-puzzle-balon-3d-laliga-32-piezas", "ravensburger-puzzle-3d-pokemon-72-piezas-6-anos", "ravensburger-puzzle-3d-globo-con-luz-180-piezas-6-anos", "ravensburger-puzzle-3d-caja-minecraft-216-piezas-8-anos", "ravensburger-puzzle-3d-ferrari-sf90-stradale-maqueta-coche-161-piezas", "ravensburger-puzzle-3d-sistema-solar-522-piezas-puzzle-6-anos"],
+    relatedPosts: ["puzzle-infantil-como-elegir-por-edad-piezas", "puzzles-de-madera-para-bebes-y-ninos-pequenos-que-elegir", "mejores-juguetes-montessori-3-anos"],
+    categoryCta: { href: "/tienda/puzzles-infantiles", text: "Ver puzzles infantiles →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
