@@ -4111,6 +4111,95 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "puzzles-de-suelo-y-puzzles-3d-para-ninos-que-elegir": [
+    {
+      "text": "Un puzzle de suelo se monta tumbado sobre la alfombra y tiene piezas grandes; uno en 3D se construye con piezas que encajan hasta formar un objeto. Esta guía describe ocho puzzles del catálogo según sus fichas de Amazon; no los hemos probado. Los dos de suelo los venden terceros en Amazon.es, así que conviene revisar envío y devoluciones. Comprueba siempre la edad y el tamaño de las piezas en la ficha antes de comprar."
+    },
+    {
+      "heading": "Puzzles de suelo con piezas grandes",
+      "text": "El puzzle de Quokka tiene casi 50 piezas con un mapa del mundo y, según su ficha, se amplía hasta 60 x 90 cm. El de Hzitcigm tiene 48 piezas de cartón grueso con una escena submarina de animales y plantas marinas, y su título lo indica desde 3 años. Los dos los venden terceros.",
+      "picks": [
+        {
+          "asin": "B0DPKTCRLY",
+          "name": "Puzzle Gigante de Suelo para Niños 3 a 5 Años - Puzzle XXL 5 a 6 Años",
+          "text": "Puzzle de suelo con mapa del mundo, casi 50 piezas, de hasta 60 x 90 cm según la ficha; lo vende un tercero."
+        },
+        {
+          "asin": "B0HFM3YZQJ",
+          "name": "Puzzle de Suelo Infantil Desde 3 años, 48 Piezas Animales Marinos",
+          "text": "Puzzle de suelo de 48 piezas de cartón grueso con animales marinos, desde 3 años según el título; lo vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Un puzzle 3D para empezar",
+      "text": "El balón 3D de LALIGA de Educa tiene 32 piezas de plástico, mide 14 cm una vez terminado y trae hoja de adhesivos e instrucciones, según su ficha. La ficha añade que se puede montar con otras formas además del balón.",
+      "picks": [
+        {
+          "asin": "B0F5WZF9XP",
+          "name": "Educa - Puzzle Balón 3D LALIGA 32 Piezas",
+          "text": "Balón 3D de 32 piezas de plástico, de 14 cm una vez montado, con adhesivos e instrucciones según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Puzzles 3D de Ravensburger por número de piezas",
+      "text": "Las fichas de Ravensburger describen la tecnología Easy Click: las piezas encajan sin pegamento y llevan un número en el reverso para guiar el montaje. El de Pokémon tiene 72 piezas y se indica para 6 años o más en el título; el del globo con luz tiene 180 piezas y también 6 años o más; el de la caja de Minecraft tiene 216 piezas y se indica para 8 años o más. El del Ferrari SF90 Stradale tiene 161 piezas y su ficha lo presenta como regalo para 8 años o más, y el del Sistema Solar es el de más piezas del grupo, 522, con 6 años o más en el título.",
+      "picks": [
+        {
+          "asin": "B0DDKV3D5Q",
+          "name": "Ravensburger - Puzzle 3D Pokémon 72 Piezas, +6 años",
+          "text": "Puzzle 3D de Pokémon de 72 piezas con Easy Click, desde 6 años según el título."
+        },
+        {
+          "asin": "B0B3JM2WKN",
+          "name": "Ravensburger - Puzzle 3D Globo con Luz 180 piezas, +6 años",
+          "text": "Puzzle 3D de globo terráqueo con luz de 180 piezas, desde 6 años según el título."
+        },
+        {
+          "asin": "B09SG22Z7R",
+          "name": "Ravensburger - Puzzle 3D Caja Minecraft 216 Piezas, +8 años",
+          "text": "Puzzle 3D de la caja de Minecraft de 216 piezas, desde 8 años según el título."
+        },
+        {
+          "asin": "B0DT4FQY3Y",
+          "name": "Ravensburger - Puzzle 3D Ferrari SF90 Stradale, Maqueta Coche 161 Piezas",
+          "text": "Puzzle 3D del Ferrari SF90 Stradale de 161 piezas, regalo para 8 años o más según la ficha."
+        },
+        {
+          "asin": "B079NPW2DZ",
+          "name": "Ravensburger - Puzzle 3D Sistema Solar 522 Piezas, Puzzle 6+ años",
+          "text": "Puzzle 3D del Sistema Solar de 522 piezas, desde 6 años según el título."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad indicada en la ficha y el tamaño de las piezas.",
+        "El número de piezas: 32 a 72 para empezar en 3D, más de 150 cuando ya tiene práctica.",
+        "Si el montaje es sin pegamento y las piezas van numeradas.",
+        "Dónde se va a montar y dónde se va a guardar o a exponer.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué diferencia hay entre un puzzle de suelo y uno normal?",
+          "a": "Los de suelo del catálogo tienen unas 48 piezas grandes de cartón grueso y se montan en el suelo, según sus fichas."
+        },
+        {
+          "q": "¿Los puzzles 3D llevan pegamento?",
+          "a": "Las fichas de Ravensburger indican que las piezas encajan sin pegamento con el sistema Easy Click."
+        },
+        {
+          "q": "¿Cuántas piezas elijo para empezar en 3D?",
+          "a": "En el catálogo, el balón de LALIGA tiene 32 piezas y los de 72 piezas son los siguientes en número."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
