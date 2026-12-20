@@ -4016,6 +4016,101 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "puzzles-de-madera-para-bebes-y-ninos-pequenos-que-elegir": [
+    {
+      "text": "Los primeros puzzles son de encaje: cada pieza tiene su hueco y suelen llevar un pomo, un mango o una clavija para agarrarla con la mano entera. Esta guía describe ocho puzzles de madera del catálogo según sus fichas de Amazon; no los hemos probado. Algunos los vende un tercero en Amazon.es y conviene revisar envío y devoluciones. Antes de comprar, comprueba la edad de la ficha y que las piezas sean grandes."
+    },
+    {
+      "heading": "Puzzles de 4 piezas para empezar",
+      "text": "Los puzzles de Goula, a partir de 1 año según su ficha, tienen 4 piezas con pivotes grandes: el del mar con ballena, pulpo, estrella de mar y pez, y el de la selva con león, cocodrilo, elefante y jirafa. Se encajan guiándose por la silueta o por el color interior, que coincide con el del animal. El de Airlab también es de 4 piezas (oso, zorro, elefante y león) y mide 14,5 x 14,5 x 1,2 cm; su ficha dice que las piezas son lo bastante grandes como para que no preocupe que se las trague el bebé, aunque conviene vigilar siempre el juego.",
+      "picks": [
+        {
+          "asin": "B00CBEM4I4",
+          "name": "Goula, Puzzle mar, Encajable de Madera a Partir de 1 año, Multicolor",
+          "text": "Puzzle de 4 piezas de animales marinos, con pivotes grandes, a partir de 1 año según la ficha."
+        },
+        {
+          "asin": "B01BMOX7TI",
+          "name": "Goula Puzzle Animales Selva, Encajable de Madera para niños - 1 Año +",
+          "text": "Puzzle de 4 piezas de animales de la selva, con pivotes grandes, a partir de 1 año según la ficha."
+        },
+        {
+          "asin": "B09MVPRNNG",
+          "name": "Airlab Puzzles de Madera, Juguete para Niños Bebe 18 Meses 1 2 3 Año",
+          "text": "Puzzle de 4 piezas de animales de 14,5 x 14,5 cm, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Con clavijas y con más piezas",
+      "text": "El puzzle de Melissa & Doug, indicado para 2 años en su título, tiene 8 piezas gruesas con clavijas con forma de vehículos como un coche de policía o una ambulancia. El de Fancy tiene 8 piezas de animales de granja y mide 25 x 19 cm, según su ficha.",
+      "picks": [
+        {
+          "asin": "B00HWHNMUO",
+          "name": "MELISSA & DOUG - Puzzle 2 Años de Vehículos, Puzzle de Madera con Clavijas para Fácil Agarre",
+          "text": "Puzzle de 8 piezas con clavijas de vehículos, para 2 años según el título."
+        },
+        {
+          "asin": "B0C859RVXW",
+          "name": "FANCY Baby Puzzle para Bebés 1 Año con 8 Piezas, Puzzle de Madera 25x19 cm, Puzles Encajables para",
+          "text": "Puzzle de 8 piezas de animales de granja de 25 x 19 cm, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Sets con mango",
+      "text": "El set de 6 puzzles Montessori se anuncia con seis temas (frutas, transporte, granja, océano, animales e insectos), cada uno con un mango redondeado para agarrar. El de Funsland trae 9 patrones de animales con mango, y su ficha dice que cumple la norma EN71 de seguridad de juguetes. Un set da más variedad, aunque también más piezas que guardar.",
+      "picks": [
+        {
+          "asin": "B0DRG1L1XW",
+          "name": "Rompecabezas Montessori Bebe Set 6 PCS Infantil Puzzle de Madera con Mango",
+          "text": "Set de 6 puzzles de madera con mango y seis temas distintos, según la ficha."
+        },
+        {
+          "asin": "B0DG5PZKRV",
+          "name": "Funsland Puzzle Madera 1 2 Año, Puzzles Infantiles de Madera con Mango, Juguetes Montessori Bebe",
+          "text": "Puzzle de madera con 9 patrones de animales y mango, con norma EN71 según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Un puzzle de formas",
+      "text": "El rompecabezas de encaje de Small Foot, de madera FSC 100% según su ficha, combina piezas de colores con forma de cuadrado, triángulo, pentágono y círculo; detrás de cada una aparece la cara de un animal y un espejo.",
+      "picks": [
+        {
+          "asin": "B0FKN61Z41",
+          "name": "Small Foot Rompecabezas de Encaje Montessori de Formas, Puzzle de Madera FSC® 100%, a Partir de 12",
+          "text": "Puzzle de formas de madera FSC con caras de animales y un espejo, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad de la ficha y el tamaño de las piezas.",
+        "Si trae pomos, mango o clavijas para agarrar con la mano entera.",
+        "El número de piezas: 4 para empezar, 8 o 9 cuando ya encaja bien.",
+        "Que cumpla la norma de seguridad de juguetes (EN71 o marcado CE) según la ficha.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se puede dar un puzzle de madera?",
+          "a": "Las fichas de Goula indican a partir de 1 año; revisa la edad de cada ficha y juega siempre con un adulto cerca."
+        },
+        {
+          "q": "¿Cuántas piezas debe tener el primero?",
+          "a": "Los puzzles del catálogo para empezar tienen 4 piezas; los de 8 o 9 piezas son un paso más."
+        },
+        {
+          "q": "¿Para qué sirven el mango o la clavija?",
+          "a": "Facilitan el agarre de las piezas con la mano entera, según las fichas."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

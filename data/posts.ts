@@ -1228,6 +1228,18 @@ export const posts: Post[] = [
     relatedPosts: ["kit-para-hacer-pulseras-ninos-que-elegir", "maletin-de-pintura-infantil-que-elegir", "pegatinas-para-ninos-reutilizables-3d-y-de-ventana"],
     categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
   },
+  {
+    slug: "puzzles-de-madera-para-bebes-y-ninos-pequenos-que-elegir",
+    title: "Puzzles de madera para bebés y niños pequeños: con mango, de encaje y de pocas piezas",
+    seoTitle: "Puzzles de madera para bebés: qué elegir",
+    excerpt: "Puzzles de encaje de 4 a 9 piezas, con mango o con clavijas: qué dice la ficha de cada puzzle de madera del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["goula-puzzle-mar-encajable-de-madera-a-partir-de-1-ano-multicolor", "jumbo-goula-puzzle-animales-selva-encajable-de-madera-para-ninos-1-ano", "airlab-puzzles-de-madera-juguete-para-ninos-bebe-18-meses-1-2-3-ano", "melissa-doug-puzzle-2-anos-de-vehiculos-puzzle-de-madera-con-clavijas", "newzc-rompecabezas-montessori-bebe-set-6-pcs-infantil-puzzle-de-madera", "funsland-puzzle-madera-1-2-ano-puzzles-infantiles-de-madera-con-mango", "fancy-baby-puzzle-para-bebes-1-ano-con-8-piezas-puzzle-de-madera-25x19", "small-foot-rompecabezas-de-encaje-montessori-de-formas-puzzle-de-mader"],
+    relatedPosts: ["juguetes-de-madera-para-bebes-de-un-ano-que-elegir", "puzzle-infantil-como-elegir-por-edad-piezas", "mejores-juguetes-montessori-3-anos"],
+    categoryCta: { href: "/tienda/puzzles-infantiles", text: "Ver puzzles infantiles →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
