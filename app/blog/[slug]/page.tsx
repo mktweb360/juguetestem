@@ -3252,6 +3252,149 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "cometa-para-ninos-que-comprar": [
+    {
+      "text": "Una cometa es un juguete de exterior sencillo: se monta, se sale al parque o a la playa y se echa a volar. Las diferencias están en el tamaño, la dificultad de montaje y si el niño la puede decorar. Esta guía las ordena con datos de las fichas de Amazon; no las hemos probado. Revisa la edad indicada y las instrucciones de montaje."
+    },
+    {
+      "heading": "Cometas grandes de una línea",
+      "text": "La cometa delta de HONBO mide 137 x 79 cm con dos colas arcoíris de unos 4 metros, e incluye mango con línea de vuelo antienredos y bolsa de almacenamiento, según su ficha. La de Mirriverse tiene forma de dragón, 140 cm de envergadura, hilo de 100 m con mango y varillas encajables, según su ficha.",
+      "picks": [
+        {
+          "asin": "B07SQXJC7J",
+          "name": "HONBO Cometa infantil grande delta Kites para niños y adultos para juegos de playa, perfecto para",
+          "text": "Cometa delta de HONBO de 137 x 79 cm con colas y línea de vuelo antienredos, según la ficha."
+        },
+        {
+          "asin": "B0H7RHHPFW",
+          "name": "Mirriverse Cometa monohilo con Forma de dragón, 140 cm de envergadura, Azul",
+          "text": "Cometa de dragón de Mirriverse de 140 cm de envergadura, con hilo de 100 m y varillas encajables, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Para pintar y volar",
+      "text": "El kit de Twiddlers incluye tres cometas de 65 x 65 cm y rotuladores de acuarela para que cada niño las decore antes de salir a volarlas, según su ficha.",
+      "picks": [
+        {
+          "asin": "B08DNYJC6G",
+          "name": "THE TWIDDLERS Kit de 3 Cometas para Pintar y Volar (Extra Grandes 65x65 cm) - Manualidades y Juegos",
+          "text": "Kit de 3 cometas de 65 x 65 cm para pintar, con rotuladores de acuarela, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Una opción sencilla",
+      "text": "La cometa de una línea azul y multicolor de TK Gruppe incluye cuerda de 80 m y carrete, y se presenta para niños y adultos en la playa, el parque o las vacaciones, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0H4P5RH9N",
+          "name": "Cometa de una línea Azul y Multicolor con Cuerda de 80 m",
+          "text": "Cometa de una línea azul y multicolor con cuerda de 80 m y carrete, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad y si necesita supervisión de un adulto para montarla.",
+        "El largo de la cuerda y si el mango o carrete va incluido.",
+        "Si hay que encajar varillas: mira el tiempo de montaje.",
+        "Vuela siempre en un espacio abierto, lejos de cables eléctricos y de personas.",
+        "Si lo vende un tercero: revisa envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué cometa es más fácil de volar?",
+          "a": "Las fichas hablan de cometas de una línea con mango; la facilidad depende del viento y de la edad del niño."
+        },
+        {
+          "q": "¿Se puede regalar a un niño pequeño?",
+          "a": "Comprueba la edad de la ficha; la cuerda y el montaje requieren a un adulto."
+        },
+        {
+          "q": "¿Sirve para la playa?",
+          "a": "Varias fichas la presentan para playa, parque y vacaciones."
+        }
+      ]
+    }
+  ],
+  "arena-cinetica-para-ninos-que-set-elegir": [
+    {
+      "text": "La arena cinética se moldea sin mancharse como la arena de playa y no se seca. Es un juego sensorial pensado para casa. Esta guía separa los formatos del catálogo según sus fichas de Amazon; no los hemos probado. Revisa la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Packs de arena sola",
+      "text": "La arena marrón de 907 g es, según su ficha, una arena que se pega a sí misma pero no a las manos, y ayuda a la motricidad fina. Es la opción para quien ya tiene moldes o prefiere usar herramientas de casa.",
+      "picks": [
+        {
+          "asin": "B07VLBWKWQ",
+          "name": "Kinetic Sand Arena Magica Marrón 907g Arena Kínetica Moldea y CREA +3 años",
+          "text": "Kinetic Sand marrón de 907 g, para 3+ años, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Sets con tema",
+      "text": "El Set Helados incluye, según su ficha, 454 g de arena con tres aromas (fresa, chocolate y vainilla), bandeja, copa, molde de cono, cuchara, pala y prensa. La Máquina de Helados trae 400 g en tres colores con moldes y dos conos. El Reino Unicornios incluye 907 g en morado, rosa, turquesa y blanco, con escenario y figura de unicornio.",
+      "picks": [
+        {
+          "asin": "B08FCRF2Q3",
+          "name": "Kinetic Sand Set Helados Arena Magica 454g con 3 Aromas y 6 Herramientas",
+          "text": "Set Helados de Kinetic Sand de 454 g con tres aromas y 6 herramientas, según la ficha."
+        },
+        {
+          "asin": "B0CCW5QJWJ",
+          "name": "Kinetic Sand Máquina de Helados Arena Magica 400g con Moldes y 2 Conos",
+          "text": "Máquina de Helados de Kinetic Sand de 400 g con moldes y 2 conos, según la ficha."
+        },
+        {
+          "asin": "B09MWHN8K9",
+          "name": "Kinetic Sand - Reino Unicornios Arena Magica",
+          "text": "Reino Unicornios de Kinetic Sand con 907 g de arena y figura de unicornio, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Formato grande",
+      "text": "La bolsa de NiToy son 5 kg en 5 colores. Su ficha indica que ha sido probada por laboratorios de pruebas independientes y que sirve para juego en interior.",
+      "picks": [
+        {
+          "asin": "B09NKMGN1D",
+          "name": "NiToy 5 kg de arena de juego moldeable en 5 colores, nunca se pega ni se seca, juguete ideal para",
+          "text": "Arena moldeable de NiToy, 5 kg en 5 colores, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha y la supervisión de un adulto.",
+        "La cantidad: 400 g llega para un set; 907 g o 5 kg dan para juego libre.",
+        "Si incluye moldes o hay que comprarlos aparte.",
+        "Una bandeja o mesa con borde para recoger la arena.",
+        "Si lo vende un tercero: revisa envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿La arena cinética se seca?",
+          "a": "Según las fichas de Kinetic Sand, no se seca, aunque conviene guardarla cerrada."
+        },
+        {
+          "q": "¿Mancha?",
+          "a": "Las fichas dicen que se pega a sí misma y no a las manos; en superficies porosas conviene usar una bandeja."
+        },
+        {
+          "q": "¿Mejor arena sola o set?",
+          "a": "Si hay moldes en casa, la arena sola; si quieres un juego con tema, un set."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

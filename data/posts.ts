@@ -1108,6 +1108,30 @@ export const posts: Post[] = [
     relatedPosts: ["robot-programable-para-ninos-por-edad", "kit-de-detective-para-ninos-que-elegir", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/robots-programacion-ninos", text: "Ver robots y programación para niños →" },
   },
+  {
+    slug: "cometa-para-ninos-que-comprar",
+    title: "Cometa para niños: dragón, delta o kit para pintar y volar",
+    seoTitle: "Cometa para niños: qué comprar",
+    excerpt: "Cometa de dragón, delta con colas o kit de tres cometas para pintar: qué ofrece cada modelo del catálogo según su ficha y qué mirar antes de comprar.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["mirriverse-cometa-monohilo-con-forma-de-dragon-140-cm-de-envergadura-a", "honbo-cometa-infantil-grande-delta-kites-para-ninos-y-adultos-para-jue", "the-twiddlers-kit-de-3-cometas-para-pintar-y-volar-extra-grandes-65x65", "tk-gruppe-timo-klingler-cometa-de-una-linea-azul-y-multicolor-con-cuer"],
+    relatedPosts: ["pompas-de-jabon-para-ninos-que-comprar", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/juegos-exterior-aire-libre", text: "Ver juegos de exterior →" },
+  },
+  {
+    slug: "arena-cinetica-para-ninos-que-set-elegir",
+    title: "Arena cinética para niños: packs de arena, sets con moldes y formato grande",
+    seoTitle: "Arena cinética para niños: qué set elegir",
+    excerpt: "Packs de 907 g, sets con moldes de helados o unicornios y bolsas de 5 kg: qué ofrece cada formato de arena moldeable del catálogo según su ficha.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["kinetic-sand-arena-magica-marron-907g-arena-kinetica-moldea-y-crea-3-a", "kinetic-sand-set-helados-arena-magica-454g-con-3-aromas-y-6-herramient", "kinetic-sand-maquina-de-helados-arena-magica-400g-con-moldes-y-2-conos", "kinetic-sand-reino-unicornios-arena-magica", "nitoy-5-kg-de-arena-de-juego-moldeable-en-5-colores-nunca-se-pega-ni-s"],
+    relatedPosts: ["plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
