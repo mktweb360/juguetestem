@@ -3759,6 +3759,85 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "kit-explorador-de-insectos-para-ninos-que-elegir": [
+    {
+      "text": "Un kit de explorador sirve para salir al jardín o al parque con red, lupa y frasco. Hay sets de madera, de plástico y alguno con microscopio. Esta guía describe seis kits del catálogo según sus fichas de Amazon; no los hemos probado. Los vende un tercero en Amazon.es: conviene revisar envío y devoluciones, y la edad mínima de cada ficha."
+    },
+    {
+      "heading": "Sets de madera",
+      "text": "El set de aventura de madera maciza de 10 piezas incluye red, una bolsa de lona y una jaula de observación, donde se pueden guardar las piezas pequeñas, según su ficha. El kit de Dreamon, para 3-5 años según su título, trae jaula de madera, aspirador, red y bolsa, con guía de ciencia y brújula.",
+      "picks": [
+        {
+          "asin": "B0H4TVRLS7",
+          "name": "Juego de aventura y exploración de insectos de madera para niños, set de 10 piezas con red",
+          "text": "Set de aventura de madera de 10 piezas con red, jaula y bolsa de lona, según la ficha."
+        },
+        {
+          "asin": "B0FWJ5Z7FW",
+          "name": "Dreamon Kit de Caza de Insectos para Niños de 3-5 Años: Jaula de Madera, Aspirador, Red y Bolsa -",
+          "text": "Kit Dreamon de caza de insectos: jaula de madera, aspirador, red y bolsa, para 3-5 años según el título."
+        }
+      ]
+    },
+    {
+      "heading": "Kits de plástico con lupa y frascos",
+      "text": "El kit de Funsland trae caja de recolección, clip de cápsula, pinzas, red de mariposas, lupa y 12 insectos de plástico, según su ficha. La caja de insectos de Terraride incluye 2 frascos de observación con lupa y 3 herramientas, y una lupa independiente de 3x y 6x aumentos, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0DB1M2GHJ",
+          "name": "Funsland Kit Explorador Niños, 5 Piezas Juego de Caza de Insectos, Lupa, con 12 Insectos Falsos",
+          "text": "Kit Funsland de 5 piezas con red, lupa, pinzas y 12 insectos de plástico, según la ficha."
+        },
+        {
+          "asin": "B0FB9B472X",
+          "name": "TERRARIDE 2 Piezas Caja de Insectos de Aumento, Kit Explorador Niños, Observatorio Insectos con",
+          "text": "Kit Terraride con 2 frascos de observación, lupa de 3x y 6x y 3 herramientas, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Prismáticos y microscopio",
+      "text": "El conjunto de Kizplays se anuncia como pack de 22 kits de exploración, con prismáticos de aumento 4x30, según su ficha. El microscopio de SEEKID se presenta con pantalla IPS de 2 pulgadas, hasta 1000X de aumento, 8 luces LED y función de foto y vídeo, según su ficha; es un producto más caro de usar en casa y no para el campo.",
+      "picks": [
+        {
+          "asin": "B09C31LZ57",
+          "name": "Kizplays Conjunto Explorador al aire libre Juguetes, Prismáticos para niños Conjunto Explorador",
+          "text": "Conjunto explorador con prismáticos 4x30, según la ficha."
+        },
+        {
+          "asin": "B0HDYVBQJQ",
+          "name": "SEEKID Microscopio para Niños con Set de Accesorios para Insectos",
+          "text": "Microscopio con pantalla de 2 pulgadas, hasta 1000X y accesorios para insectos, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha: hay piezas pequeñas, como los insectos de plástico.",
+        "Si trae red, lupa y jaula, o solo parte del equipo.",
+        "El material: madera maciza o plástico.",
+        "Si es para el campo (prismáticos, red) o para observar en casa (microscopio).",
+        "Un adulto cerca al salir, sobre todo cerca de agua o matorrales."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Hay que soltar los insectos?",
+          "a": "Conviene observarlos un rato y devolverlos al lugar donde se cogieron."
+        },
+        {
+          "q": "¿Qué kit es de madera?",
+          "a": "El set de aventura de 10 piezas y el kit de Dreamon con jaula de madera, según sus fichas."
+        },
+        {
+          "q": "¿Sirve un microscopio para niños pequeños?",
+          "a": "Revisa la edad de la ficha; es un producto más delicado que una lupa."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
