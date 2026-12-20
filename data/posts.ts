@@ -1132,6 +1132,30 @@ export const posts: Post[] = [
     relatedPosts: ["plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
   },
+  {
+    slug: "juegos-de-punteria-para-ninos-bolos-y-petanca",
+    title: "Juegos de puntería para niños: bolos de madera y petanca para jardín",
+    seoTitle: "Bolos y petanca para niños: qué elegir",
+    excerpt: "Bolos de madera con pasadores de animales, juego de bolos small foot o petanca de madera: qué ofrece cada juego de puntería del catálogo según su ficha.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["eichhorn", "jacootoys-juego-de-bolos-de-madera-con-10-pasadores-de-animales-2-pelo", "11912-juego-de-bolos-active-small-foot-madera-cert-fsc-100-juego-inter", "cayro-bolos-3-anos-modelo-de-tamano-grande-de-madera-juego-divertido-d", "gico-juego-de-petanca-de-madera-maciza-a-rayas-con-8-bolas-diametro-7", "vilac-juego-de-petanca-compet-juego-al-aire-libre-ninos-4-de-madera"],
+    relatedPosts: ["cometa-para-ninos-que-comprar", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/juegos-exterior-aire-libre", text: "Ver juegos de exterior →" },
+  },
+  {
+    slug: "zancos-y-combas-para-ninos-equilibrio-y-coordinacion",
+    title: "Zancos y combas para niños: juegos de equilibrio y coordinación al aire libre",
+    seoTitle: "Zancos y combas para niños: qué elegir",
+    excerpt: "Zancos de madera con reposapiés, zancos de cubo o combas ajustables: qué ofrece cada juego de equilibrio del catálogo según su ficha.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["lena-61410-tiesto-practica-balance-balde-zancos-por-3-anos-ninos-multi", "vilac-zancos-de-madera-maciza-con-reposapies-verdes-regulables-4-anos", "small-foot-zancos-de-madera-active-para-ninos-de-altura-ajustable-jugu", "kleintober-comba-para-ninos-cuerda-de-saltar-ajustable-de-220-cm", "moses-38137-cuerda-de-saltar-ajustable-con-luces-led-3-modos-de-ilumin"],
+    relatedPosts: ["juegos-de-punteria-para-ninos-bolos-y-petanca", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
+    categoryCta: { href: "/tienda/juegos-exterior-aire-libre", text: "Ver juegos de exterior →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
