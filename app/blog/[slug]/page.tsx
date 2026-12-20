@@ -3674,6 +3674,91 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "pegatinas-para-ninos-reutilizables-3d-y-de-ventana": [
+    {
+      "text": "Las pegatinas sirven para jugar en el coche, en un viaje o un día de lluvia. Cambia mucho entre un libro reutilizable, un set para fabricarlas y unas pegatinas de papel. Esta guía describe seis sets del catálogo según sus fichas de Amazon; no los hemos probado. Antes de comprar, revisa la edad mínima y las piezas pequeñas."
+    },
+    {
+      "heading": "Pegatinas reutilizables",
+      "text": "El libro de JoyCat con animales trae más de 50 pegatinas reutilizables para montar escenas, según su ficha; las describe como resistentes al agua y limpiables con agua. Lo vende un tercero en Amazon.es: revisa envío y devoluciones.",
+      "picks": [
+        {
+          "asin": "B0HCV5H7PB",
+          "name": "JoyCat Libro de Pegatinas Reutilizables Animales, 50+ Reutilizables Pegatinas para Niños, Sticker",
+          "text": "Libro de pegatinas reutilizables de animales, más de 50 pegatinas, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Sets para crear tus propias pegatinas",
+      "text": "La Fábrica de Pegatinas de Buki permite diseñar 20 pegatinas 3D con microperlas, lentejuelas, piedras brillantes y ojos autoadhesivos, y viene con molde transparente, según su ficha, que la presenta desde 6 años. El set FK026 de Buki hace hasta 10 pegatinas personalizadas, también desde los 6 años según su ficha. Tienen piezas pequeñas: conviene un adulto cerca.",
+      "picks": [
+        {
+          "asin": "B0FYG6L5LD",
+          "name": "BUKI FK011 - Fábrica de Pegatinas - Set de Pegatinas 3D para niños Desde 6 años - Manualidades",
+          "text": "Fábrica de Pegatinas de Buki: 20 pegatinas 3D con molde, desde 6 años según la ficha."
+        },
+        {
+          "asin": "B0H62MWZ1F",
+          "name": "BUKI FK026 - Pegatinas en 3D",
+          "text": "Buki FK026: hasta 10 pegatinas 3D personalizadas, desde 6 años según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Pegatinas de ventana",
+      "text": "El set de Maped de pegatinas para ventanas se presenta a partir de 5 años, según su título.",
+      "picks": [
+        {
+          "asin": "B08NXT6G62",
+          "name": "Maped - Set de Manualidades para Niños - Pegatinas para Ventanas - A Partir de 5 Años - Incluye 4",
+          "text": "Set de Maped de pegatinas para ventanas, desde 5 años según el título."
+        }
+      ]
+    },
+    {
+      "heading": "Packs de pegatinas de vinilo y de Navidad",
+      "text": "El set de Ticeyubime incluye 100 pegatinas de vinilo con 50 diseños de animales salvajes, según su ficha, para cuadernos, botellas u objetos lisos. El pack navideño de DTXYBC se anuncia como 284 pegatinas de papel autoadhesivas, aunque la ficha habla de 8 estilos y 16 hojas, así que conviene leerla despacio. Ambos los venden terceros.",
+      "picks": [
+        {
+          "asin": "B0HGR7PHMQ",
+          "name": "Ticeyubime, Set de 100 Pegatinas realistas de Animales Salvajes",
+          "text": "100 pegatinas de vinilo con 50 diseños de animales salvajes, según la ficha."
+        },
+        {
+          "asin": "B0FM44BVZC",
+          "name": "16 Hojas Pegatinas Navideñas Infantiles, 284 Navidad Pegatinas para Niños, Navidad Pegatinas para",
+          "text": "Pack navideño de pegatinas de papel autoadhesivas, según la ficha; revisa el contenido exacto."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima y las piezas pequeñas de los sets de manualidades.",
+        "Si son reutilizables o de un solo uso.",
+        "Dónde se pueden pegar: objetos lisos, ventanas o solo papel.",
+        "El contenido real, porque algunas fichas mezclan cifras.",
+        "Si lo vende un tercero: revisa envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué pegatinas se pueden reutilizar?",
+          "a": "El libro de JoyCat, según su ficha. Las demás son de un solo uso."
+        },
+        {
+          "q": "¿Los sets 3D son para niños pequeños?",
+          "a": "Las fichas de Buki los presentan desde 6 años y llevan piezas pequeñas."
+        },
+        {
+          "q": "¿Se pueden pegar en cualquier sitio?",
+          "a": "Las fichas hablan de superficies lisas o de papel. Prueba antes en un rincón si es un objeto de valor."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
