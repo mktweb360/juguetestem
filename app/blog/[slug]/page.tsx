@@ -4365,6 +4365,91 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "cajas-registradoras-de-juguete-para-ninos-que-elegir": [
+    {
+      "text": "Una caja registradora de juguete se parece mucho a otra en la foto, pero las fichas difieren en lo que importa: si tiene escáner, si el teclado es una calculadora, cómo se alimenta y qué accesorios trae. Esta guía repasa siete del catálogo según sus fichas de Amazon; no los hemos probado. Seis los venden terceros en Amazon.es, así que conviene revisar envío y devoluciones, y comprobar la edad y las piezas pequeñas en cada ficha. Los billetes y monedas de juguete, las tarjetas y la comida pequeña son piezas que se pierden con facilidad."
+    },
+    {
+      "heading": "Compactas, con calculadora",
+      "text": "Las dos de BUYGER miden 25 x 12 x 16 cm según sus fichas. La de la ficha más sencilla habla de sonidos y luces interactivos; la otra se presenta como una calculadora real con teclas de suma, resta, multiplicación y división, e incluye billetes, monedas, una cesta con asas y comida de juguete. La de Teorema Giocattoli, vendida por Amazon, tiene un teclado que funciona como calculadora para hacer las primeras sumas y restas, un cajón que se abre con el botón OPEN y un escáner que emite un BIP con luz roja.",
+      "picks": [
+        {
+          "asin": "B07MV536LW",
+          "name": "BUYGER Caja Registradora Juguetes 3 Años, Máquina Registradora Juguete",
+          "text": "Caja registradora de 25 x 12 x 16 cm con sonidos y luces según la ficha; la vende un tercero."
+        },
+        {
+          "asin": "B09ZLC1JMV",
+          "name": "BUYGER Caja Registradora Juguetes para Niños con Electrónica Escáner",
+          "text": "Caja registradora de 25 x 12 x 16 cm con calculadora, billetes, monedas, cesta y comida de juguete según la ficha; la vende un tercero."
+        },
+        {
+          "asin": "B0F3JXWTJH",
+          "name": "Teorema Giocattoli, Caja de Juguete para niños, Caja registradora de Juguete con escáner de Luces y",
+          "text": "Caja con teclado calculadora, cajón con botón OPEN y escáner con luz y sonido según la ficha; la vende Amazon."
+        }
+      ]
+    },
+    {
+      "heading": "Con escáner, micrófono y accesorios de supermercado",
+      "text": "La de HERSITY lleva un escáner que se ilumina en rojo y pita, un micrófono que se activa manteniendo pulsado el botón y un cajón con cierre de llave; su ficha añade alimentos, cesta, tarjetas de crédito y dinero de juguete. La de HYAKIDS tiene micrófono y escáner con luz y sonido, y trae cesta de la compra, tarjeta bancaria y alimentos como maíz, leche y galletas. La de LINFUN KIDS añade una balanza mecánica con pantalla de precio y un lector de tarjetas con dispensador de recibos, y necesita 3 pilas AA que no se incluyen, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0BF42VCX5",
+          "name": "HERSITY Caja Registradora Juguetes con Escáner, Supermercado Juego Niños",
+          "text": "Caja con escáner con luz y pitido, micrófono, cajón con llave, alimentos, cesta y tarjetas según la ficha; la vende un tercero."
+        },
+        {
+          "asin": "B0BXKZJ4FC",
+          "name": "HYAKIDS Caja Registradora Juguetes 3 Años",
+          "text": "Caja con micrófono, escáner, cesta, tarjeta bancaria y alimentos de juguete según la ficha; la vende un tercero."
+        },
+        {
+          "asin": "B0F21LG8VB",
+          "name": "LINFUN KIDS Máquina Registradora Infantil Juguete,Juego Tienda Supermercado",
+          "text": "Caja con balanza mecánica, lector de tarjetas con recibos y micrófono; necesita 3 pilas AA no incluidas según la ficha; la vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "De madera y con batería recargable",
+      "text": "La de Maysida combina madera con una estética de PVC y, según su ficha, funciona con una batería de litio recargable con 10 horas de autonomía, en lugar de pilas AAA. Se indica para niños de 3 a 8 años y trae escáner y sonido. Es la opción del grupo para quien no quiere comprar pilas.",
+      "picks": [
+        {
+          "asin": "B0F1D2XZ4H",
+          "name": "maysida Caja registradora de Madera para niños 3-5 años con escáner y Sonido, Incluye Monedas",
+          "text": "Caja registradora de madera con escáner y sonido y batería de litio recargable de 10 horas según la ficha; la vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "Cómo se alimenta: pilas incluidas o no, cuántas, o batería recargable.",
+        "Si el teclado es una calculadora y si tiene escáner, micrófono o balanza.",
+        "Qué accesorios trae: billetes, monedas, tarjetas, cesta o comida de juguete.",
+        "Las piezas pequeñas y la edad indicada en la ficha.",
+        "El tamaño de la caja, porque las compactas miden unos 25 cm de ancho.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Las cajas registradoras de juguete traen pilas?",
+          "a": "Según las fichas, no siempre: la de LINFUN KIDS necesita 3 pilas AA que no se incluyen y la de Maysida lleva una batería de litio recargable."
+        },
+        {
+          "q": "¿Qué diferencia hay entre una con calculadora y otra solo con sonidos?",
+          "a": "La de Teorema Giocattoli y una de BUYGER tienen un teclado que funciona como calculadora para sumas y restas; la otra de BUYGER habla solo de sonidos y luces."
+        },
+        {
+          "q": "¿Qué accesorios conviene que incluya?",
+          "a": "Las fichas de HERSITY, HYAKIDS y BUYGER mencionan cesta, tarjetas o dinero de juguete y alimentos, que son lo que permite jugar a la tienda desde el primer día."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

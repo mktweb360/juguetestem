@@ -1276,6 +1276,18 @@ export const posts: Post[] = [
     relatedPosts: ["juguetes-reyes-magos-2026", "juguetes-regalo-navidad-ninos", "regalos-educativos-cumpleanos-guia"],
     categoryCta: { href: "/tienda/cocinitas-juego-simbolico", text: "Ver juego simbólico →" },
   },
+  {
+    slug: "cajas-registradoras-de-juguete-para-ninos-que-elegir",
+    title: "Cajas registradoras de juguete para niños: qué elegir según escáner, batería y accesorios",
+    seoTitle: "Cajas registradoras de juguete: qué elegir",
+    excerpt: "Siete cajas registradoras de juguete comparadas por lo que dicen sus fichas: escáner, calculadora, pilas o batería recargable y accesorios incluidos.",
+    category: "Guías",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["buyger-caja-registradora-juguetes-3-anos-maquina-registradora-juguete", "buyger-caja-registradora-juguetes-para-ninos-con-electronica-escaner", "teorema-giocattoli-caja-de-juguete-para-ninos-caja-registradora-de-jug", "hersity-caja-registradora-juguetes-con-escaner-supermercado-juego-nino", "hyakids-caja-registradora-juguetes-3-anos", "maysida-caja-registradora-de-madera-para-ninos-3-5-anos-con-escaner-y", "linfun-kids-maquina-registradora-infantil-juguete-juego-tienda-superme"],
+    relatedPosts: ["cocinita-o-supermercado-de-madera-que-elegir", "juguetes-reyes-magos-2026", "juguetes-regalo-navidad-ninos"],
+    categoryCta: { href: "/tienda/cocinitas-juego-simbolico", text: "Ver juego simbólico →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
