@@ -1204,6 +1204,18 @@ export const posts: Post[] = [
     relatedPosts: ["kit-de-experimentos-cientificos-para-ninos-que-elegir", "kit-de-detective-para-ninos-que-elegir", "cometa-para-ninos-que-comprar"],
     categoryCta: { href: "/tienda/disfraces-juego-imaginativo", text: "Ver juego imaginativo →" },
   },
+  {
+    slug: "munecas-bebe-y-accesorios-que-elegir",
+    title: "Muñecas bebé y accesorios para jugar a cuidarlas: qué ofrece cada una",
+    seoTitle: "Muñecas bebé y accesorios: qué elegir",
+    excerpt: "Muñecas bebé de vinilo y cuerpo blando, carritos, sillitas, pañales y sets de comida: qué dice la ficha de cada producto del catálogo.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["jc-toys-muneca-la-newborn-recien-nacida-de-38-cm-es-de-vinilo-suave-co", "tachan-muneca-bebe-30cm-con-ropita-de-punto-blanco-y-rosa-con-manta-de", "jc-toys-muneco-berenguer-boutique-de-cuerpo-blando-de-38-cm-abre-y-cie", "deao-carrito-de-munecas-2-en-1-con-capazo-extraible-y-capota-ajustable", "colorbaby-sillita-de-paseo-para-munecas-carro-juguete-diseno-silla-ple", "baby-born-panales-pack-de-5-para-munecas-de-43-cm", "yeonational-toys-uego-de-13-accesorios-para-munecas-bebe", "simba-105560515-new-born-juego-de-alimentacion-para-bebe-plato-con-pap"],
+    relatedPosts: ["juego-simbolico-juguetes-por-edad", "casa-de-munecas-de-madera-que-elegir", "cocinita-o-supermercado-de-madera-que-elegir"],
+    categoryCta: { href: "/tienda/munecas-casas-munecas", text: "Ver muñecas y casas de muñecas →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
