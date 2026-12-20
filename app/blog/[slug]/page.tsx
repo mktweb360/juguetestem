@@ -3838,6 +3838,95 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "munecas-bebe-y-accesorios-que-elegir": [
+    {
+      "text": "Cuidar a una muñeca bebé es una forma de juego simbólico: dar el biberón, acostarla, sacarla de paseo. Esta guía describe ocho productos del catálogo, entre muñecas y accesorios, según sus fichas de Amazon; no los hemos probado. Algunos los vende un tercero en Amazon.es y se indica en cada caso. Revisa siempre la edad mínima y las piezas pequeñas de la ficha."
+    },
+    {
+      "heading": "Muñecas de vinilo y de cuerpo blando",
+      "text": "La Newborn de JC Toys mide 38 cm, es de vinilo suave y viene en un set con pelele de punto, gorro, peucos, manta, biberón, chupete, brazalete del hospital y certificado de nacimiento, según su ficha. La muñeca de Tachan mide 30 cm, es de vinilo, con brazos, piernas y cabeza articulados, y lleva un conjunto de punto con calcetines y gorrito. La de Berenguer Boutique mide 38 cm, tiene cuerpo blando y extremidades de vinilo suave, y su ficha la describe como fabricada sin perfume y libre de BPA; incluye chupete y biberón.",
+      "picks": [
+        {
+          "asin": "B00TVNN2G6",
+          "name": "JC Toys- Muñeca La Newborn recién nacida de 38 cm es de vinilo suave, con ropa de punto y",
+          "text": "Muñeca recién nacida de 38 cm, de vinilo suave, con ropa de punto, biberón, chupete y certificado de nacimiento, según la ficha."
+        },
+        {
+          "asin": "B09MWMPVFT",
+          "name": "Tachan - Muñeca bebé 30cm, con ropita de Punto Blanco y Rosa, con Manta de Borreguito, Fisico",
+          "text": "Muñeca bebé de 30 cm de vinilo, con articulaciones y conjunto de punto con calcetines y gorrito, según la ficha."
+        },
+        {
+          "asin": "B01MS9SY16",
+          "name": "JC Toys- Muñeco Berenguer Boutique de Cuerpo Blando de 38 cm, Abre y Cierra los Ojos, Incluye Ropa",
+          "text": "Muñeca de 38 cm de cuerpo blando, sin perfume y libre de BPA, con chupete y biberón, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Carritos y sillitas",
+      "text": "El carrito de deAO es un 2 en 1 con capazo extraíble y capota ajustable, según su ficha; lo vende un tercero (FOSDA). La sillita de ColorBaby, de la colección Safari, se pliega como un paraguas, lleva asas ergonómicas y cinturón ajustable, y su ficha la recomienda a partir de 3 años; la vende un tercero (Distria). Antes de comprar, comprueba el tamaño de tu muñeca con las medidas de la ficha.",
+      "picks": [
+        {
+          "asin": "B0GMGDXK3V",
+          "name": "deAO Carrito de Muñecas 2 en 1 con Capazo Extraíble y Capota Ajustable",
+          "text": "Carrito de muñecas 2 en 1 con capazo extraíble y capota ajustable, según la ficha."
+        },
+        {
+          "asin": "B0CM3L5915",
+          "name": "COLORBABY Sillita de paseo para muñecas, Carro juguete, Diseño silla plegable paraguas, 27x53x56",
+          "text": "Sillita plegable tipo paraguas de la colección Safari, a partir de 3 años según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Pañales, bolso y comida",
+      "text": "Los pañales de BABY born se venden en un pack de 5 para muñecas de 43 cm, según su ficha. El set de 13 accesorios incluye un bolso de paseo con 4 bolsillos, según su ficha, y lo vende un tercero (YeoNational&Toys). El set de alimentación de Simba New Born trae plato con papilla, cuchara mágica y vaso, según el título de la ficha.",
+      "picks": [
+        {
+          "asin": "B0DKQW7RCZ",
+          "name": "BABY born Pañales, Pack de 5 para muñecas de 43 cm",
+          "text": "Pack de 5 pañales para muñecas BABY born de 43 cm, según la ficha."
+        },
+        {
+          "asin": "B09YMPH1TS",
+          "name": "uego de 13 Accesorios para muñecas bebé",
+          "text": "Set de 13 accesorios para muñeca bebé con bolso de paseo de 4 bolsillos, según la ficha."
+        },
+        {
+          "asin": "B0DG8K3384",
+          "name": "Simba 105560515 New Born - Juego de alimentación para bebé, Plato con Papilla, Cuchara mágica, Vaso",
+          "text": "Set de alimentación para muñeca con plato, cuchara mágica y vaso, según el título de la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha: los accesorios tienen piezas pequeñas.",
+        "El tamaño de la muñeca y que los accesorios sirvan para esa medida, por ejemplo 43 cm en los pañales BABY born.",
+        "El material: vinilo para el baño y limpieza fácil o cuerpo blando para abrazar.",
+        "Qué viene incluido en el set: ropa, biberón, chupete o solo la muñeca.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué tamaño de muñeca conviene?",
+          "a": "Depende de la edad y de los accesorios que quieras usar; las fichas indican 30 cm, 38 cm y 43 cm según el modelo."
+        },
+        {
+          "q": "¿Sirven los accesorios de una marca para otra muñeca?",
+          "a": "Comprueba la medida de la ficha: los pañales de BABY born, por ejemplo, se anuncian para muñecas de 43 cm."
+        },
+        {
+          "q": "¿Qué diferencia hay entre vinilo y cuerpo blando?",
+          "a": "Según las fichas, la muñeca de Berenguer tiene cuerpo blando y extremidades de vinilo suave, mientras que la de Tachan es de vinilo articulado."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
