@@ -3125,6 +3125,133 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "kit-de-detective-para-ninos-que-elegir": [
+    {
+      "text": "Los kits de detective combinan juego de rol con pequeños experimentos: tomar huellas, catalogar pruebas, descifrar mensajes. Esta guía los separa según lo que dicen sus fichas de Amazon; no los hemos probado. Algunos llevan piezas pequeñas o polvos, así que revisa la edad mínima y las advertencias de cada ficha."
+    },
+    {
+      "heading": "Maletín de detective con ciencia",
+      "text": "El maletín de Clementoni se presenta, según su ficha, como un juego que combina ciencia y misterio: toma de huellas dactilares, moldes de yeso, catalogar pruebas, aislar la escena del crimen y mensajes cifrados.",
+      "picks": [
+        {
+          "asin": "B0D6ZBXFH4",
+          "name": "Clementoni - Maletín Detective - Juego de Ciencia y Misterio para Niños - Investiga Escenas del",
+          "text": "Maletín Detective de Clementoni con huellas, moldes de yeso y mensajes cifrados, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Kits centrados en las huellas dactilares",
+      "text": "El kit de Kosmos incluye, según su ficha, polvo para huellas, lupa, almohadilla de tinta y pegatinas transparentes, con instrucciones a color que explican cómo asegurar las huellas. El Kit Detective de 4M, según su ficha, requiere supervisión de un adulto, lleva piezas pequeñas y está indicado desde los 8 años; advierte de no llevar el polvo a la boca ni a los ojos.",
+      "picks": [
+        {
+          "asin": "B083YLQ2SP",
+          "name": "Kosmos Huellas Dactilares, experimentos de Detectives",
+          "text": "Kit de huellas dactilares de Kosmos con polvo, lupa, almohadilla de tinta y pegatinas, según la ficha."
+        },
+        {
+          "asin": "B00E8D9BFU",
+          "name": "4M - Kit Detective (004M3248)",
+          "text": "Kit Detective de 4M, para niños de 8 años en adelante y con supervisión de un adulto, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Detective de la naturaleza",
+      "text": "Para los más pequeños, el set de Hape se describe como un set de detective de la naturaleza con una lupa de 4 aumentos y un silbato con dos tonos, para mirar hojas, insectos y árboles.",
+      "picks": [
+        {
+          "asin": "B07B4ZKDGG",
+          "name": "Magnifying Glass, Sustainable Bamboo And Plant-Plastic Detective Playset, Hape Nature Detective",
+          "text": "Set de detective de la naturaleza de Hape con lupa de 4 aumentos y silbato de dos tonos, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima y las advertencias de piezas pequeñas.",
+        "Si lleva polvos o yeso y si hace falta supervisión de un adulto.",
+        "Si el producto va en español.",
+        "Si lo vende un tercero: revisa envío y devolución.",
+        "Si el niño prefiere experimentar o jugar a un rol."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se puede usar un kit de detective?",
+          "a": "Depende del modelo; el de 4M indica desde 8 años. Sigue la edad de cada ficha."
+        },
+        {
+          "q": "¿Hace falta un adulto?",
+          "a": "En kits con polvos o yeso, las fichas recomiendan supervisión."
+        },
+        {
+          "q": "¿Hay uno para los más pequeños?",
+          "a": "El set de detective de la naturaleza de Hape es más sencillo, con lupa y silbato; comprueba su edad en la ficha."
+        }
+      ]
+    }
+  ],
+  "kit-de-experimentos-cientificos-para-ninos-que-elegir": [
+    {
+      "text": "Un kit de experimentos funciona cuando el niño puede hacerlo casi solo y el resultado se ve enseguida. Esta guía compara tres opciones del catálogo según sus fichas de Amazon; no las hemos probado. Antes de comprar, revisa la edad mínima y las advertencias de cada ficha."
+    },
+    {
+      "heading": "Kits con muchos experimentos",
+      "text": "Los kits de PATIFEED se presentan por número de experimentos. El de 230 permite, según su ficha, hacer burbujas de jabón, pociones mágicas, nieve artificial y un volcán en erupción. El de 310 incluye un manual detallado a todo color con instrucciones paso a paso. En ambos, según las fichas, la mayoría de materiales vienen incluidos y lo que falte suele ser un objeto del hogar.",
+      "picks": [
+        {
+          "asin": "B0F4WWL29C",
+          "name": "PATIFEED 230 Kits de Experimentos Científicos para Niños",
+          "text": "Kit de 230 experimentos de PATIFEED: burbujas, pociones, nieve artificial y volcán, según la ficha."
+        },
+        {
+          "asin": "B0F5H723VK",
+          "name": "PATIFEED 310 Experimentos Kit Científico para Niños Juego Química",
+          "text": "Kit de 310 experimentos de PATIFEED con manual a todo color, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Ciencia con misterio",
+      "text": "Si al niño le atrae más una historia que una lista de experimentos, el maletín de detective de Clementoni propone huellas dactilares, moldes de yeso y mensajes cifrados, según su ficha.",
+      "picks": [
+        {
+          "asin": "B0D6ZBXFH4",
+          "name": "Clementoni - Maletín Detective - Juego de Ciencia y Misterio para Niños - Investiga Escenas del",
+          "text": "Maletín Detective de Clementoni, juego de ciencia y misterio, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima de la ficha y las advertencias de seguridad.",
+        "Qué materiales faltan y hay que tener en casa.",
+        "Si el manual está en español.",
+        "Si lo vende un tercero: revisa envío y devolución.",
+        "El tiempo que lleva cada experimento: mejor un kit con experimentos cortos."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Más experimentos es mejor?",
+          "a": "No necesariamente: un kit con muchos puede quedarse a medias. Mira cuáles incluye y si encajan con los intereses del niño."
+        },
+        {
+          "q": "¿Necesitan supervisión de un adulto?",
+          "a": "Las fichas suelen recomendarla; sigue las indicaciones del fabricante."
+        },
+        {
+          "q": "¿Hace falta comprar algo más?",
+          "a": "Algunos experimentos piden objetos de casa, según las fichas."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
