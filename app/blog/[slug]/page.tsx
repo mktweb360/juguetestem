@@ -3542,6 +3542,138 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "tizas-de-colores-para-ninos-patio-y-calle": [
+    {
+      "text": "Las tizas son un juguete barato que sirve para dibujar un rayuela, un circuito para triciclos o un mural en el patio. Esta guía separa cuatro sets del catálogo según lo que dicen sus fichas de Amazon; no los hemos probado. Antes de comprar, revisa la edad mínima y el contenido exacto en la ficha."
+    },
+    {
+      "heading": "Tizas gruesas para manos pequeñas",
+      "text": "La caja de Jovi trae 6 tizas jumbo súper gruesas para suelo. Una tiza gruesa es más fácil de sujetar para un niño pequeño, según la ficha son para exterior y se limpian con agua.",
+      "picks": [
+        {
+          "asin": "B06X9RXRDT",
+          "name": "Jovi - Tizas para Suelo, Caja de 6 Tizas Jumbo Súper Gruesas",
+          "text": "Caja de 6 tizas jumbo súper gruesas de Jovi para suelo, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Sets grandes para dibujar entre varios",
+      "text": "El bote Jovi Maxi Classcolor Street está pensado para murales en suelo, asfalto o aceras, según su ficha, y se quita con agua. El set de Malefix incluye veinte tizas en diez tonos para patio, jardín y asfalto; según la ficha, el agua elimina los dibujos y con la siguiente lluvia suelen desaparecer.",
+      "picks": [
+        {
+          "asin": "B06X9VLP54",
+          "name": "Jovi - Bote, 20 tizas Maxi Classcolor Street, colores surtidos (1130)",
+          "text": "Bote de tizas Maxi Classcolor Street de Jovi en colores surtidos, según la ficha."
+        },
+        {
+          "asin": "B09RSTN3PR",
+          "name": "MALEFIX Tizas para patio, jardín y asfalto",
+          "text": "Veinte tizas en diez colores para patio, jardín y asfalto, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Tizas finas para pizarra y detalle",
+      "text": "Las tizas Milan son redondas, de sulfato de calcio, sin caseína, y traen 2 de cada color (amarillo, azul, naranja, rojo y verde), según su ficha. Sirven para pizarra y para trazos más finos que los de una tiza gruesa.",
+      "picks": [
+        {
+          "asin": "B01N08A4A7",
+          "name": "MILAN Tizas 10x Colores Anti Polvo 8,5cm (1047)",
+          "text": "Tizas Milan redondas de sulfato de calcio, 2 de cada color, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "Grosor: gruesas para empezar, finas para detalle.",
+        "Para qué superficie están pensadas: suelo exterior o pizarra.",
+        "Cómo se limpian: las fichas hablan de agua o de lluvia.",
+        "Edad mínima y piezas pequeñas, que figuran en la ficha.",
+        "Un adulto debe vigilar que no se las lleven a la boca."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Las tizas de exterior se pueden usar en pizarra?",
+          "a": "Algunas fichas las citan para pizarra y otras solo para suelo. Mira para qué superficie las presenta cada una."
+        },
+        {
+          "q": "¿Se quitan del suelo?",
+          "a": "Las fichas de Jovi y Malefix indican que se limpian con agua. Prueba en un rincón antes de dibujar en una superficie delicada."
+        },
+        {
+          "q": "¿Qué tiza es mejor para un niño pequeño?",
+          "a": "Una gruesa es más fácil de sujetar. Aun así, supervisa el juego."
+        }
+      ]
+    }
+  ],
+  "kit-para-hacer-pulseras-ninos-que-elegir": [
+    {
+      "text": "Los kits de pulseras llevan cientos o miles de piezas pequeñas. Eso los hace entretenidos, pero obliga a mirar con cuidado la edad indicada y a guardar las cuentas fuera del alcance de los más pequeños. Esta guía describe cuatro kits del catálogo según sus fichas de Amazon; no los hemos probado."
+    },
+    {
+      "heading": "Un kit con cordones y cierres",
+      "text": "El kit Stack'd Heishi de Cool Maker incluye cuentas Heishi de colores, cuentas metálicas, cierres y cordones, según su ficha. La ficha habla de más de 1.300 abalorios y de hasta 15 pulseras.",
+      "picks": [
+        {
+          "asin": "B0DT8PW155",
+          "name": "Cool Maker - Kit Pulseras Stack'd Heishi",
+          "text": "Kit Cool Maker Stack'd Heishi con cuentas, cierres y cordones, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Cajas grandes con muchos colores",
+      "text": "El kit de UUEMB se presenta con 24 colores en una caja con compartimentos y su título indica a partir de 5 años. El kit de 72 colores con más de 9.000 cuentas permite hacer también pendientes y otras joyas, según su ficha. El de Volance suma 3.000 piezas, con 600 cuentas de letras y 12 colores de cuentas de vidrio. Estos tres los venden terceros en Amazon.es: conviene revisar envío y devoluciones.",
+      "picks": [
+        {
+          "asin": "B0BK9DCY45",
+          "name": "UUEMB Kit para Hacer Pulseras 24 Colores desde 5 años, Abalorios Bisutería",
+          "text": "Kit de 24 colores con cuentas acrílicas en caja de compartimentos, desde 5 años según el título."
+        },
+        {
+          "asin": "B0CXY19734",
+          "name": "Kit COMPLETO Abalorios para Hacer Pulseras 72 Colores Más de 9000 Cuentas",
+          "text": "Kit de 72 colores con más de 9.000 cuentas para pulseras y otras joyas, según la ficha."
+        },
+        {
+          "asin": "B09BF1W8F9",
+          "name": "Volance 3000PCS kit para hacer pulseras，Pulsera de abalorios y alfabeto de 12 colores，Para pulseras",
+          "text": "Kit de 3.000 piezas con cuentas de letras y vidrio de 12 colores, según la ficha."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "La edad mínima que indica la ficha: son piezas pequeñas.",
+        "El material de las cuentas (acrílico, vidrio o arcilla) y si son fáciles de enhebrar.",
+        "Si el kit trae cierres y cordón, o hay que comprarlos aparte.",
+        "Si hay caja o compartimentos para guardar.",
+        "Que un adulto supervise a los más pequeños y guarde las cuentas tras jugar."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Desde qué edad se puede usar un kit de pulseras?",
+          "a": "Depende de cada ficha. El kit de UUEMB cita a partir de 5 años en su título; en los demás, revisa la edad en la ficha."
+        },
+        {
+          "q": "¿Qué kit incluye cordones y cierres?",
+          "a": "El Cool Maker Stack'd Heishi los cita en su ficha. Mira también el contenido de los demás antes de comprar."
+        },
+        {
+          "q": "¿Cuántas pulseras salen de un kit?",
+          "a": "La ficha del Cool Maker habla de hasta 15. En los demás depende del tamaño de las cuentas y del diseño."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {

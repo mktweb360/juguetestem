@@ -1156,6 +1156,30 @@ export const posts: Post[] = [
     relatedPosts: ["juegos-de-punteria-para-ninos-bolos-y-petanca", "juguetes-reyes-magos-2026", "elegir-juguetes-segun-etapa-desarrollo"],
     categoryCta: { href: "/tienda/juegos-exterior-aire-libre", text: "Ver juegos de exterior →" },
   },
+  {
+    slug: "tizas-de-colores-para-ninos-patio-y-calle",
+    title: "Tizas de colores para niños: qué set elegir para dibujar en el patio y en la calle",
+    seoTitle: "Tizas para niños: qué set elegir",
+    excerpt: "Tizas finas, gruesas o maxi para dibujar en suelo y asfalto: qué dice la ficha de cada set del catálogo sobre contenido, uso y limpieza.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["jovi-tizas-para-suelo-caja-de-6-tizas-jumbo-super-gruesas", "jovi-bote-20-tizas-maxi-classcolor-street-colores-surtidos-1130", "pustefix-malefix-tizas-para-patio-jardin-y-asfalto", "milan-tizas-10x-colores-anti-polvo-8-5cm-1047"],
+    relatedPosts: ["maletin-de-pintura-infantil-que-elegir", "pompas-de-jabon-para-ninos-que-comprar", "juegos-de-punteria-para-ninos-bolos-y-petanca"],
+    categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
+  },
+  {
+    slug: "kit-para-hacer-pulseras-ninos-que-elegir",
+    title: "Kit para hacer pulseras para niños: abalorios, cuentas y qué revisar antes de comprar",
+    seoTitle: "Kit para hacer pulseras infantil: qué elegir",
+    excerpt: "Kits de abalorios y cuentas para hacer pulseras: qué ofrece cada ficha del catálogo, y por qué conviene revisar la edad y las piezas pequeñas.",
+    category: "Juguetes por edad",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["cool-maker-kit-pulseras-stack-d-heishi", "uuemb-kit-para-hacer-pulseras-24-colores-desde-5-anos-abalorios-bisute", "juces-hogar-kit-completo-abalorios-para-hacer-pulseras-72-colores-mas", "volance-3000pcs-kit-para-hacer-pulseras-pulsera-de-abalorios-y-alfabet"],
+    relatedPosts: ["maletin-de-pintura-infantil-que-elegir", "plastilina-para-ninos-que-set-elegir", "juguetes-reyes-magos-2026"],
+    categoryCta: { href: "/tienda/manualidades-creatividad", text: "Ver manualidades y creatividad →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
