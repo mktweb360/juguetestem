@@ -1252,6 +1252,18 @@ export const posts: Post[] = [
     relatedPosts: ["puzzle-infantil-como-elegir-por-edad-piezas", "puzzles-de-madera-para-bebes-y-ninos-pequenos-que-elegir", "mejores-juguetes-montessori-3-anos"],
     categoryCta: { href: "/tienda/puzzles-infantiles", text: "Ver puzzles infantiles →" },
   },
+  {
+    slug: "coches-teledirigidos-para-ninos-que-elegir-bateria-carga-mando",
+    title: "Coches teledirigidos para niños: qué elegir según batería, carga y mando",
+    seoTitle: "Coches teledirigidos para niños: qué elegir",
+    excerpt: "Seis coches teledirigidos del catálogo comparados por lo que dicen sus fichas: batería, carga por USB, mando de 2,4 GHz y si incluyen todo lo necesario.",
+    category: "Guías",
+    date: "2026-12-20",
+    readTime: 5,
+    relatedProducts: ["kinsam-coche-teledirigido-rc-con-2-baterias-coches-teledirigidos-para", "rodzon-coche-teledirigido-coche-acrobatico-camiones-360-grados-de-rota", "qunreda-coche-teledirigido-coche-rc-de-juguete-para-ninos-6-12-anos-4w", "maxtronic-coche-teledirigido-de-carga-directa-para-ninos-coche-rc-anfi", "maxtronic-coche-teledirigido-carga-usb-c-dual-directa-alta-baja-15km-h", "fuiococp-coche-teledirigido-todoterreno-monster-truck-carro-rc-radioco"],
+    relatedPosts: ["coches-y-vehiculos-de-juguete-que-regalar-a-ninos", "juguetes-reyes-magos-2026", "juguetes-regalo-navidad-ninos"],
+    categoryCta: { href: "/tienda/coches-circuitos-vehiculos", text: "Ver coches, circuitos y vehículos →" },
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {

@@ -4200,6 +4200,86 @@ const articleContent: Record<string, ArticleSection[]> = {
       ]
     }
   ],
+  "coches-teledirigidos-para-ninos-que-elegir-bateria-carga-mando": [
+    {
+      "text": "En un coche teledirigido, lo que más pesa en la compra no es la velocidad sino lo que viene en la caja: cuántas baterías trae, cómo se cargan y si el mando necesita pilas aparte. Esta guía repasa seis coches del catálogo según sus fichas de Amazon; no los hemos probado. Los seis los venden terceros en Amazon.es, así que conviene revisar las condiciones de envío y de devolución, y la edad mínima y las piezas pequeñas en cada ficha."
+    },
+    {
+      "heading": "Con dos baterías para jugar más rato",
+      "text": "El KINSAM es un coche a escala 1/18 pensado para principiantes. Su ficha habla de dos baterías, de 60 minutos de juego en el título y de un mando de 2,4 GHz con un alcance máximo de 50 metros; trae pegatinas para decorarlo. El de Rodzon hace giros de 360 grados y, según su ficha, incluye dos baterías recargables, un destornillador y un cable de carga. La ventaja de tener dos baterías es poder cambiar de una a otra sin esperar a que se cargue.",
+      "picks": [
+        {
+          "asin": "B0B58KH5XM",
+          "name": "KINSAM Coche Teledirigido RC con 2 Baterías,Coches Teledirigidos para Niños 60Min Play,20km/H",
+          "text": "Coche a escala 1/18 con dos baterías y mando de 2,4 GHz de hasta 50 metros, según la ficha; trae pegatinas; lo vende un tercero."
+        },
+        {
+          "asin": "B0C65FPP79",
+          "name": "Rodzon Coche Teledirigido,Coche AcrobáTico Camiones 360 Grados De RotacióN,Juguete Niño Regalo 6 7",
+          "text": "Coche acrobático con giro de 360 grados, dos baterías recargables, destornillador y cable de carga según la ficha; lo vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Con carga por USB-C, sin pilas ni destornillador",
+      "text": "El QUNREDA lleva dos módulos de batería de litio de 500 mAh que se desmontan con facilidad y se cargan con un cable USB-C, según su ficha. El MaxTronic anfibio funciona con una batería interna de 600 mAh que se carga directamente por USB-C; su ficha le atribuye un diseño sellado IP68 para moverse por el agua, además de luces LED que se pueden apagar. El MaxTronic 989-81 también carga por USB-C, sin tornillos ni pilas, y ofrece velocidad alta y baja con un botón de acrobacias: la ficha dice que los principiantes empiezan en baja y que hasta diez coches pueden circular a la vez sin interferencias gracias a los 2,4 GHz.",
+      "picks": [
+        {
+          "asin": "B0CTWHSSM8",
+          "name": "QUNREDA Coche Teledirigido, Coche RC de Juguete para Niños 6-12 Años, 4WD de Acrobacias con Luces",
+          "text": "Coche de acrobacias 4WD con dos módulos de batería de 500 mAh que se cargan por USB-C, según la ficha; lo vende un tercero."
+        },
+        {
+          "asin": "B0CGD84G8W",
+          "name": "MaxTronic Coche Teledirigido de Carga Directa para Niños - Coche RC Anfibio 2.4G 360° - 15KM/H -",
+          "text": "Coche anfibio con batería interna de 600 mAh con carga por USB-C, luces LED y diseño sellado IP68 según la ficha; lo vende un tercero."
+        },
+        {
+          "asin": "B0GZSSCC1D",
+          "name": "MaxTronic Coche Teledirigido Carga USB-C Dual Directa, Alta/Baja 15km/h, 360° Volteretas, LED, 4x4",
+          "text": "Coche 4x4 con carga dual por USB-C, modo de velocidad alta y baja y botón de acrobacias según la ficha; lo vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Un todoterreno con las pilas del mando aparte",
+      "text": "El monster truck de la marca FUIOCOCP usa tecnología de 2,4 GHz y baterías recargables incluidas que se cargan por cable USB. Su ficha avisa de que el mando necesita tres pilas AAA que no vienen en la caja, un detalle que conviene tener en cuenta si se regala en una fecha en la que es difícil encontrar pilas.",
+      "picks": [
+        {
+          "asin": "B0DKN47SXG",
+          "name": "Coche Teledirigido Todoterreno, Monster Truck Carro RC Radiocontrol Offroad",
+          "text": "Monster truck todoterreno de 2,4 GHz con baterías recargables incluidas; el mando necesita tres pilas AAA que no se incluyen, según la ficha; lo vende un tercero."
+        }
+      ]
+    },
+    {
+      "heading": "Qué comprobar antes de comprar",
+      "list": [
+        "Cuántas baterías trae el coche y cómo se cargan: cable USB, USB-C o con destornillador.",
+        "Si el mando lleva pilas incluidas o hay que comprarlas aparte.",
+        "La edad indicada en la ficha y las piezas pequeñas o desmontables.",
+        "El alcance del mando y si se puede jugar con varios coches a la vez sin interferencias.",
+        "Dónde se va a usar: suelo liso de casa, jardín o agua, porque no todos lo indican en su ficha.",
+        "Quién vende el producto y las condiciones de envío y devolución."
+      ]
+    },
+    {
+      "faqs": [
+        {
+          "q": "¿Qué significa que un coche sea de 2,4 GHz?",
+          "a": "Las fichas de este grupo usan esa frecuencia para que el mando no interfiera con otros; la del MaxTronic 989-81 dice que hasta diez coches pueden circular a la vez."
+        },
+        {
+          "q": "¿Los mandos llevan las pilas incluidas?",
+          "a": "No siempre. La ficha del monster truck avisa de que el mando necesita tres pilas AAA que no se incluyen, así que hay que revisarlo en cada ficha."
+        },
+        {
+          "q": "¿Cuántas baterías conviene que traiga?",
+          "a": "Tres de los seis coches del grupo traen dos baterías o dos módulos de batería según sus fichas, lo que permite seguir jugando mientras se carga la otra."
+        }
+      ]
+    }
+  ],
 };
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
