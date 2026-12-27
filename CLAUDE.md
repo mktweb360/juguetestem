@@ -65,4 +65,4 @@ GA4 G-RMX1Q4HX32 (cuenta mktweb360@gmail.com) en `components/Analytics.tsx`:
 - Evento `clic_amazon` en cada clic a Amazon.
 - Las cookies `_ga` figuran en la política de cookies y el tratamiento, en la de privacidad.
 
-Search Console: propiedad https://www.juguetestem.es/ en la cuenta `/u/1/` (mktweb360@gmail.com).
+Search Console: propiedad https://www.juguetestem.es/ en la cuenta `/u/0/` (mktweb360@gmail.com; `/u/1/` es galindosjm@gmail.com y no tiene acceso a la propiedad).
